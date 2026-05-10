@@ -1,0 +1,997 @@
+{
+  "categories": [
+    {
+      "id": "cat_pump",
+      "name": "抽水与出货",
+      "nameEn": "Pump & Dump",
+      "icon": "🎈",
+      "color": "#e74c3c",
+      "description": "通过造势拉高资产价格，吸引散户买入后在高位抛售获利"
+    },
+    {
+      "id": "cat_short",
+      "name": "做空攻击",
+      "nameEn": "Short Attack",
+      "icon": "📉",
+      "color": "#3498db",
+      "description": "押注资产下跌，通过公开做空施压或散布负面信息加速下跌"
+    },
+    {
+      "id": "cat_insider",
+      "name": "内幕交易",
+      "nameEn": "Insider Trading",
+      "icon": "🤫",
+      "color": "#9b59b6",
+      "description": "利用非公开信息进行交易获利，从国会山到华尔街"
+    },
+    {
+      "id": "cat_regulatory",
+      "name": "监管套利",
+      "nameEn": "Regulatory Arbitrage",
+      "icon": "🔍",
+      "color": "#f39c12",
+      "description": "利用监管漏洞和灰色地带获利，或通过游说改变规则"
+    }
+  ],
+  "cases": [
+    {
+      "id": "case_1929_crash",
+      "category": "cat_pump",
+      "title": "1929年华尔街大崩盘",
+      "titleEn": "1929 Wall Street Crash",
+      "year": 1929,
+      "period": "1920s-1930s",
+      "icon": "💸",
+      "severity": 5,
+      "summary": "1920年代华尔街的杠杆投机狂潮最终导致大崩盘，摧毁了全球25%的财富",
+      "description": "1920年代，华尔街投资信托（类似今日ETF）泛滥，银行用储户存款炒股，散户通过保证金账户加10倍杠杆。1929年10月24日黑色星期四，恐慌抛售引发连锁崩盘。道琼斯指数在3年内跌去89%。",
+      "tactics": [
+        "投资信托杠杆叠加——信托买股票、股票抵押再买信托",
+        "银行混业经营——用储户存款直接投机股市",
+        "舆论造势——'新时代'叙事 convince 散户'这次不一样'",
+        "保证金交易——10倍杠杆放大涨跌幅"
+      ],
+      "phases": [
+        {
+          "name": "造势期",
+          "period": "1925-1928",
+          "desc": "媒体鼓吹'永久繁荣'，投资信托规模从5亿膨胀到80亿美元"
+        },
+        {
+          "name": "狂热期",
+          "period": "1928-1929夏",
+          "desc": "散户疯狂涌入，日均交易量超500万股（正常200万）"
+        },
+        {
+          "name": "出货期",
+          "period": "1929年9月",
+          "desc": "内部人开始减仓，Peek法案要求披露但太晚"
+        },
+        {
+          "name": "崩盘",
+          "period": "1929年10月24日",
+          "desc": "黑色星期四，恐慌性抛售，一天内损失140亿美元"
+        }
+      ],
+      "figures": [
+        {
+          "name": "理查德·惠特尼",
+          "role": "NYSE主席",
+          "action": "崩盘当天试图托市但失败，后被判内幕交易"
+        },
+        {
+          "name": "约瑟夫·肯尼迪",
+          "role": "SEC首任主席",
+          "action": "在崩盘前清仓，后主持制定证券监管法案"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_dimon",
+          "connection": "JPMorgan继承了混业经营传统，2008年危机中扮演类似角色"
+        },
+        {
+          "personId": "p_fink",
+          "connection": "BlackRock的ETF帝国类似于1920年代投资信托的杠杆叠加"
+        },
+        {
+          "personId": "p_ackman",
+          "connection": "Pershing Square的激进投资策略与1920年代投机池有相似性"
+        }
+      ],
+      "lesson": "每一次泡沫都有一个'这次不一样'的叙事。杠杆叠加是崩盘的加速器。",
+      "outcome": "大萧条持续10年，GDP下跌30%，失业率25%。直接催生了SEC和Glass-Steagall法案。"
+    },
+    {
+      "id": "case_dotcom",
+      "category": "cat_pump",
+      "title": "1999-2000年互联网泡沫",
+      "titleEn": "Dot-com Bubble",
+      "year": 2000,
+      "period": "1995-2002",
+      "icon": "🌐",
+      "severity": 5,
+      "summary": "硅谷VC、华尔街投行和媒体联手制造的互联网泡沫，纳斯达克从5000跌到1100",
+      "description": "1990年代末期，'新经济'叙事席卷华尔街。VC以极低估值投资互联网创业公司，IPO后散户疯抢。投行利用分析师推荐推高股价，内部人在锁定期后抛售。2000年3月泡沫破裂，5万亿美元市值蒸发。",
+      "tactics": [
+        "VC低价入股→IPO高估值→散户接盘的经典链条",
+        "投行分析师利益冲突——研究部受投行部施压推荐客户股票",
+        "锁定期套利——内部人在IPO锁定期结束后立刻抛售",
+        "'眼球经济'估值——按用户数而非收入估值，失去理性基础"
+      ],
+      "phases": [
+        {
+          "name": "造势期",
+          "period": "1995-1998",
+          "desc": "Netscape上市引爆互联网概念，Amazon、eBay等早期成功案例建立叙事"
+        },
+        {
+          "name": "狂热期",
+          "period": "1999-2000初",
+          "desc": "日均IPO数量从3家飙升到20家，平均首日涨幅65%"
+        },
+        {
+          "name": "出货期",
+          "period": "2000年1-2月",
+          "desc": "内部人和机构开始减仓，'B2B'概念股最后疯狂"
+        },
+        {
+          "name": "崩盘",
+          "period": "2000年3-4月",
+          "desc": "纳斯达克从3月10日高点5048点跌到4月14日的3321点，之后继续下跌"
+        }
+      ],
+      "figures": [
+        {
+          "name": "玛丽·米克",
+          "role": "Morgan Stanley分析师",
+          "action": "'互联网女皇'，其研报推动了互联网股票估值泡沫"
+        },
+        {
+          "name": "亨利·布洛杰特",
+          "role": "Merrill Lynch分析师",
+          "action": "在公开看好的同时私下称公司'垃圾'，后被SEC起诉"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_thiel",
+          "connection": "PayPal是少数存活下来的互联网公司之一，蒂尔亲历泡沫"
+        },
+        {
+          "personId": "p_musk",
+          "connection": "2000年差点因X.com破产，亲历互联网泡沫破裂"
+        },
+        {
+          "personId": "p_andreessen",
+          "role": "a16z联合创始人",
+          "action": "a16z的'软件吃世界'叙事被批评为新一轮泡沫推手"
+        },
+        {
+          "personId": "p_hoffman",
+          "role": "LinkedIn联合创始人",
+          "action": "LinkedIn在泡沫末期上市，是少数存活并成功的公司"
+        }
+      ],
+      "lesson": "泡沫的标志不是价格高，而是叙事取代分析成为估值基础。内部人永远是最后离场的。",
+      "outcome": "纳斯达克从5048跌至1108（跌幅78%），数百家互联网公司破产。SOX法案出台加强公司治理。"
+    },
+    {
+      "id": "case_meme_stock",
+      "category": "cat_pump",
+      "title": "2021年GameStop Meme股事件",
+      "titleEn": "GameStop Short Squeeze",
+      "year": 2021,
+      "period": "2021年1月",
+      "icon": "🎮",
+      "severity": 4,
+      "summary": "Reddit散户联合逼空华尔街空头，GameStop从$20涨到$483，是对传统金融权力的草根反击",
+      "description": "2021年1月，Reddit社区r/WallStreetBets发现GameStop被做空比例高达140%。散户通过Robinhood等零佣金平台联合买入，触发空头回补（Short Squeeze），股价从$20飙升至$483。Melvin Capital等对冲基金亏损数十亿美元。",
+      "tactics": [
+        "Reddit社群动员——去中心化的散户联合行动",
+        "空头挤压——利用高做空比例触发强制回补",
+        "零佣金平台——Robinhood等App降低了散户参与门槛",
+        "期权Gamma挤压——买入看涨期权迫使做市商买入正股"
+      ],
+      "phases": [
+        {
+          "name": "发现机会",
+          "period": "2021年1月中旬",
+          "desc": "Reddit用户发现GameStop做空率140%，'做空比例最高的股票'"
+        },
+        {
+          "name": "联合买入",
+          "period": "2021年1月22-27日",
+          "desc": "r/WallStreetBets用户数从200万暴涨到800万，散户疯狂买入"
+        },
+        {
+          "name": "空头投降",
+          "period": "2021年1月27-28日",
+          "desc": "Melvin Capital平仓亏损68亿美元，Citadel等紧急注资"
+        },
+        {
+          "name": "平台干预",
+          "period": "2021年1月28日",
+          "desc": "Robinhood限制GameStop买入，散户愤怒抗议，国会召开听证会"
+        }
+      ],
+      "figures": [
+        {
+          "name": "基思·吉尔",
+          "role": "Roaring Kitty / YouTube博主",
+          "action": "5万美元投资GameStop变成4800万美元，成为散户运动的象征"
+        },
+        {
+          "name": "加布里埃尔·普洛特金",
+          "role": "Melvin Capital创始人",
+          "action": "做空的基金亏损68亿美元，被迫平仓"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_ackman",
+          "connection": "公开批评Robinhood限制买入，同时支持Melvin Capital，立场引发争议"
+        },
+        {
+          "personId": "p_soros",
+          "connection": "索罗斯基金在泡沫早期获利离场，展示了老练的交易时机把握"
+        },
+        {
+          "personId": "p_cook",
+          "connection": "Apple等科技股同期波动剧烈，Robinhood的App Store政策争议加剧"
+        }
+      ],
+      "lesson": "去中心化的力量可以挑战传统金融秩序，但散户运动也暴露了'公平'的虚伪——平台在关键时刻总是站在华尔街一边。",
+      "outcome": "GameStop最终回落到$40附近。国会举行多场听证会。Robinhood被罚款7000万美元。"
+    },
+    {
+      "id": "case_luna",
+      "category": "cat_pump",
+      "title": "2022年Luna/UST崩盘",
+      "titleEn": "Terra/Luna Collapse",
+      "year": 2022,
+      "period": "2021-2022",
+      "icon": "🌙",
+      "severity": 5,
+      "summary": "Do Kwon的算法稳定币UST与Luna的死亡螺旋，400亿美元在48小时内归零",
+      "description": "Terraform Labs创始人Do Kwon创建了Luna代币和算法稳定币UST。通过Anchor协议提供20%年化收益吸引大量存款，创造'稳定币+DeFi'的繁荣叙事。当UST脱锚引发恐慌，Luna从$120跌至$0.000001，400亿美元市值在两天内蒸发。",
+      "tactics": [
+        "高息吸储——Anchor提供20%收益率吸引UST存款（实际靠增发Luna补贴）",
+        "死亡螺旋设计——UST跌→铸造更多Luna→Luna贬值→更多UST抛售的恶性循环",
+        "名人背书——大量KOL和加密基金为Terra生态代言",
+        "生态扩张——用Luna储备购买BTC等资产建立'信任储备'"
+      ],
+      "phases": [
+        {
+          "name": "造势期",
+          "period": "2021年",
+          "desc": "Anchor TVL从1亿增长到140亿美元，UST成为第三大稳定币"
+        },
+        {
+          "name": "狂热期",
+          "period": "2022年3-4月",
+          "desc": "Terra生态全面扩张，Luna价格达到$120历史高点"
+        },
+        {
+          "name": "抛压开始",
+          "period": "2022年5月7-9日",
+          "desc": "大额UST抛售引发脱锚恐慌，Luna开始增发"
+        },
+        {
+          "name": "死亡螺旋",
+          "period": "2022年5月9-13日",
+          "desc": "UST脱锚→Luna无限增发→Luna归零，48小时内400亿美元蒸发"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Do Kwon",
+          "role": "Terraform Labs创始人",
+          "action": "崩盘前持续发推安抚市场，后被韩国和国际通缉"
+        },
+        {
+          "name": "三箭资本",
+          "role": "加密对冲基金",
+          "action": "重仓Luna导致巨亏，引发连锁爆仓，创始人朱溯在逃"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_sacks",
+          "connection": "作为加密货币沙皇，Luna崩盘后面临如何防止类似事件的监管压力"
+        },
+        {
+          "personId": "p_thiel",
+          "connection": "蒂尔支持加密货币但批评算法稳定币，称只有BTC是真正的去中心化"
+        },
+        {
+          "personId": "p_dorsey",
+          "connection": "多次发推批评UST为'骗局'，崩盘后被证明正确"
+        }
+      ],
+      "lesson": "算法稳定币存在根本性的死亡螺旋风险——'20%无风险收益'永远是骗局的红灯。",
+      "outcome": "400亿美元归零。Do Kwon在逃。全球加密货币监管大幅收紧。"
+    },
+    {
+      "id": "case_soros_pound",
+      "category": "cat_short",
+      "title": "1992年索罗斯击溃英镑",
+      "titleEn": "Soros Breaks the Bank of England",
+      "year": 1992,
+      "period": "1992年9月",
+      "icon": "🇬🇧",
+      "severity": 5,
+      "summary": "索罗斯利用欧洲汇率机制（ERM）的结构性缺陷，做空英镑获利10亿美元，被称为'打垮英格兰银行的人'",
+      "description": "1992年，索罗斯的量子基金发现英镑被高估且英国经济疲软，但英国被迫维持在欧洲汇率机制（ERM）内。索罗斯动用100亿美元杠杆做空英镑，英国央行试图捍卫汇率但耗尽外汇储备，最终被迫退出ERM并让英镑贬值。索罗斯获利10亿美元。",
+      "tactics": [
+        "结构性缺陷利用——发现ERM中英镑与德国马克的不可持续性",
+        "大规模杠杆——100亿美元做空头寸，利用远期合约和期权放大收益",
+        "舆论施压——通过媒体暗示英镑将被贬值，加速市场恐慌",
+        "迫使对手消耗——迫使英国央行不断消耗外汇储备"
+      ],
+      "phases": [
+        {
+          "name": "发现机会",
+          "period": "1992年初",
+          "desc": "索罗斯团队分析ERM的弱点，认定英镑被严重高估"
+        },
+        {
+          "name": "建仓",
+          "period": "1992年8-9月初",
+          "desc": "逐步建立100亿美元做空头寸，利用期货和期权杠杆化"
+        },
+        {
+          "name": "总攻",
+          "period": "1992年9月15-16日",
+          "desc": "大规模抛售英镑，迫使英格兰银行一天内两次加息但仍无法止血"
+        },
+        {
+          "name": "胜利",
+          "period": "1992年9月16日晚",
+          "desc": "英国宣布退出ERM，英镑自由浮动并大幅贬值，索罗斯获利10亿美元"
+        }
+      ],
+      "figures": [
+        {
+          "name": "乔治·索罗斯",
+          "role": "量子基金创始人",
+          "action": "亲自指挥做空操作，获利10亿美元，成为'打垮英格兰银行的人'"
+        },
+        {
+          "name": "斯坦利·德鲁肯米勒",
+          "role": "量子基金首席交易员",
+          "action": "建议索罗斯加大仓位到200亿美元，'比自信更大的仓位'"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_soros",
+          "connection": "直接操作者——做空英镑是他最经典的交易"
+        },
+        {
+          "personId": "p_dimon",
+          "connection": "JPMorgan当时是英镑市场的主要做市商之一"
+        },
+        {
+          "personId": "p_dalio",
+          "role": "桥水基金创始人",
+          "action": "也在同期做空英镑获利，但规模远小于索罗斯"
+        }
+      ],
+      "lesson": "宏观做空的核心是发现制度性缺陷——当政策与经济基本面严重背离时，做空几乎是无风险的。",
+      "outcome": "英国被迫退出ERM。索罗斯获利10亿美元。此后各国央行更加重视对冲基金的威胁。"
+    },
+    {
+      "id": "case_paulson_subprime",
+      "category": "cat_short",
+      "title": "2008年保尔森做空次贷",
+      "titleEn": "Paulson's Big Short",
+      "year": 2008,
+      "period": "2006-2008",
+      "icon": "🏠",
+      "severity": 5,
+      "summary": "保尔森基金通过CDS做空次贷，在市场崩盘中获利150亿美元，成为史上最成功的单笔交易",
+      "description": "2005年，约翰·保尔森注意到美国房地产泡沫和次贷标准恶化。他发明了'信用违约互换（CDS）'工具做空次贷支持证券。在所有人都认为房地产不会下跌时，他坚持做空了18个月。2007年次贷危机爆发，保尔森基金获利150亿美元，个人分红40亿。",
+      "tactics": [
+        "CDS做空工具创新——购买次贷CDS相当于为债券买保险",
+        "信息差利用——深入分析次贷贷款质量，发现评级机构的系统性错误",
+        "耐心等待——做空后承受了18个月的账面亏损，顶住压力不平仓",
+        "加倍下注——在市场尚未崩盘时继续加大做空头寸"
+      ],
+      "phases": [
+        {
+          "name": "发现泡沫",
+          "period": "2005年",
+          "desc": "保尔森团队分析发现次贷标准急剧恶化，但评级仍为AAA"
+        },
+        {
+          "name": "建仓等待",
+          "period": "2006年",
+          "desc": "建立CDS空头头寸，同时承担每月的保费支出"
+        },
+        {
+          "name": "煎熬期",
+          "period": "2006下半年-2007年初",
+          "desc": "房地产市场继续上涨，基金亏损，投资人要求撤资，保尔森坚持"
+        },
+        {
+          "name": "爆发",
+          "period": "2007年下半年",
+          "desc": "次贷危机爆发，CDS价值暴涨，基金一年获利150亿美元"
+        }
+      ],
+      "figures": [
+        {
+          "name": "约翰·保尔森",
+          "role": "Paulson & Co.创始人",
+          "action": "坚持做空18个月，最终获利150亿美元，个人收入40亿"
+        },
+        {
+          "name": "迈克尔·巴里",
+          "role": "Scion Capital创始人",
+          "action": "比保尔森更早发现次贷问题，原型人物，《大空头》主角"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_dimon",
+          "connection": "JPMorgan在2008年危机中以低价收购Bear Stearns和Washington Mutual"
+        },
+        {
+          "personId": "p_fink",
+          "connection": "BlackRock在危机后被委托管理不良资产，成为危机的受益者"
+        },
+        {
+          "personId": "p_soros",
+          "connection": "保尔森的做空模式与索罗斯的宏观做空一脉相承"
+        }
+      ],
+      "lesson": "做空需要三个条件：看对方向、坚持得住、仓位足够大。大多数人只做到了第一点。",
+      "outcome": "保尔森基金2007年回报率590%。金融危机蔓延全球，引发大衰退。"
+    },
+    {
+      "id": "case_ackman_valeant",
+      "category": "cat_short",
+      "title": "2015年Ackman做空Valeant反噬",
+      "titleEn": "Ackman's Valeant Short Backfire",
+      "year": 2015,
+      "period": "2014-2018",
+      "icon": "💊",
+      "severity": 4,
+      "summary": "Ackman公开做空Valeant制药，却被对手反杀，Pershing Square亏损超40亿美元",
+      "description": "2014年，Ackman公开宣布做空加拿大制药公司Valeant，指控其通过收购抬高药价。但Valeant股价不跌反涨，Ackman被迫在高位回补。同时，对手Marc Cohodes公开挑衅，香橼研究发布详细做空报告。最终Valeant因会计丑闻自爆，但Ackman早已巨亏平仓。",
+      "tactics": [
+        "公开做空策略——通过演讲和媒体施压，试图引发市场恐慌",
+        "对手反击——Valeant和支持者联合做多对抗Ackman",
+        "舆论战——双方通过媒体和研报互相攻击",
+        "被动平仓——承受不住浮亏被迫回补，错失最终胜利"
+      ],
+      "phases": [
+        {
+          "name": "建仓",
+          "period": "2014年",
+          "desc": "Ackman建立Valeant空头头寸，公开发布做空理由"
+        },
+        {
+          "name": "反噬",
+          "period": "2015年",
+          "desc": "Valeant股价不跌反涨，Ackman浮亏不断扩大"
+        },
+        {
+          "name": "舆论战",
+          "period": "2015-2016",
+          "desc": "香橼发布做空报告，Ackman公开反驳，双方激烈交锋"
+        },
+        {
+          "name": "认输",
+          "period": "2017-2018",
+          "desc": "Ackman最终平仓，承认亏损超40亿美元"
+        }
+      ],
+      "figures": [
+        {
+          "name": "比尔·阿克曼",
+          "role": "Pershing Square创始人",
+          "action": "公开做空但被反杀，亏损超40亿美元，是他最大的失败"
+        },
+        {
+          "name": "迈克·皮尔逊",
+          "role": "Valeant CEO",
+          "action": "通过激进的收购和涨价策略维持股价，后被指控欺诈"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_ackman",
+          "connection": "直接参与者——这是他投资生涯最大的失败"
+        },
+        {
+          "personId": "p_soros",
+          "connection": "索罗斯曾短暂加入Ackman的做空联盟，后退出避免更大损失"
+        },
+        {
+          "personId": "p_dimon",
+          "connection": "JPMorgan是Valeant的银行之一，在会计丑闻后切断关系"
+        }
+      ],
+      "lesson": "公开做空是一把双刃剑——你的仓位会暴露给对手，他们可以联合反击。即使是正确的判断，时机错误也会致命。",
+      "outcome": "Ackman亏损超40亿美元。Valeant最终因会计丑闻股价暴跌97%。Ackman的判断正确但时机完全错误。"
+    },
+    {
+      "id": "case_evergrande",
+      "category": "cat_short",
+      "title": "2021年香橼做空恒大",
+      "titleEn": "Citron Short Evergrande",
+      "year": 2021,
+      "period": "2020-2023",
+      "icon": "🏗️",
+      "severity": 4,
+      "summary": "香橼研究发布恒大做空报告，揭示中国地产泡沫，恒大最终债务违约引发全球冲击",
+      "description": "2020年，Andrew Left的香橼研究发布报告做空中国恒大，指控其会计欺诈和债务危机。恒大否认并威胁起诉。2021年，恒大正式债务违约，债务规模超过3000亿美元，引发中国房地产行业系统性危机和全球市场恐慌。",
+      "tactics": [
+        "会计分析——深入研究恒大财报，发现收入确认和债务隐藏的异常",
+        "跨境做空——在离岸市场建立空头头寸，规避中国资本管制",
+        "公开报告——发布详细做空报告引发市场关注",
+        "长期坚持——从2020年建仓到2021年违约，承受了长时间的压力"
+      ],
+      "phases": [
+        {
+          "name": "发布报告",
+          "period": "2020年9月",
+          "desc": "香橼发布做空报告，称恒大'利用债务增长伪造利润'"
+        },
+        {
+          "name": "恒大反击",
+          "period": "2020-2021年",
+          "desc": "恒大否认指控，发律师函威胁起诉，中国监管收紧做空"
+        },
+        {
+          "name": "危机爆发",
+          "period": "2021年9月",
+          "desc": "恒大正式债务违约，无法支付到期债券"
+        },
+        {
+          "name": "连锁反应",
+          "period": "2021-2023",
+          "desc": "中国地产股暴跌，地方政府财政压力，全球市场恐慌"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Andrew Left",
+          "role": "香橼研究创始人",
+          "action": "发布恒大做空报告，被中国证监会列入市场禁入名单"
+        },
+        {
+          "name": "许家印",
+          "role": "恒大集团创始人",
+          "action": "利用高杠杆扩张帝国，最终债务违约被捕"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_soros",
+          "connection": "索罗斯基金同期也关注中国地产泡沫，类似的宏观判断"
+        },
+        {
+          "personId": "p_dalio",
+          "connection": "桥水基金长期研究中国债务问题，多次预警中国'去杠杆'风险"
+        }
+      ],
+      "lesson": "做空新兴市场的政治风险极高——即使判断正确，政府干预和资本管制可能导致你无法获利。",
+      "outcome": "恒大债务违约超过3000亿美元。中国房地产行业系统性危机。香橼被中国市场禁入。"
+    },
+    {
+      "id": "case_boesky",
+      "category": "cat_insider",
+      "title": "1980年代伊万·博斯基内幕交易",
+      "titleEn": "Ivan Boesky Era",
+      "year": 1986,
+      "period": "1980s",
+      "icon": "💰",
+      "severity": 5,
+      "summary": "华尔街历史上最大的内幕交易丑闻，直接催生了现代内幕交易法律体系",
+      "description": "1980年代，套利商伊万·博斯基利用并购内幕信息进行交易，获利超过2亿美元。他的行为牵连了投行Drexel Burnham Lambert的迈克尔·米尔肯（垃圾债券之王）。1986年博斯基被捕并合作指证，直接导致了《内幕交易与证券欺诈处罚法》（1988年）的出台。",
+      "tactics": [
+        "并购信息套利——在并购公告前通过内幕信息大量买入目标公司股票",
+        "垃圾债融资——利用米尔肯的垃圾债网络为收购提供资金",
+        "信息付费——直接向投行人士付费获取未公开的并购信息",
+        "股票期权放大——利用期权杠杆放大内幕交易收益"
+      ],
+      "phases": [
+        {
+          "name": "积累",
+          "period": "1980-1985",
+          "desc": "博斯基通过并购套利积累了数亿美元财富"
+        },
+        {
+          "name": "巅峰",
+          "period": "1985-1986",
+          "desc": "年度收益超过1亿美元，成为华尔街最有名的套利商"
+        },
+        {
+          "name": "被捕",
+          "period": "1986年11月",
+          "desc": "SEC调查后博斯基被捕，同意罚款1亿美元并合作指证"
+        },
+        {
+          "name": "连锁反应",
+          "period": "1987-1990",
+          "desc": "米尔肯被捕，Drexel倒闭，华尔街大规模清洗"
+        }
+      ],
+      "figures": [
+        {
+          "name": "伊万·博斯基",
+          "role": "套利商",
+          "action": "利用内幕信息获利2亿，被判3年监禁，罚款1亿"
+        },
+        {
+          "name": "迈克尔·米尔肯",
+          "role": "Drexel Burnham",
+          "action": "垃圾债券之王，被牵连后判10年（后减为2年）"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_dimon",
+          "connection": "JPMorgan继承了Drexel时代的投行文化，现代合规体系部分源于此丑闻后的监管改革"
+        },
+        {
+          "personId": "p_schwarzman",
+          "connection": "黑石的并购业务模式需要严格遵守内幕交易法规，博斯基事件是前车之鉴"
+        },
+        {
+          "personId": "p_ackman",
+          "connection": "激进投资者的公开行动策略部分源于博斯基时代的教训——公开比秘密更安全"
+        }
+      ],
+      "lesson": "内幕交易的核心不是信息本身，而是信任关系——最危险的内幕交易发生在'朋友'之间。",
+      "outcome": "博斯基被判3年监禁。米尔肯被判10年（后减为2年）。1988年内幕交易处罚法出台。"
+    },
+    {
+      "id": "case_congress_trading",
+      "category": "cat_insider",
+      "title": "国会股票交易丑闻",
+      "titleEn": "Congressional Stock Trading",
+      "year": 2020,
+      "period": "2020-2024",
+      "icon": "🏛️",
+      "severity": 3,
+      "summary": "国会议员利用职务获取的非公开信息进行股票交易，2020年疫情听证期间尤为明显",
+      "description": "2020年，多家媒体调查发现国会议员在疫情闭门听证会后买卖相关股票。参议员理查德·伯尔在疫情初期抛售股票后被调查。虽然国会议员在法律上并未完全被禁止股票交易，但这种行为严重损害了公众信任。2022年通过《Stock Act》限制议员和美联储官员的股票交易。",
+      "tactics": [
+        "闭门听证会后交易——获取非公开政策信息后买卖相关股票",
+        "期权交易——利用杠杆放大信息差收益",
+        "配偶账户操作——通过配偶账户进行交易规避披露",
+        "行业ETF精准买卖——在特定行业政策变化前买入相关ETF"
+      ],
+      "phases": [
+        {
+          "name": "曝光",
+          "period": "2020年",
+          "desc": "媒体发现议员在疫情听证后交易医疗和科技股"
+        },
+        {
+          "name": "公众愤怒",
+          "period": "2021-2022",
+          "desc": "民意调查显示80%以上选民支持禁止议员炒股"
+        },
+        {
+          "name": "立法回应",
+          "period": "2022年",
+          "desc": "众议院通过Stock Act，禁止议员和美联储官员个股交易"
+        },
+        {
+          "name": "执行不力",
+          "period": "2023-2024",
+          "desc": "Stock Act在参议院受阻，大量议员继续交易股票"
+        }
+      ],
+      "figures": [
+        {
+          "name": "理查德·伯尔",
+          "role": "参议院情报委员会主席",
+          "action": "疫情初期抛售股票后被调查，否认有不当行为"
+        },
+        {
+          "name": "南希·佩洛西",
+          "role": "众议院议长",
+          "action": "丈夫Paul Pelosi的交易记录引发争议，佩洛西否认有内幕信息"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_pelosi",
+          "connection": "丈夫Paul Pelosi的交易记录成为国会股票交易争议的焦点人物"
+        },
+        {
+          "personId": "p_mcconnell",
+          "connection": "妻子Elaine Chao在交通部长任内涉及中国相关股票交易争议"
+        }
+      ],
+      "lesson": "内幕交易最难监管的地方不是华尔街，而是华盛顿——因为制定规则的人也是交易者。",
+      "outcome": "Stock Act部分通过但执行不力。公众对国会的信任度持续下降。"
+    },
+    {
+      "id": "case_archegos",
+      "category": "cat_insider",
+      "title": "2021年Archegos爆仓",
+      "titleEn": "Archegos Capital Blowup",
+      "year": 2021,
+      "period": "2021年3月",
+      "icon": "🏗️",
+      "severity": 5,
+      "summary": "Bill Hwang的Archegos通过掉期合约隐藏巨仓，爆仓后给华尔街银行造成超过100亿美元损失",
+      "description": "Archegos Capital创始人Bill Hwang（曾因内幕交易被禁入行业）通过掉期合约（Total Return Swap）绕过监管披露要求，秘密持有超过1000亿美元的股票头寸。2021年3月，ViacomCBS和Discovery股价暴跌触发追加保证金要求，Archegos无法满足，银行强行平仓造成超过100亿美元损失。",
+      "tactics": [
+        "掉期合约隐藏仓位——通过TRS避免5%披露门槛，秘密持有巨额头寸",
+        "高杠杆——5-8倍杠杆放大收益也放大风险",
+        "集中持仓——重仓少数股票，流动性风险极高",
+        "利用监管漏洞——家族办公室不受对冲基金监管要求的约束"
+      ],
+      "phases": [
+        {
+          "name": "秘密建仓",
+          "period": "2020-2021初",
+          "desc": "通过TRS秘密积累超过1000亿美元的股票头寸"
+        },
+        {
+          "name": "风险暴露",
+          "period": "2021年3月中旬",
+          "desc": "ViacomCBS增发导致股价暴跌，Archegos面临追加保证金"
+        },
+        {
+          "name": "爆仓",
+          "period": "2021年3月26日",
+          "desc": "银行强制平仓，市场抛售压力导致相关股票进一步暴跌"
+        },
+        {
+          "name": "清算",
+          "period": "2021年3月29日",
+          "desc": "Archegos宣布清算，银行损失超过100亿美元"
+        }
+      ],
+      "figures": [
+        {
+          "name": "Bill Hwang",
+          "role": "Archegos创始人",
+          "action": "曾因内幕交易被禁，通过家族办公室秘密重操旧业，爆仓后个人亏损"
+        },
+        {
+          "name": "多家华尔街银行",
+          "role": "Archegos的交易对手",
+          "action": "Nomura、Credit Suisse、UBS等银行分别损失20-55亿美元"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_dimon",
+          "connection": "JPMorgan因提前平仓避免了损失，成为少数赢家"
+        },
+        {
+          "personId": "p_fink",
+          "connection": "BlackRock在爆仓后的市场波动中提供了流动性"
+        },
+        {
+          "personId": "p_singer",
+          "connection": "Elliott Management等对冲基金从银行平仓引发的抛售中获利"
+        }
+      ],
+      "lesson": "监管的最大盲区不是被监管的对象，而是'不在监管范围内'的工具——掉期合约和家族办公室是两颗定时炸弹。",
+      "outcome": "银行损失超100亿美元。Credit Suisse因此事件声誉严重受损，最终被UBS收购。监管开始关注家族办公室和掉期合约。"
+    },
+    {
+      "id": "case_cdo",
+      "category": "cat_regulatory",
+      "title": "2008年CDO与次贷危机",
+      "titleEn": "CDO & Subprime Crisis",
+      "year": "2008",
+      "period": "2003-2009",
+      "icon": "📊",
+      "severity": 5,
+      "summary": "华尔街将次级房贷打包成AAA评级的CDO出售全球，评级机构的利益冲突是危机的核心",
+      "description": "2000年代初，华尔街投行将次级房贷打包成担保债务凭证（CDO），评级机构给予AAA评级后出售给全球投资者。当房地产泡沫破裂，这些'安全'资产变成废纸。雷曼兄弟倒闭，全球金融危机爆发。核心问题在于评级机构的利益冲突——发行人付费买评级。",
+      "tactics": [
+        "评级套利——利用评级机构的利益冲突获取虚高评级",
+        "风险分散神话——通过资产证券化'分散风险'，实际上将风险扩散到全球",
+        "CDO²嵌套——CDO的CDO，层层嵌套放大杠杆",
+        "CDS对冲——做空CDS的对冲基金最终获利，成为危机的受益者"
+      ],
+      "phases": [
+        {
+          "name": "疯狂放贷",
+          "period": "2003-2006",
+          "desc": "次贷标准急剧下降，NINJA贷款（无收入无工作无资产）泛滥"
+        },
+        {
+          "name": "证券化狂欢",
+          "period": "2005-2007",
+          "desc": "CDO发行量飙升，全球投资者抢购'AAA评级'产品"
+        },
+        {
+          "name": "泡沫破裂",
+          "period": "2007年",
+          "desc": "次贷违约率上升，CDO价值暴跌，全球银行巨额减记"
+        },
+        {
+          "name": "系统性崩溃",
+          "period": "2008年9月",
+          "desc": "雷曼倒闭，全球信贷冻结，股市崩盘，大衰退开始"
+        }
+      ],
+      "figures": [
+        {
+          "name": "华尔街投行",
+          "role": "CDO发行人",
+          "action": "高盛、摩根士丹利等既发行CDO又做空CDO，双重获利"
+        },
+        {
+          "name": "评级机构",
+          "role": "S&P/Moody's",
+          "action": "给予次贷CDO AAA评级，后被迫承认评级方法有缺陷"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_dimon",
+          "connection": "JPMorgan在危机中以'大而不倒'存活，收购了Bear Stearns和Washington Mutual"
+        },
+        {
+          "personId": "p_fink",
+          "connection": "BlackRock的债券基金在危机中暴跌，后被政府委托管理不良资产"
+        },
+        {
+          "personId": "p_powell",
+          "connection": "作为Fed理事亲历危机，后任主席应对类似的系统性风险"
+        },
+        {
+          "personId": "p_soros",
+          "connection": "2008年做空英镑的经验让他在次贷危机中也成功获利"
+        }
+      ],
+      "lesson": "当风险被'分散'到全球每个角落时，它不是消失了，而是变成系统性风险——一旦爆发，无人能幸免。",
+      "outcome": "雷曼倒闭。全球股市市值蒸发30万亿美元。Dodd-Frank法案出台。"
+    },
+    {
+      "id": "case_crypto_regulation",
+      "category": "cat_regulatory",
+      "title": "加密货币监管博弈",
+      "titleEn": "Crypto Regulatory Game",
+      "year": "2022",
+      "period": "2019-2024",
+      "icon": "₿",
+      "severity": 4,
+      "summary": "从FTX崩盘到政治捐款，加密行业如何通过游说从'法外之地'走向'合规化'",
+      "description": "加密货币行业长期游走在监管灰色地带。2022年FTX崩盘暴露了行业自我监管的失败。此后，加密行业转向政治游说，2024年成为大选重要议题。Coinbase、Ripple等公司通过大量政治捐款和合规化努力，推动加密货币融入主流金融体系。",
+      "tactics": [
+        "监管套利——利用各国监管差异，在没有明确规则的地方运营",
+        "政治捐款——2024年大选周期加密行业捐款超2亿美元，成为重要政治力量",
+        "合规化转型——从'code is law'转向与传统金融监管合作",
+        "叙事重塑——从'反建制'重新包装为'金融创新'和'美国竞争力'"
+      ],
+      "phases": [
+        {
+          "name": "法外之地",
+          "period": "2019-2021",
+          "desc": "DeFi和NFT狂潮，'去中心化金融'叙事掩盖了监管套利本质"
+        },
+        {
+          "name": "崩盘冲击",
+          "period": "2022年",
+          "desc": "Luna/FTX/Celsius相继崩盘，'自我监管'模式彻底失败"
+        },
+        {
+          "name": "政治转向",
+          "period": "2023-2024",
+          "desc": "加密行业政治捐款激增，成为两党争夺的中间力量"
+        },
+        {
+          "name": "合规化",
+          "period": "2024-2025",
+          "desc": "比特币ETF获批，SEC领导层更换，加密货币走向主流化"
+        }
+      ],
+      "figures": [
+        {
+          "name": "SBF (Sam Bankman-Fried)",
+          "role": "FTX创始人",
+          "action": "建立'有效利他主义'人设后挪用客户资金，被判25年"
+        },
+        {
+          "name": "Brian Armstrong",
+          "role": "Coinbase CEO",
+          "action": "积极推动加密合规化，Coinbase政治捐款超9000万美元"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_sacks",
+          "connection": "白宫加密沙皇，推动加密货币友好监管政策"
+        },
+        {
+          "personId": "p_thiel",
+          "connection": "比特币早期投资人，推动加密货币与传统金融融合"
+        },
+        {
+          "personId": "p_andreessen",
+          "connection": "a16z是加密行业最大的VC支持者之一"
+        },
+        {
+          "personId": "p_ellison",
+          "connection": "Oracle支持加密应用，与加密行业建立合作关系"
+        }
+      ],
+      "lesson": "监管套利是暂时的——当行业大到不能忽视时，要么被监管，要么通过游说制定有利于自己的规则。",
+      "outcome": "比特币ETF获批。SEC加密货币政策转向。加密行业成为美国政治新势力。"
+    },
+    {
+      "id": "case_spac",
+      "category": "cat_regulatory",
+      "title": "2020-2021年SPAC上市热潮",
+      "titleEn": "SPAC Boom",
+      "year": 2021,
+      "period": "2020-2022",
+      "icon": "📈",
+      "severity": 3,
+      "summary": "特殊目的收购公司（SPAC）成为IPO的替代通道，但大量SPAC最终破发，散户成为接盘者",
+      "description": "2020-2021年，SPAC（特殊目的收购公司）上市数量爆发式增长，成为企业绕过传统IPO审查的捷径。名人、政治家和华尔街大佬纷纷发起SPAC。但大量通过SPAC上市的公司在一年内破发（跌破发行价），散户投资者损失惨重。SPAC的结构性利益冲突——赞助人获得低价股（warrant）而散户承担全部风险——暴露了监管套利的本质。",
+      "tactics": [
+        "绕过IPO审查——SPAC上市后通过de-SPAC合并实现借壳上市，信息披露要求更低",
+        "名人效应——政治人物和名人发起SPAC吸引散户投资",
+        "赞助人利益冲突——SPAC赞助人获得20%的低价股和认股权证，与散户利益不一致",
+        "PIPE融资——合并前通过私募融资锁定机构投资者，散户在二级市场接盘"
+      ],
+      "phases": [
+        {
+          "name": "爆发",
+          "period": "2020年",
+          "desc": "SPAC IPO数量从2019年的59个暴增到248个"
+        },
+        {
+          "name": "狂热",
+          "period": "2021年Q1",
+          "desc": "单季度SPAC IPO数量超过100个，名人SPAC大量涌现"
+        },
+        {
+          "name": "破发潮",
+          "period": "2021年下半年",
+          "desc": "大量SPAC合并后股价暴跌，散户损失惨重"
+        },
+        {
+          "name": "退潮",
+          "period": "2022年",
+          "desc": "SEC收紧SPAC监管，IPO数量骤降80%以上"
+        }
+      ],
+      "figures": [
+        {
+          "name": "查德·里德",
+          "role": "体育界名人",
+          "action": "发起SPAC收购Fast,后被SEC调查"
+        },
+        {
+          "name": "Nikola创始人",
+          "role": "Trevor Milton",
+          "action": "通过SPAC上市后被指控欺诈，公司价值蒸发"
+        }
+      ],
+      "modernParallels": [
+        {
+          "personId": "p_ackman",
+          "connection": "Pershing Square发起过SPAC，但未能完成合并"
+        },
+        {
+          "personId": "p_sacks",
+          "connection": "推动SPAC改革和更宽松的资本筹集规则"
+        },
+        {
+          "personId": "p_schwarzman",
+          "connection": "黑石也参与了SPAC市场，但相对谨慎"
+        }
+      ],
+      "lesson": "SPAC的核心问题不是工具本身，而是结构性的利益冲突——当赞助人和散户站在赌桌的对立面时，散户注定输。",
+      "outcome": "SPAC市场大幅萎缩。SEC出台新规加强SPAC信息披露。散户投资者损失数十亿美元。"
+    }
+  ]
+}

@@ -1,0 +1,6046 @@
+[
+  {
+    "id": "p_trump",
+    "name": "Donald Trump",
+    "nameZh": "唐纳德·特朗普",
+    "role": "美国总统 (第47任)",
+    "nationality": "美国",
+    "birthYear": 1946,
+    "description": "房地产大亨出身的政治家，2017-2021和2025-任美国总统。核心权力节点，连接金融、媒体、科技等多条利益链。",
+    "groupIds": [
+      "g_trump",
+      "g_trump_family"
+    ],
+    "education": "宾夕法尼亚大学沃顿商学院 (BS)",
+    "netWorth": "$65亿",
+    "party": "共和党",
+    "leaning": "民粹派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "被起诉34项重罪（封口费案）",
+        "severity": "high"
+      },
+      {
+        "year": 2021,
+        "text": "第二次弹劾（煽动叛乱）",
+        "severity": "high"
+      },
+      {
+        "year": 2020,
+        "text": "涉嫌干预2020大选结果",
+        "severity": "high"
+      },
+      {
+        "year": 2019,
+        "text": "第一次弹劾（施压乌克兰调查拜登）",
+        "severity": "high"
+      },
+      {
+        "year": 2018,
+        "text": "Stormy Daniels封口费丑闻",
+        "severity": "medium"
+      },
+      {
+        "year": 1990,
+        "text": "Trump Taj Mahal赌场破产",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Trump Organization",
+        "role": "创始人/所有者",
+        "type": "corporate"
+      },
+      {
+        "name": "Truth Social",
+        "role": "拥有者",
+        "type": "corporate"
+      },
+      {
+        "name": "Mar-a-Lago",
+        "role": "私人俱乐部拥有者",
+        "type": "club"
+      }
+    ],
+    "socialMedia": {
+      "x": "@realDonaldTrump",
+      "followers": "8700万+"
+    },
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "棕榈滩",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "伦敦",
+        "country": "英国",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "减税",
+        "stance": "支持"
+      },
+      {
+        "issue": "加密货币",
+        "stance": "支持"
+      },
+      {
+        "issue": "贸易保护",
+        "stance": "支持"
+      },
+      {
+        "issue": "移民限制",
+        "stance": "支持"
+      },
+      {
+        "issue": "化石能源",
+        "stance": "支持"
+      },
+      {
+        "issue": "ESG投资",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "重返白宫并巩固权力",
+      "推翻建制派秩序",
+      "建立特朗普政治王朝"
+    ],
+    "interests": [
+      "个人法律豁免",
+      "MAGA运动领导权",
+      "商业帝国利益"
+    ],
+    "threats": [
+      "联邦司法追诉",
+      "共和党建制派背叛",
+      "选举失败"
+    ],
+    "resources": [
+      "基层选民铁票仓",
+      "Truth Social媒体平台",
+      "RNC控制权"
+    ],
+    "strategy": "民粹动员·媒体操控·直接对抗·忠诚测试",
+    "careerHistory": [
+      {
+        "org": "Trump Organization",
+        "role": "房地产开发商",
+        "sector": "other",
+        "start": 1971,
+        "end": 2015
+      },
+      {
+        "org": "The Apprentice (NBC)",
+        "role": "真人秀主持人",
+        "sector": "media",
+        "start": 2004,
+        "end": 2015
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "美国总统（第45任）",
+        "sector": "government",
+        "start": 2017,
+        "end": 2021
+      },
+      {
+        "org": "Truth Social",
+        "role": "创始人/所有者",
+        "sector": "media",
+        "start": 2022,
+        "end": 2025
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "美国总统（第47任）",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_musk",
+    "name": "Elon Musk",
+    "nameZh": "埃隆·马斯克",
+    "role": "Tesla/SpaceX/X CEO",
+    "nationality": "美国/南非",
+    "birthYear": 1971,
+    "description": "全球首富，Trump核心支持者。通过X平台影响舆论，DOGE部门实际操盘手。连接科技、媒体、政治三大领域。",
+    "groupIds": [
+      "g_tech",
+      "g_trump"
+    ],
+    "education": "宾夕法尼亚大学 (BS物理/经济学) · 斯坦福大学 (未完成PhD)",
+    "netWorth": "$2000亿+",
+    "party": "独立",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被指控非法投票动员（已撤诉）",
+        "severity": "medium"
+      },
+      {
+        "year": 2022,
+        "text": "收购Twitter后大规模裁员引发争议",
+        "severity": "medium"
+      },
+      {
+        "year": 2018,
+        "text": "SEC指控特斯拉私有化推文为证券欺诈",
+        "severity": "high"
+      },
+      {
+        "year": 2022,
+        "text": "称自己是言论自由绝对主义者却封禁记者",
+        "severity": "low"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Tesla",
+        "role": "CEO/产品架构师",
+        "type": "corporate"
+      },
+      {
+        "name": "SpaceX",
+        "role": "CEO/CTO",
+        "type": "corporate"
+      },
+      {
+        "name": "X Corp (Twitter)",
+        "role": "所有者/CTO",
+        "type": "corporate"
+      },
+      {
+        "name": "Neuralink",
+        "role": "联合创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "The Boring Company",
+        "role": "创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "DOGE",
+        "role": "负责人",
+        "type": "government"
+      }
+    ],
+    "socialMedia": {
+      "x": "@elonmusk",
+      "followers": "2.1亿+"
+    },
+    "locations": [
+      {
+        "city": "奥斯汀",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "旧金山湾区",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "布朗克斯维尔",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "加密货币",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI监管",
+        "stance": "反对"
+      },
+      {
+        "issue": "言论自由",
+        "stance": "支持"
+      },
+      {
+        "issue": "电动车",
+        "stance": "支持"
+      },
+      {
+        "issue": "火星殖民",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "多行星文明（火星殖民）",
+      "AI安全与自由发展",
+      "政府效率革命"
+    ],
+    "interests": [
+      "SpaceX政府合同",
+      "Tesla政策支持",
+      "X平台言论自由"
+    ],
+    "threats": [
+      "SEC监管",
+      "AI监管立法",
+      "劳工组织化"
+    ],
+    "resources": [
+      "万亿级市值",
+      "X/Twitter舆论平台",
+      "SpaceX技术垄断"
+    ],
+    "strategy": "技术颠覆·社交媒体操控·政府渗透·直接对抗监管",
+    "careerHistory": [
+      {
+        "org": "Zip2",
+        "role": "联合创始人",
+        "sector": "tech",
+        "start": 1995,
+        "end": 1999
+      },
+      {
+        "org": "X.com / PayPal",
+        "role": "联合创始人",
+        "sector": "tech",
+        "start": 1999,
+        "end": 2002
+      },
+      {
+        "org": "SpaceX",
+        "role": "CEO",
+        "sector": "tech",
+        "start": 2002,
+        "end": null
+      },
+      {
+        "org": "Tesla",
+        "role": "CEO",
+        "sector": "tech",
+        "start": 2004,
+        "end": null
+      },
+      {
+        "org": "DOGE (政府效率部)",
+        "role": "特别顾问",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_thiel",
+    "name": "Peter Thiel",
+    "nameZh": "彼得·蒂尔",
+    "role": "PayPal联合创始人 / 投资人",
+    "nationality": "美国/德国",
+    "birthYear": 1967,
+    "description": "PayPal帮核心，硅谷最公开的保守派。斯坦福校友网络关键节点。投资Facebook、Palantir，通过数据公司连接军方和情报体系。",
+    "groupIds": [
+      "g_tech",
+      "g_paypal_mafia",
+      "g_stanford",
+      "g_trump"
+    ],
+    "education": "斯坦福大学 (BA哲学) · 斯坦福法学院 (JD)",
+    "netWorth": "$120亿+",
+    "party": "共和党",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "推荐Vance为副总统引发建制派不满",
+        "severity": "medium"
+      },
+      {
+        "year": 2016,
+        "text": "RNC大会唯一支持Trump的硅谷巨头",
+        "severity": "medium"
+      },
+      {
+        "year": 2022,
+        "text": "称Google为「极端的敌人」",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Founders Fund",
+        "role": "创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Palantir",
+        "role": "联合创始人/董事长",
+        "type": "corporate"
+      },
+      {
+        "name": "Clarium Capital",
+        "role": "创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "斯坦福大学胡佛研究所",
+        "role": "顾问",
+        "type": "thinktank"
+      }
+    ],
+    "socialMedia": {
+      "x": "@peterthiel",
+      "followers": "180万+"
+    },
+    "locations": [
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "洛杉矶",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "新西兰",
+        "country": "新西兰",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI监管",
+        "stance": "反对"
+      },
+      {
+        "issue": "加密货币",
+        "stance": "支持"
+      },
+      {
+        "issue": "去中心化",
+        "stance": "支持"
+      },
+      {
+        "issue": "精英教育",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "建设自由主义技术乌托邦",
+      "反woke文化战争",
+      "培育下一代保守派科技精英"
+    ],
+    "interests": [
+      "AI军事应用",
+      "情报科技合同",
+      "加密货币自由"
+    ],
+    "threats": [
+      "AI监管",
+      "反垄断调查",
+      "进步派文化主导"
+    ],
+    "resources": [
+      "Palantir政府合同",
+      "投资组合（Facebook等）",
+      "智库网络"
+    ],
+    "strategy": "幕后操作·人才投资·跨领域布局·长期主义",
+    "careerHistory": [
+      {
+        "org": "Credit Suisse",
+        "role": "衍生品交易员",
+        "sector": "finance",
+        "start": 1993,
+        "end": 1996
+      },
+      {
+        "org": "PayPal",
+        "role": "联合创始人/CEO",
+        "sector": "tech",
+        "start": 1998,
+        "end": 2002
+      },
+      {
+        "org": "Palantir Technologies",
+        "role": "联合创始人/董事长",
+        "sector": "tech",
+        "start": 2003,
+        "end": null
+      },
+      {
+        "org": "Facebook/Meta",
+        "role": "早期投资人/董事",
+        "sector": "tech",
+        "start": 2004,
+        "end": 2022
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "过渡团队顾问",
+        "sector": "government",
+        "start": 2016,
+        "end": 2017
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_vance",
+    "name": "JD Vance",
+    "nameZh": "J.D.万斯",
+    "role": "美国副总统",
+    "nationality": "美国",
+    "birthYear": 1984,
+    "description": "Thiel门徒，Y Combinator背景。代表硅谷保守派进入权力核心。著《乡下人的悲歌》。",
+    "groupIds": [
+      "g_trump",
+      "g_tech"
+    ],
+    "education": "俄亥俄州立大学 (BA) · 耶鲁法学院 (JD)",
+    "netWorth": "$1000万-5000万",
+    "party": "共和党",
+    "leaning": "民粹派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "《乡下人的悲歌》被批评将阿巴拉契亚工人阶级困境简化为文化缺陷论",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Mithril Capital",
+        "role": "合伙人（已离职）",
+        "type": "corporate"
+      },
+      {
+        "name": "美国参议院",
+        "role": "参议员（俄亥俄州）",
+        "type": "government"
+      },
+      {
+        "name": "美国副总统办公室",
+        "role": "副总统",
+        "type": "government"
+      }
+    ],
+    "socialMedia": {
+      "x": "@JDVance",
+      "followers": "550万+"
+    },
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "辛辛那提",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "加密货币",
+        "stance": "支持"
+      },
+      {
+        "issue": "贸易保护",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "作为特朗普政治继承人",
+      "工人阶级经济议程",
+      "反科技巨头垄断"
+    ],
+    "interests": [
+      "MAGA运动延续",
+      "个人政治生涯",
+      "中西部工业利益"
+    ],
+    "threats": [
+      "特朗普阴影",
+      "建制派排斥",
+      "选民基础萎缩"
+    ],
+    "resources": [
+      "副总统职位",
+      "特朗普背书",
+      "畅销书影响力"
+    ],
+    "strategy": "民粹经济民族主义·文化战争·忠诚表演",
+    "careerHistory": [
+      {
+        "org": "Mithril Capital",
+        "role": "管理合伙人",
+        "sector": "finance",
+        "start": 2014,
+        "end": 2016
+      },
+      {
+        "org": "Revolution Ventures",
+        "role": "合伙人",
+        "sector": "finance",
+        "start": 2017,
+        "end": 2020
+      },
+      {
+        "org": "美国参议院",
+        "role": "俄亥俄州参议员",
+        "sector": "government",
+        "start": 2023,
+        "end": 2025
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "副总统",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_kushner",
+    "name": "Jared Kushner",
+    "nameZh": "贾里德·库什纳",
+    "role": "Trump女婿 / 地产商",
+    "nationality": "美国",
+    "birthYear": 1981,
+    "description": "Trump女婿，第一任期白宫高级顾问。库什纳家族与以色列和沙特资本关系密切。通过萨特夸家族办公室管理数十亿资产。",
+    "groupIds": [
+      "g_trump",
+      "g_trump_family"
+    ],
+    "education": "纽约大学 (BA) · 纽约大学法学院 (JD)",
+    "netWorth": "$9亿",
+    "party": "无党派",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2020,
+        "text": "利用白宫职位推动沙特等中东国家投资其公司",
+        "severity": "high"
+      },
+      {
+        "year": 2017,
+        "text": "安全clearance审查中隐瞒与外国官员的接触",
+        "severity": "high"
+      },
+      {
+        "year": 2019,
+        "text": "被《纽约时报》报道其公司从外国政府获得数十亿美元贷款",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Kushner Companies",
+        "role": "CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Affinity Partners",
+        "role": "创始人（沙特资本基金）",
+        "type": "corporate"
+      },
+      {
+        "name": "白宫",
+        "role": "前高级顾问",
+        "type": "government"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "新泽西州 Livingston",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "中东和平协议（亚伯拉罕协议）",
+        "stance": "支持"
+      },
+      {
+        "issue": "监狱改革",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "中东和平协议遗产",
+      "商业帝国扩张",
+      "特朗普关系维护"
+    ],
+    "interests": [
+      "中东投资",
+      "666 Fifth Avenue",
+      "特朗普政治庇护"
+    ],
+    "threats": [
+      "特朗普失势",
+      "商业债务",
+      "法律风险"
+    ],
+    "resources": [
+      "白宫经验",
+      "中东人脉",
+      "沙特投资"
+    ],
+    "strategy": "中东外交·家族商业·特朗普联盟·国际投资"
+  },
+  {
+    "id": "p_ivanka",
+    "name": "Ivanka Trump",
+    "nameZh": "伊万卡·特朗普",
+    "role": "Trump女儿 / 商人",
+    "nationality": "美国",
+    "birthYear": 1981,
+    "description": "Trump长女，第一任期白宫顾问。与库什纳的婚姻连接Trump家族和犹太商界网络。",
+    "groupIds": [
+      "g_trump",
+      "g_trump_family"
+    ],
+    "education": "宾夕法尼亚大学沃顿商学院 (BA)",
+    "netWorth": "$8亿",
+    "party": "无党派",
+    "leaning": "中间派",
+    "controversies": [
+      {
+        "year": 2021,
+        "text": "1月6日事件后曾短暂疏远父亲，被质疑政治投机",
+        "severity": "medium"
+      },
+      {
+        "year": 2018,
+        "text": "利用白宫职位推广个人品牌，被控违反伦理规定",
+        "severity": "medium"
+      },
+      {
+        "year": 2020,
+        "text": "Ivanka Trump品牌在海外工厂劳工条件遭批评",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Trump Organization",
+        "role": "前执行副总裁",
+        "type": "corporate"
+      },
+      {
+        "name": "Ivanka Trump Collection",
+        "role": "创始人（已关闭）",
+        "type": "corporate"
+      },
+      {
+        "name": "白宫",
+        "role": "前高级顾问",
+        "type": "government"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "迈阿密",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "女性经济赋权",
+        "stance": "支持"
+      },
+      {
+        "issue": "带薪产假",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "个人品牌建设",
+      "政治独立地位",
+      "商业利益保护"
+    ],
+    "interests": [
+      "品牌价值",
+      "家庭利益",
+      "社会地位"
+    ],
+    "threats": [
+      "家族法律风险",
+      "品牌受损",
+      "政治关联负面"
+    ],
+    "resources": [
+      "个人品牌",
+      "社交媒体影响力",
+      "家族人脉"
+    ],
+    "strategy": "品牌经营·适度政治参与·家族平衡"
+  },
+  {
+    "id": "p_rfj",
+    "name": "Robert F. Kennedy Jr.",
+    "nameZh": "小罗伯特·肯尼迪",
+    "role": "卫生与公众服务部部长",
+    "nationality": "美国",
+    "birthYear": 1954,
+    "description": "肯尼迪家族成员，环保律师转型反疫苗运动领袖。加入Trump内阁，代表传统民主党选区的跨界力量。",
+    "groupIds": [
+      "g_trump"
+    ],
+    "education": "哈佛大学 (BA) · 弗吉尼亚大学 (JD)",
+    "netWorth": "$5000万",
+    "party": "无党派（原民主党）",
+    "leaning": "民粹派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "反疫苗立场引发公共卫生担忧",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Children's Health Defense",
+        "role": "创始人/董事长",
+        "type": "foundation"
+      },
+      {
+        "name": "HHS",
+        "role": "部长",
+        "type": "government"
+      },
+      {
+        "name": "Kennedy家族",
+        "role": "成员",
+        "type": "club"
+      },
+      {
+        "name": "Waterkeeper Alliance",
+        "role": "创始人",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": {
+      "x": "@RobertFKennedyJr",
+      "followers": "520万+"
+    },
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "海恩尼斯港",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "疫苗选择权/反强制接种",
+        "stance": "支持"
+      },
+      {
+        "issue": "食品添加剂监管",
+        "stance": "支持"
+      },
+      {
+        "issue": "慢性病防治",
+        "stance": "支持"
+      },
+      {
+        "issue": "大型制药公司监管",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "颠覆民主党建制派",
+      "公共卫生议程",
+      "政治家族复兴"
+    ],
+    "interests": [
+      "疫苗安全话语权",
+      "环保政策",
+      "反企业垄断"
+    ],
+    "threats": [
+      "民主党排斥",
+      "被边缘化",
+      "选举失败"
+    ],
+    "resources": [
+      "肯尼迪家族品牌",
+      "环保运动基础",
+      "反建制选民"
+    ],
+    "strategy": "反建制叙事·跨党派吸引·公共卫生议题·家族遗产"
+  },
+  {
+    "id": "p_sacks",
+    "name": "David Sacks",
+    "nameZh": "大卫·萨克斯",
+    "role": "Craft Ventures合伙人 / 白宫AI与加密货币沙皇",
+    "nationality": "美国",
+    "birthYear": 1972,
+    "description": "PayPal前COO，Thiel密友。Trump政府AI和加密货币政策实际制定者。连接PayPal帮与当前权力核心。",
+    "groupIds": [
+      "g_tech",
+      "g_paypal_mafia",
+      "g_trump"
+    ],
+    "education": "斯坦福大学 (BA经济学) · 芝加哥大学法学院 (JD)",
+    "netWorth": "$5亿+",
+    "party": "共和党",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被任命为AI和加密货币沙皇引发利益冲突担忧",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Craft Ventures",
+        "role": "普通合伙人",
+        "type": "corporate"
+      },
+      {
+        "name": "PayPal",
+        "role": "前COO",
+        "type": "corporate"
+      },
+      {
+        "name": "白宫AI和加密货币委员会",
+        "role": "沙皇",
+        "type": "government"
+      }
+    ],
+    "socialMedia": {
+      "x": "@DavidSacks",
+      "followers": "110万+"
+    },
+    "locations": [
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "primary"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "加密货币",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI监管放松",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "加密货币合法化",
+      "硅谷-华盛顿桥梁",
+      "反woke科技政策"
+    ],
+    "interests": [
+      "加密监管改革",
+      "科技行业减税",
+      "言论自由保护"
+    ],
+    "threats": [
+      "SEC过度监管",
+      "民主党科技政策",
+      "AI安全主义"
+    ],
+    "resources": [
+      "Podcast影响力",
+      "PayPal帮人脉",
+      "Venture资本"
+    ],
+    "strategy": "媒体叙事塑造·政治游说·硅谷联盟建设",
+    "careerHistory": [
+      {
+        "org": "PayPal",
+        "role": "早期高管",
+        "sector": "tech",
+        "start": 1999,
+        "end": 2002
+      },
+      {
+        "org": "Craft Ventures",
+        "role": "创始合伙人",
+        "sector": "finance",
+        "start": 2017,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "AI事务高级顾问",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_andreessen",
+    "name": "Marc Andreessen",
+    "nameZh": "马克·安德森",
+    "role": "a16z联合创始人",
+    "nationality": "美国",
+    "birthYear": 1971,
+    "description": "网景联合创始人，硅谷顶级VC。a16z是加密货币和AI最大投资机构之一。公开支持Trump，代表科技资本与政治权力的结合。",
+    "groupIds": [
+      "g_tech",
+      "g_crypto"
+    ],
+    "education": "伊利诺伊大学 (BS计算机)",
+    "netWorth": "$17亿",
+    "party": "共和党（原民主党）",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "公开背书Trump，与硅谷民主党主流决裂",
+        "severity": "medium"
+      },
+      {
+        "year": 2023,
+        "text": "a16z被指利用代币投资利益输送，涉及多个加密项目",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "在社交媒体上激烈批评拜登政府AI政策",
+        "severity": "low"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Andreessen Horowitz (a16z)",
+        "role": "联合创始人/普通合伙人",
+        "type": "corporate"
+      },
+      {
+        "name": "Netscape",
+        "role": "联合创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Meta Platforms",
+        "role": "董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "Loudcloud/Opsware",
+        "role": "创始人",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": {
+      "x": "@pmarca",
+      "followers": "120万+"
+    },
+    "locations": [
+      {
+        "city": "阿瑟顿",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "Cedar Falls",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "加密货币",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI监管",
+        "stance": "反对"
+      },
+      {
+        "issue": "科技行业去监管",
+        "stance": "支持"
+      },
+      {
+        "issue": "科技反垄断",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "Web3/加密货币主流化",
+      "反监管科技生态",
+      "投资回报"
+    ],
+    "interests": [
+      "加密货币自由",
+      "AI发展自由",
+      "反垄断豁免"
+    ],
+    "threats": [
+      "SEC监管",
+      "AI安全立法",
+      "加密货币禁令"
+    ],
+    "resources": [
+      "a16z基金",
+      "科技投资组合",
+      "政治游说"
+    ],
+    "strategy": "风险投资·技术乐观主义·政治游说·媒体叙事"
+  },
+  {
+    "id": "p_altman",
+    "name": "Sam Altman",
+    "nameZh": "萨姆·奥特曼",
+    "role": "OpenAI CEO",
+    "nationality": "美国",
+    "birthYear": 1985,
+    "description": "OpenAI CEO，Y Combinator前总裁。斯坦福辍学生。代表AI时代新生权力中心，与Thiel有复杂关系（投资+竞争）。",
+    "groupIds": [
+      "g_tech",
+      "g_stanford"
+    ],
+    "education": "斯坦福大学（辍学）",
+    "netWorth": "$10亿+",
+    "party": "民主党",
+    "leaning": "进步派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "OpenAI董事会政变被短暂驱逐",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "OpenAI",
+        "role": "CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Y Combinator",
+        "role": "前总裁",
+        "type": "corporate"
+      },
+      {
+        "name": "Reddit",
+        "role": "前董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "Helion Energy",
+        "role": "投资人/董事长",
+        "type": "corporate"
+      },
+      {
+        "name": "Worldcoin",
+        "role": "投资人",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": {
+      "x": "@sama",
+      "followers": "340万+"
+    },
+    "locations": [
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "芝加哥",
+        "country": "美国",
+        "type": "birth"
+      },
+      {
+        "city": "纳帕谷",
+        "country": "美国",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI安全监管（合作式）",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI普遍基本收入",
+        "stance": "支持"
+      },
+      {
+        "issue": "核能发展",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI军事应用",
+        "stance": "中立"
+      },
+      {
+        "issue": "生物技术/延长寿命",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "AGI安全实现",
+      "OpenAI领导地位",
+      "AI治理话语权"
+    ],
+    "interests": [
+      "AI监管有利框架",
+      "算力获取",
+      "人才垄断"
+    ],
+    "threats": [
+      "AI安全事故",
+      "开源AI竞争",
+      "监管过度"
+    ],
+    "resources": [
+      "GPT技术领先",
+      "微软合作",
+      "AI治理影响力"
+    ],
+    "strategy": "技术领先·政府合作·安全叙事·人才垄断"
+  },
+  {
+    "id": "p_hoffman",
+    "name": "Reid Hoffman",
+    "nameZh": "里德·霍夫曼",
+    "role": "LinkedIn联合创始人 / a16z合伙人",
+    "nationality": "美国",
+    "birthYear": 1967,
+    "description": "LinkedIn联合创始人，PayPal帮成员。a16z合伙人。斯坦福校友。民主党支持者，但与Thiel保持硅谷内部对话。",
+    "groupIds": [
+      "g_tech",
+      "g_paypal_mafia",
+      "g_stanford"
+    ],
+    "education": "斯坦福大学 (BS) · 牛津大学 (MPhil)",
+    "netWorth": "$25亿",
+    "party": "民主党",
+    "leaning": "自由派",
+    "socialMedia": {
+      "x": "@reidhoffman",
+      "followers": "220万"
+    },
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被曝资助右翼科技评论者以影响舆论，引发党内批评",
+        "severity": "medium"
+      },
+      {
+        "year": 2019,
+        "text": "被Jeffrey Epstein受害者指认曾参加Epstein聚会",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "LinkedIn",
+        "role": "联合创始人/前执行副总裁",
+        "type": "corporate"
+      },
+      {
+        "name": "Andreessen Horowitz",
+        "role": "普通合伙人",
+        "type": "corporate"
+      },
+      {
+        "name": "PayPal",
+        "role": "前执行副总裁",
+        "type": "corporate"
+      },
+      {
+        "name": "Microsoft",
+        "role": "董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "Stanford University",
+        "role": "捐赠者",
+        "type": "board"
+      }
+    ],
+    "locations": [
+      {
+        "city": "硅谷",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "伯克利",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "斯坦福",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "全民基本收入",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI监管",
+        "stance": "支持"
+      },
+      {
+        "issue": "移民改革（技术移民）",
+        "stance": "支持"
+      },
+      {
+        "issue": "网络中立性",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "LinkedIn社交资本",
+      "民主党科技议程",
+      "AI伦理话语权"
+    ],
+    "interests": [
+      "科技行业监管清晰",
+      "民主党关系",
+      "AI伦理标准"
+    ],
+    "threats": [
+      "科技反垄断",
+      "LinkedIn衰退",
+      "政治风向转变"
+    ],
+    "resources": [
+      "LinkedIn网络",
+      "科技投资",
+      "民主党捐款"
+    ],
+    "strategy": "社会资本构建·政治捐款·AI伦理倡导",
+    "careerHistory": [
+      {
+        "org": "PayPal",
+        "role": "联合创始人/COO",
+        "sector": "tech",
+        "start": 1998,
+        "end": 2002
+      },
+      {
+        "org": "LinkedIn",
+        "role": "联合创始人/执行主席",
+        "sector": "tech",
+        "start": 2003,
+        "end": null
+      },
+      {
+        "org": "各类智库/倡议组织",
+        "role": "资助者/顾问",
+        "sector": "thinktank",
+        "start": 2015,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_luckey",
+    "name": "Palmer Luckey",
+    "nameZh": "帕尔默·拉基",
+    "role": "Anduril创始人",
+    "nationality": "美国",
+    "birthYear": 1992,
+    "description": "Oculus创始人，Anduril国防科技公司创始人。Thiel投资。代表硅谷-军工复合体的新兴力量。",
+    "groupIds": [
+      "g_tech",
+      "g_stanford"
+    ],
+    "education": "加州州立大学长滩分校（辍学）",
+    "netWorth": "$23亿+",
+    "party": "无党派",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "Anduril获得数十亿美元国防合同，被质疑科技巨头进入军工领域",
+        "severity": "medium"
+      },
+      {
+        "year": 2016,
+        "text": "被曝光秘密资助反希拉里政治组织Nimble America",
+        "severity": "high"
+      },
+      {
+        "year": 2017,
+        "text": "与Facebook/Oculus就VR专利诉讼产生法律纠纷",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Anduril Industries",
+        "role": "创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Oculus VR",
+        "role": "创始人（已离开）",
+        "type": "corporate"
+      },
+      {
+        "name": "Founders Fund",
+        "role": "被投资方",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": {
+      "x": "@PalmerLuckey",
+      "followers": "45万+"
+    },
+    "locations": [
+      {
+        "city": "尔湾",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "长滩",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "国防科技现代化",
+        "stance": "支持"
+      },
+      {
+        "issue": "边境安全科技",
+        "stance": "支持"
+      },
+      {
+        "issue": "科技军事化",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Anduril国防合同",
+      "军事AI主导地位",
+      "边境安全技术"
+    ],
+    "interests": [
+      "国防预算增加",
+      "AI军事应用自由",
+      "边境安全政策"
+    ],
+    "threats": [
+      "国防预算削减",
+      "AI军事伦理限制",
+      "竞争加剧"
+    ],
+    "resources": [
+      "Anduril技术",
+      "蒂尔投资",
+      "军方关系"
+    ],
+    "strategy": "国防科技创新·军事AI倡导·边境安全叙事"
+  },
+  {
+    "id": "p_dimon",
+    "name": "Jamie Dimon",
+    "nameZh": "杰米·戴蒙",
+    "role": "JPMorgan Chase CEO",
+    "nationality": "美国",
+    "birthYear": 1956,
+    "description": "美国最大银行CEO，华尔街最具影响力的银行家。与Trump关系复杂（批评但也在对话）。",
+    "groupIds": [
+      "g_finance"
+    ],
+    "education": "塔夫茨大学 (BA经济学) · 哈佛商学院 (MBA)",
+    "netWorth": "$20亿",
+    "party": "无党派",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "JPMorgan被指控在Epstein案件中角色不明",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "JPMorgan Chase",
+        "role": "CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "纽约联邦储备银行",
+        "role": "前董事",
+        "type": "government"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "金融监管",
+        "stance": "反对"
+      },
+      {
+        "issue": "气候变化",
+        "stance": "中立"
+      }
+    ],
+    "goals": [
+      "JPMorgan市场主导地位",
+      "有利的金融监管",
+      "系统性影响力"
+    ],
+    "interests": [
+      "银行监管放松",
+      "资本充足率灵活",
+      "市场竞争公平"
+    ],
+    "threats": [
+      "金融危机",
+      "监管收紧",
+      " fintech disruption"
+    ],
+    "resources": [
+      "美国最大银行",
+      "华盛顿游说团队",
+      "市场影响力"
+    ],
+    "strategy": "制度内运作·危机管理·监管适应·实用主义",
+    "careerHistory": [
+      {
+        "org": "Goldman Sachs",
+        "role": "管理层",
+        "sector": "finance",
+        "start": 1982,
+        "end": 1998
+      },
+      {
+        "org": "Bank One",
+        "role": "CEO",
+        "sector": "finance",
+        "start": 1998,
+        "end": 2004
+      },
+      {
+        "org": "JPMorgan Chase",
+        "role": "CEO/董事长",
+        "sector": "finance",
+        "start": 2004,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "经济顾问",
+        "sector": "government",
+        "start": 2017,
+        "end": 2021
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_fink",
+    "name": "Larry Fink",
+    "nameZh": "拉里·芬克",
+    "role": "BlackRock CEO",
+    "nationality": "美国",
+    "birthYear": 1952,
+    "description": "全球最大资产管理公司BlackRock CEO，管理超10万亿美元。通过ESG投资标准影响全球企业治理。",
+    "groupIds": [
+      "g_finance"
+    ],
+    "education": "加州大学洛杉矶分校 (BA) · 沃顿商学院 (MBA)",
+    "netWorth": "$12亿",
+    "party": "民主党",
+    "leaning": "自由派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "ESG投资策略被多州指控为「抵制化石能源」",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "BlackRock",
+        "role": "CEO/联合创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "世界经济论坛",
+        "role": "董事会成员",
+        "type": "club"
+      },
+      {
+        "name": "外交关系委员会",
+        "role": "成员",
+        "type": "thinktank"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "ESG投资",
+        "stance": "支持"
+      },
+      {
+        "issue": "气候变化",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "BlackRock ESG领导地位",
+      "被动投资主导",
+      "企业治理影响力"
+    ],
+    "interests": [
+      "ESG政策支持",
+      "指数基金增长",
+      "政府合同"
+    ],
+    "threats": [
+      "反ESG立法",
+      "被动基金规模限制",
+      "政治压力"
+    ],
+    "resources": [
+      "10万亿资产管理规模",
+      "企业投票权",
+      "全球投资网络"
+    ],
+    "strategy": "ESG叙事塑造·制度渗透·渐进变革·全球布局",
+    "careerHistory": [
+      {
+        "org": "First Boston",
+        "role": "抵押贷款证券化部门",
+        "sector": "finance",
+        "start": 1976,
+        "end": 1988
+      },
+      {
+        "org": "BlackRock",
+        "role": "创始人/CEO/董事长",
+        "sector": "finance",
+        "start": 1988,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "经济复苏顾问",
+        "sector": "government",
+        "start": 2009,
+        "end": 2010
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "战略与政策论坛成员",
+        "sector": "government",
+        "start": 2017,
+        "end": 2017
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_schwarzman",
+    "name": "Stephen Schwarzman",
+    "nameZh": "史蒂芬·施瓦茨曼",
+    "role": "Blackstone CEO",
+    "nationality": "美国",
+    "birthYear": 1947,
+    "description": "私募巨头Blackstone联合创始人。Trump密友和中坚金主。清华苏世民学院捐赠者，连接中美权力网络。",
+    "groupIds": [
+      "g_finance",
+      "g_trump"
+    ],
+    "education": "耶鲁大学 (BA) · 哈佛商学院 (MBA)",
+    "netWorth": "$400亿+",
+    "party": "共和党",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2020,
+        "text": "清华苏世民学院被批评为中国软实力工具",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Blackstone",
+        "role": "联合创始人/CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "清华苏世民学院",
+        "role": "捐赠者",
+        "type": "foundation"
+      },
+      {
+        "name": "Kennedy Center",
+        "role": "董事长",
+        "type": "board"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "北京",
+        "country": "中国",
+        "type": "activity"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "中美关系",
+        "stance": "中立"
+      },
+      {
+        "issue": "减税",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "维护Blackstone商业帝国",
+      "中美关系稳定",
+      "共和党建制派影响力"
+    ],
+    "interests": [
+      "私募基金税收优惠",
+      "中国市场准入",
+      "监管有利环境"
+    ],
+    "threats": [
+      "中美脱钩",
+      "资本利得税提高",
+      "反华尔街民粹情绪"
+    ],
+    "resources": [
+      "Blackstone万亿管理规模",
+      "中美两路人脉",
+      "政治捐款"
+    ],
+    "strategy": "低调幕后·跨党派关系·中美桥梁·慈善外交",
+    "careerHistory": [
+      {
+        "org": "Lehman Brothers",
+        "role": "全球并购业务主管",
+        "sector": "finance",
+        "start": 1972,
+        "end": 1985
+      },
+      {
+        "org": "Blackstone Group",
+        "role": "联合创始人/CEO/董事长",
+        "sector": "finance",
+        "start": 1985,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "战略与政策论坛主席",
+        "sector": "government",
+        "start": 2017,
+        "end": 2017
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "总统情报顾问委员会成员",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_hamm",
+    "name": "Harold Hamm",
+    "nameZh": "哈罗德·哈姆",
+    "role": "Continental Resources CEO",
+    "nationality": "美国",
+    "birthYear": 1945,
+    "description": "美国最大独立石油生产商之一。Trump能源政策核心顾问。代表传统能源势力在政府中的直接代言人。",
+    "groupIds": [
+      "g_oil",
+      "g_trump"
+    ],
+    "education": "未上大学",
+    "netWorth": "$200亿",
+    "party": "共和党",
+    "leaning": "保守派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被曝利用Trump关系推动有利于石油行业的政策",
+        "severity": "medium"
+      },
+      {
+        "year": 2022,
+        "text": "与前妻的离婚案涉及百亿美元财产分割",
+        "severity": "medium"
+      },
+      {
+        "year": 2012,
+        "text": "被控在北达科他州巴肯油田运营中造成环境污染",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Continental Resources",
+        "role": "CEO/创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Domestic Energy Producers Alliance",
+        "role": "创始人/主席",
+        "type": "thinktank"
+      },
+      {
+        "name": "Trump Energy Advisory Council",
+        "role": "成员",
+        "type": "government"
+      },
+      {
+        "name": "Hamm Institute for American Energy",
+        "role": "创始人",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "俄克拉荷马城",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "利奇菲尔德",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "石油天然气开采",
+        "stance": "支持"
+      },
+      {
+        "issue": "Keystone XL管道",
+        "stance": "支持"
+      },
+      {
+        "issue": "巴黎气候协定",
+        "stance": "反对"
+      },
+      {
+        "issue": "碳排放限制",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "扩大石油生产",
+      "有利能源政策",
+      "北美能源独立"
+    ],
+    "interests": [
+      "放松环保监管",
+      "Keystone管道",
+      "化石燃料补贴"
+    ],
+    "threats": [
+      "绿色能源转型",
+      "碳税立法",
+      "监管收紧"
+    ],
+    "resources": [
+      "Continental Resources",
+      "能源行业游说",
+      "共和党关系"
+    ],
+    "strategy": "行业游说·政治捐款·能源独立叙事",
+    "careerHistory": [
+      {
+        "org": "Continental Resources",
+        "role": "创始人/董事长",
+        "sector": "energy",
+        "start": 1967,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "能源顾问",
+        "sector": "government",
+        "start": 2016,
+        "end": 2021
+      },
+      {
+        "org": "Trump能源顾问委员会",
+        "role": "成员",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_rockefeller_d",
+    "name": "David Rockefeller",
+    "nameZh": "大卫·洛克菲勒",
+    "role": "Chase Manhattan银行前CEO",
+    "nationality": "美国",
+    "birthYear": 1915,
+    "description": "已故（2017）。洛克菲勒家族族长，大通曼哈顿银行前CEO。三边委员会和外交关系委员会核心人物。代表20世纪金融石油势力的顶峰。",
+    "groupIds": [
+      "g_finance",
+      "g_oil"
+    ],
+    "education": "布朗大学 (BA) · 芝加哥大学 (PhD)",
+    "netWorth": "家族财富（个人约$33亿，2017年）",
+    "party": "共和党",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2002,
+        "text": "被阴谋论者指控为全球精英网络的核心人物",
+        "severity": "low"
+      },
+      {
+        "year": 1979,
+        "text": "因伊朗革命期间Chase银行与伊朗政府的关系受到调查",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Chase Manhattan Bank",
+        "role": "前CEO/董事长",
+        "type": "corporate"
+      },
+      {
+        "name": "Council on Foreign Relations",
+        "role": "名誉主席",
+        "type": "thinktank"
+      },
+      {
+        "name": "Trilateral Commission",
+        "role": "创始人/名誉主席",
+        "type": "thinktank"
+      },
+      {
+        "name": "Rockefeller Foundation",
+        "role": "家族成员",
+        "type": "foundation"
+      },
+      {
+        "name": "Museum of Modern Art",
+        "role": "董事会成员",
+        "type": "board"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "国际主义/全球合作",
+        "stance": "支持"
+      },
+      {
+        "issue": "自由贸易",
+        "stance": "支持"
+      },
+      {
+        "issue": "慈善事业",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "家族金融遗产",
+      "全球金融影响力",
+      "慈善基金会"
+    ],
+    "interests": [
+      "金融稳定",
+      "全球主义",
+      "家族声誉"
+    ],
+    "threats": [
+      "家族衰落",
+      "反全球化",
+      "金融监管"
+    ],
+    "resources": [
+      "洛克菲勒基金会",
+      "金融人脉",
+      "全球网络"
+    ],
+    "strategy": "全球主义·金融外交·慈善传承·低调影响"
+  },
+  {
+    "id": "p_rice",
+    "name": "Condoleezza Rice",
+    "nameZh": "康多莉扎·赖斯",
+    "role": "斯坦福大学教授 / 前国务卿",
+    "nationality": "美国",
+    "birthYear": 1954,
+    "description": "前国务卿，现任斯坦福大学胡佛研究所所长。斯坦福网络的关键政治节点。Chevron董事会成员，连接学术界、军方和企业界。",
+    "groupIds": [
+      "g_stanford",
+      "g_thinktank",
+      "g_oil"
+    ],
+    "education": "丹佛大学 (BA) · 圣母大学 (MA) · 丹佛大学 (PhD)",
+    "netWorth": "$800万",
+    "party": "共和党",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2003,
+        "text": "作为国家安全顾问推动伊拉克战争，战后未发现大规模杀伤性武器",
+        "severity": "high"
+      },
+      {
+        "year": 2005,
+        "text": "在9/11事件前被指忽视恐怖主义威胁情报",
+        "severity": "high"
+      },
+      {
+        "year": 2014,
+        "text": "在Chevron石油管道命名仪式上发言引发利益冲突批评",
+        "severity": "low"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Stanford University",
+        "role": "教授/前教务长",
+        "type": "board"
+      },
+      {
+        "name": "Hoover Institution",
+        "role": "前所长",
+        "type": "thinktank"
+      },
+      {
+        "name": "Chevron",
+        "role": "董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "Boeing",
+        "role": "董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "George W. Bush Presidential Center",
+        "role": "董事会成员",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "斯坦福/帕洛阿尔托",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "伯明翰",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "强硬外交/军事干预",
+        "stance": "支持（有条件）"
+      },
+      {
+        "issue": "教育改革",
+        "stance": "支持"
+      },
+      {
+        "issue": "对俄强硬政策",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "斯坦福胡佛研究所影响力",
+      "共和党外交政策",
+      "国家安全话语权"
+    ],
+    "interests": [
+      "学术自由",
+      "对华强硬政策",
+      "国防政策制定"
+    ],
+    "threats": [
+      "学术界左倾",
+      "共和党内斗",
+      "外交危机"
+    ],
+    "resources": [
+      "胡佛研究所",
+      "国务卿经验",
+      "共和党关系"
+    ],
+    "strategy": "学术智库·外交经验·共和党建制派·对华鹰派",
+    "careerHistory": [
+      {
+        "org": "斯坦福大学",
+        "role": "教授/教务长",
+        "sector": "academic",
+        "start": 1981,
+        "end": 1993
+      },
+      {
+        "org": "Chevron",
+        "role": "董事会成员",
+        "sector": "energy",
+        "start": 1991,
+        "end": 2001
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "国家安全顾问",
+        "sector": "government",
+        "start": 2001,
+        "end": 2005
+      },
+      {
+        "org": "美国国务院",
+        "role": "国务卿",
+        "sector": "government",
+        "start": 2005,
+        "end": 2009
+      },
+      {
+        "org": "Hoover Institution",
+        "role": "高级研究员",
+        "sector": "thinktank",
+        "start": 2009,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_koch_d",
+    "name": "Charles Koch",
+    "nameZh": "查尔斯·科赫",
+    "role": "Koch Industries CEO",
+    "nationality": "美国",
+    "birthYear": 1935,
+    "description": "科赫工业CEO，美国最大私营企业之一。通过Americans for Prosperity等组织构建庞大的保守派政治网络。石油管道和化工巨头。",
+    "groupIds": [
+      "g_oil",
+      "g_thinktank"
+    ],
+    "education": "麻省理工学院 (BS/MS化学工程)",
+    "netWorth": "$650亿+",
+    "party": "共和党",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2020,
+        "text": "Koch Industries被指控排放超标多年",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Koch Industries",
+        "role": "CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Americans for Prosperity",
+        "role": "主要资助者",
+        "type": "thinktank"
+      },
+      {
+        "name": "Cato Institute",
+        "role": "资助者",
+        "type": "thinktank"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "威奇托",
+        "country": "美国",
+        "type": "primary"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "减税",
+        "stance": "支持"
+      },
+      {
+        "issue": "化石能源",
+        "stance": "支持"
+      },
+      {
+        "issue": "监管放松",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "自由市场政策",
+      "减税减支",
+      "保守派司法任命"
+    ],
+    "interests": [
+      "化石燃料利益",
+      "反工会立法",
+      "小政府理念"
+    ],
+    "threats": [
+      "绿色新政",
+      "财富税",
+      "进步派政治"
+    ],
+    "resources": [
+      "Koch Industries",
+      "Americans for Prosperity",
+      "政治捐款网络"
+    ],
+    "strategy": "长期意识形态投资·草根组织·智库网络·政治捐款",
+    "careerHistory": [
+      {
+        "org": "Koch Industries",
+        "role": "执行副总裁/董事长",
+        "sector": "energy",
+        "start": 1970,
+        "end": null
+      },
+      {
+        "org": "Cato Institute",
+        "role": "创始人/资助者",
+        "sector": "thinktank",
+        "start": 1977,
+        "end": null
+      },
+      {
+        "org": "Americans for Prosperity",
+        "role": "资助者",
+        "sector": "thinktank",
+        "start": 2004,
+        "end": null
+      },
+      {
+        "org": "Stand Together Chamber of Commerce",
+        "role": "创始人",
+        "sector": "thinktank",
+        "start": 2019,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_murdoch",
+    "name": "Lachlan Murdoch",
+    "nameZh": "拉克兰·默多克",
+    "role": "Fox Corporation / News Corp CEO",
+    "nationality": "美国/澳大利亚",
+    "birthYear": 1971,
+    "description": "传媒大亨鲁珀特·默多克之子。掌控Fox News等右翼媒体。Trump的主要媒体盟友（关系时有波动）。",
+    "groupIds": [
+      "g_media"
+    ],
+    "education": "普林斯顿大学 (BA哲学)",
+    "netWorth": "$30亿",
+    "party": "无党派",
+    "leaning": "保守派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "Fox News被Dominion Voting Systems起诉诽谤并支付7.87亿美元和解",
+        "severity": "high"
+      },
+      {
+        "year": 2024,
+        "text": "与父Rupert Murdoch就媒体帝国继承权产生公开矛盾",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "被控利用Fox News为Trump竞选提供不公平媒体覆盖",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Fox Corporation",
+        "role": "执行董事长/CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "News Corp",
+        "role": "执行董事长",
+        "type": "corporate"
+      },
+      {
+        "name": "Nova Entertainment",
+        "role": "前董事长",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "悉尼",
+        "country": "澳大利亚",
+        "type": "property"
+      },
+      {
+        "city": "伦敦",
+        "country": "英国",
+        "type": "property"
+      },
+      {
+        "city": "墨尔本",
+        "country": "澳大利亚",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "媒体所有权去监管",
+        "stance": "支持"
+      },
+      {
+        "issue": "保守派议程",
+        "stance": "支持"
+      },
+      {
+        "issue": "媒体诽谤法改革",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "媒体帝国控制权",
+      "保守派叙事塑造",
+      "商业利益保护"
+    ],
+    "interests": [
+      "反垄断豁免",
+      "媒体监管有利",
+      "政治影响力"
+    ],
+    "threats": [
+      "家族内斗",
+      "流媒体竞争",
+      "广告收入下降"
+    ],
+    "resources": [
+      "Fox News",
+      "News Corp",
+      "WSJ"
+    ],
+    "strategy": "叙事塑造·政治联盟·家族王朝·媒体垄断"
+  },
+  {
+    "id": "p_zuckerberg",
+    "name": "Mark Zuckerberg",
+    "nameZh": "马克·扎克伯格",
+    "role": "Meta CEO",
+    "nationality": "美国",
+    "birthYear": 1984,
+    "description": "Meta/Facebook CEO。Thiel早期投资人（首次天使投资50万美元）。通过Facebook平台影响全球舆论和政治进程。",
+    "groupIds": [
+      "g_tech",
+      "g_media"
+    ],
+    "education": "哈佛大学（辍学）",
+    "netWorth": "$1700亿+",
+    "party": "无党派",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "Meta因反垄断被罚$13亿",
+        "severity": "high"
+      },
+      {
+        "year": 2018,
+        "text": "Cambridge Analytica数据隐私丑闻",
+        "severity": "high"
+      }
+    ],
+    "socialMedia": {
+      "x": "@Meta",
+      "followers": "1200万"
+    },
+    "orgs": [
+      {
+        "name": "Meta Platforms",
+        "role": "CEO/董事长/创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Chan Zuckerberg Initiative",
+        "role": "联合创始人",
+        "type": "foundation"
+      },
+      {
+        "name": "Breakthrough Energy",
+        "role": "成员",
+        "type": "foundation"
+      }
+    ],
+    "locations": [
+      {
+        "city": "门洛帕克",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "卡梅尔",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "怀特普莱恩斯",
+        "country": "美国",
+        "type": "birth"
+      },
+      {
+        "city": "考艾岛",
+        "country": "美国",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI发展",
+        "stance": "支持"
+      },
+      {
+        "issue": "元宇宙/虚拟现实",
+        "stance": "支持"
+      },
+      {
+        "issue": "互联网监管改革",
+        "stance": "中立（呼吁新框架）"
+      },
+      {
+        "issue": "内容审查改革",
+        "stance": "中立"
+      }
+    ],
+    "goals": [
+      "Meta平台主导地位",
+      "元宇宙愿景",
+      "监管适应"
+    ],
+    "interests": [
+      "平台责任豁免（230条款）",
+      "AI发展自由",
+      "VR/AR市场"
+    ],
+    "threats": [
+      "反垄断拆分",
+      "隐私立法",
+      "TikTok竞争"
+    ],
+    "resources": [
+      "30亿用户平台",
+      "AI基础设施",
+      "政治捐款"
+    ],
+    "strategy": "技术迭代·政治适应·监管游说·全球扩张"
+  },
+  {
+    "id": "p_bannon",
+    "name": "Steve Bannon",
+    "nameZh": "史蒂夫·班农",
+    "role": "前白宫首席策略师",
+    "nationality": "美国",
+    "birthYear": 1953,
+    "description": "Breitbart News前执行主席，Trump 2016竞选CEO。代表民粹主义-民族主义意识形态力量。前高盛银行家。",
+    "groupIds": [
+      "g_trump",
+      "g_media",
+      "g_finance"
+    ],
+    "education": "弗吉尼亚理工学院 (BS) · 乔治城大学 (MA国家安全研究) · 哈佛法学院 (MBA未完成)",
+    "netWorth": "$5000万",
+    "party": "共和党",
+    "leaning": "民粹派",
+    "controversies": [
+      {
+        "year": 2022,
+        "text": "因藐视国会罪被定罪",
+        "severity": "high"
+      },
+      {
+        "year": 2020,
+        "text": "因欺诈指控被捕",
+        "severity": "high"
+      },
+      {
+        "year": 2018,
+        "text": "被控洗钱和阴谋罪",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Breitbart News",
+        "role": "前执行主席",
+        "type": "media"
+      },
+      {
+        "name": "高盛",
+        "role": "前投资银行家",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": {
+      "x": "@WarRoomPandemic",
+      "followers": "100万+"
+    },
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "activity"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "贸易保护",
+        "stance": "支持"
+      },
+      {
+        "issue": "反全球化",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "摧毁建制派",
+      "右翼民粹全球运动",
+      "媒体叙事革命"
+    ],
+    "interests": [
+      "民粹运动领导权",
+      "反全球化议程",
+      "文化战争胜利"
+    ],
+    "threats": [
+      "司法追诉",
+      "被边缘化",
+      "特朗普切割"
+    ],
+    "resources": [
+      "右翼媒体网络",
+      "国际民粹人脉",
+      "基层动员能力"
+    ],
+    "strategy": "文化战争·媒体颠覆·国际联盟·不择手段",
+    "careerHistory": [
+      {
+        "org": "美国海军",
+        "role": "军官",
+        "sector": "military",
+        "start": 1976,
+        "end": 1983
+      },
+      {
+        "org": "Goldman Sachs",
+        "role": "投资银行家",
+        "sector": "finance",
+        "start": 1990,
+        "end": 1994
+      },
+      {
+        "org": "Breitbart News",
+        "role": "执行主席",
+        "sector": "media",
+        "start": 2012,
+        "end": 2017
+      },
+      {
+        "org": "白宫",
+        "role": "首席策略师",
+        "sector": "government",
+        "start": 2017,
+        "end": 2017
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_soros",
+    "name": "George Soros",
+    "nameZh": "乔治·索罗斯",
+    "role": "量子基金创始人",
+    "nationality": "美国/匈牙利",
+    "birthYear": 1930,
+    "description": "金融大鳄，开放社会基金会创始人。民主派最大金主之一。Trump和右翼势力的主要意识形态对手。",
+    "groupIds": [
+      "g_finance"
+    ],
+    "education": "伦敦政治经济学院 (BSc/PhD)",
+    "netWorth": "$72亿",
+    "party": "民主党",
+    "leaning": "进步派",
+    "controversies": [
+      {
+        "year": 1992,
+        "text": "做空英镑引发欧洲货币危机",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "开放社会基金会",
+        "role": "创始人/主席",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "Bedford",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "布达佩斯",
+        "country": "匈牙利",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "开放社会/移民",
+        "stance": "支持"
+      },
+      {
+        "issue": "民主化/人权",
+        "stance": "支持"
+      },
+      {
+        "issue": "药物政策改革",
+        "stance": "支持"
+      },
+      {
+        "issue": "死刑废除",
+        "stance": "支持"
+      },
+      {
+        "issue": "威权主义",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "开放社会全球化",
+      "遏制右翼民粹",
+      "民主制度推广"
+    ],
+    "interests": [
+      "开放边界",
+      "法治国际化",
+      "进步派议程"
+    ],
+    "threats": [
+      "右翼民粹浪潮",
+      "专制主义扩张",
+      "反索罗斯运动"
+    ],
+    "resources": [
+      "开放社会基金会",
+      "量子基金资本",
+      "全球NGO网络"
+    ],
+    "strategy": "基金会资助·政治捐款·学术网络·全球运动",
+    "careerHistory": [
+      {
+        "org": "Soros Fund Management",
+        "role": "创始人/主席",
+        "sector": "finance",
+        "start": 1970,
+        "end": 2000
+      },
+      {
+        "org": "Quantum Fund",
+        "role": "创始人",
+        "sector": "finance",
+        "start": 1973,
+        "end": 2011
+      },
+      {
+        "org": "Open Society Foundations",
+        "role": "创始人/主席",
+        "sector": "thinktank",
+        "start": 1993,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_gabbard",
+    "name": "Tulsi Gabbard",
+    "nameZh": "图尔西·加巴德",
+    "role": "国家情报总监",
+    "nationality": "美国",
+    "birthYear": 1981,
+    "description": "前民主党众议员转为Trump支持者。情报体系改革者。代表党内跨界力量。",
+    "groupIds": [
+      "g_trump"
+    ],
+    "education": "夏威夷太平洋大学（辍学）",
+    "netWorth": "$500万",
+    "party": "共和党（原民主党）",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被列入俄罗斯联邦安全局监控名单，被美方质疑其忠诚度",
+        "severity": "high"
+      },
+      {
+        "year": 2023,
+        "text": "频繁出现在Tucker Carlson等右翼媒体，被批传播亲俄叙事",
+        "severity": "medium"
+      },
+      {
+        "year": 2020,
+        "text": "被民主党同僚指控为俄罗斯资产",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "美国国家情报总监办公室",
+        "role": "国家情报总监",
+        "type": "government"
+      },
+      {
+        "name": "美国众议院",
+        "role": "前众议员（夏威夷州）",
+        "type": "government"
+      },
+      {
+        "name": "美国陆军国民警卫队",
+        "role": "少校",
+        "type": "government"
+      },
+      {
+        "name": "Democratic National Committee",
+        "role": "前副主席（已退出）",
+        "type": "government"
+      }
+    ],
+    "socialMedia": {
+      "x": "@TulsiGabbard",
+      "followers": "280万+"
+    },
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "檀香山",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "莱卢阿",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "反战/反军事干预",
+        "stance": "支持"
+      },
+      {
+        "issue": "情报机构改革",
+        "stance": "支持"
+      },
+      {
+        "issue": "言论自由",
+        "stance": "支持"
+      },
+      {
+        "issue": "对俄缓和",
+        "stance": "支持"
+      },
+      {
+        "issue": "大规模监控",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "反建制政治生涯",
+      "反战外交议程",
+      "跨党派吸引力"
+    ],
+    "interests": [
+      "军事外交改革",
+      "公民自由",
+      "反干预主义"
+    ],
+    "threats": [
+      "民主党排斥",
+      "共和党怀疑",
+      "政治边缘化"
+    ],
+    "resources": [
+      "军人背景",
+      "反战选民",
+      "媒体曝光"
+    ],
+    "strategy": "反战叙事·跨党派定位·军事背景·社交媒体",
+    "careerHistory": [
+      {
+        "org": "美国陆军国民警卫队",
+        "role": "军官",
+        "sector": "military",
+        "start": 2003,
+        "end": 2020
+      },
+      {
+        "org": "美国众议院",
+        "role": "夏威夷州众议员",
+        "sector": "government",
+        "start": 2013,
+        "end": 2021
+      },
+      {
+        "org": "美国国家情报总监办公室",
+        "role": "国家情报总监",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_ramaswamy",
+    "name": "Vivek Ramaswamy",
+    "nameZh": "维韦克·拉马斯瓦米",
+    "role": "DOGE联合负责人",
+    "nationality": "美国",
+    "birthYear": 1985,
+    "description": "生物制药企业家，Trump初期竞选对手后转为盟友。DOGE联合负责人。与Musk紧密合作削减联邦政府。",
+    "groupIds": [
+      "g_trump",
+      "g_tech"
+    ],
+    "education": "哈佛大学 (BA) · 耶鲁法学院 (JD)",
+    "netWorth": "$10亿",
+    "party": "共和党",
+    "leaning": "自由意志派",
+    "controversies": [
+      {
+        "year": 2025,
+        "text": "DOGE削减行动被多个联邦法官裁定可能违法",
+        "severity": "high"
+      },
+      {
+        "year": 2024,
+        "text": "竞选期间多次提出激进的政府削减方案被批不切实际",
+        "severity": "medium"
+      },
+      {
+        "year": 2023,
+        "text": "被质疑制药公司Roivant的成功主要依赖其家族关系",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "DOGE",
+        "role": "联合负责人",
+        "type": "government"
+      },
+      {
+        "name": "Roivant Sciences",
+        "role": "创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Strive Asset Management",
+        "role": "创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Ohio Governor Campaign",
+        "role": "2026州长候选人",
+        "type": "government"
+      }
+    ],
+    "socialMedia": {
+      "x": "@VivekGRamaswamy",
+      "followers": "350万+"
+    },
+    "locations": [
+      {
+        "city": "哥伦布",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "辛辛那提",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "削减联邦政府规模",
+        "stance": "支持"
+      },
+      {
+        "issue": "反ESG投资",
+        "stance": "支持"
+      },
+      {
+        "issue": "废除联邦机构",
+        "stance": "支持"
+      },
+      {
+        "issue": "移民限制",
+        "stance": "支持"
+      },
+      {
+        "issue": "反DEI",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "政治影响力",
+      "反woke文化战争",
+      "商业利益"
+    ],
+    "interests": [
+      "反ESG",
+      "反DEI",
+      "政府效率"
+    ],
+    "threats": [
+      "政治经验不足",
+      "选民基础有限",
+      "商业冲突"
+    ],
+    "resources": [
+      "商业成功",
+      "反woke叙事",
+      "特朗普支持"
+    ],
+    "strategy": "文化战争·反建制创业·媒体曝光·政治投机",
+    "careerHistory": [
+      {
+        "org": "Roivant Sciences",
+        "role": "创始人/CEO",
+        "sector": "finance",
+        "start": 2014,
+        "end": 2023
+      },
+      {
+        "org": "Strive Asset Management",
+        "role": "创始人/执行主席",
+        "sector": "finance",
+        "start": 2022,
+        "end": 2024
+      },
+      {
+        "org": "DOGE (政府效率部)",
+        "role": "联合负责人",
+        "sector": "government",
+        "start": 2024,
+        "end": 2025
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_grove",
+    "name": "Andy Grove",
+    "nameZh": "安迪·格鲁夫",
+    "role": "Intel前CEO (已故)",
+    "nationality": "美国/匈牙利",
+    "birthYear": 1936,
+    "description": "已故（2016）。Intel第三任CEO，'只有偏执狂才能生存'。硅谷先驱，与Thiel同为匈牙利移民背景。",
+    "groupIds": [
+      "g_tech"
+    ],
+    "education": "纽约城市学院 (BS) · 加州大学伯克利分校 (PhD)",
+    "netWorth": "$40亿",
+    "party": "无党派",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2005,
+        "text": "被指控在Intel任职期间反对美国芯片制造业外迁政策",
+        "severity": "low"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Intel",
+        "role": "前CEO/董事长/联合创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Intel Foundation",
+        "role": "捐赠者",
+        "type": "foundation"
+      },
+      {
+        "name": "International Rescue Committee",
+        "role": "捐赠者",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "硅谷",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "布达佩斯",
+        "country": "匈牙利",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "美国制造业回流",
+        "stance": "支持"
+      },
+      {
+        "issue": "半导体产业政策",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Intel技术复兴",
+      "美国芯片制造",
+      "制造业回流"
+    ],
+    "interests": [
+      "芯片补贴",
+      "技术人才培养",
+      "竞争公平"
+    ],
+    "threats": [
+      "技术落后",
+      "竞争加剧",
+      "供应链脆弱"
+    ],
+    "resources": [
+      "Intel品牌",
+      "技术专利",
+      "行业影响力"
+    ],
+    "strategy": "技术创新·制造业回归·人才培养·产业政策倡导"
+  },
+  {
+    "id": "p_kissinger",
+    "name": "Henry Kissinger",
+    "nameZh": "亨利·基辛格",
+    "role": "前国务卿 (已故)",
+    "nationality": "美国/德国",
+    "birthYear": 1923,
+    "description": "已故（2023）。冷战时期外交大师。Rockefeller家族关系密切。Thiel的政治导师之一。连接20世纪权力网络到21世纪。",
+    "groupIds": [
+      "g_finance",
+      "g_thinktank"
+    ],
+    "education": "哈佛大学 (BA/MA/PhD)",
+    "netWorth": "$5000万",
+    "party": "共和党",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2001,
+        "text": "被指控在智利政变中角色不明",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Kissinger Associates",
+        "role": "创始人",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "Kent",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "菲尔特",
+        "country": "德国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "现实政治/均势外交",
+        "stance": "支持"
+      },
+      {
+        "issue": "对华接触/缓和",
+        "stance": "支持"
+      },
+      {
+        "issue": "大国协调",
+        "stance": "支持"
+      },
+      {
+        "issue": "民主推广",
+        "stance": "中立"
+      }
+    ],
+    "goals": [
+      "地缘战略平衡",
+      "外交遗产",
+      "中美对话渠道"
+    ],
+    "interests": [
+      "现实主义外交",
+      "权力平衡",
+      "战略咨询市场"
+    ],
+    "threats": [
+      "新冷战",
+      "外交过时",
+      "健康衰退"
+    ],
+    "resources": [
+      "外交经验",
+      "中美两路人脉",
+      "战略咨询品牌"
+    ],
+    "strategy": "秘密外交·权力平衡·长期战略·跨政府影响",
+    "careerHistory": [
+      {
+        "org": "哈佛大学",
+        "role": "教授",
+        "sector": "academic",
+        "start": 1954,
+        "end": 1968
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "国家安全顾问",
+        "sector": "government",
+        "start": 1969,
+        "end": 1975
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "国务卿",
+        "sector": "government",
+        "start": 1973,
+        "end": 1977
+      },
+      {
+        "org": "Kissinger Associates",
+        "role": "咨询公司创始人",
+        "sector": "thinktank",
+        "start": 1982,
+        "end": 2023
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_schmidt",
+    "name": "Eric Schmidt",
+    "nameZh": "埃里克·施密特",
+    "role": "Google前CEO",
+    "nationality": "美国",
+    "birthYear": 1955,
+    "description": "Google前CEO。国防部国防创新委员会前主席。连接硅谷和军方-情报体系。与斯坦福网络关系密切。",
+    "groupIds": [
+      "g_tech",
+      "g_stanford"
+    ],
+    "education": "普林斯顿大学 (BSE) · 加州大学伯克利分校 (MS)",
+    "netWorth": "$250亿",
+    "party": "民主党",
+    "leaning": "自由派",
+    "orgs": [
+      {
+        "name": "Google",
+        "role": "前CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "国防部国防创新委员会",
+        "role": "前主席",
+        "type": "government"
+      }
+    ],
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "被曝光长期秘密投资AI军事公司并从政府合同中获利",
+        "severity": "high"
+      },
+      {
+        "year": 2010,
+        "text": "在Google任职期间推动与美国情报机构的合作关系",
+        "severity": "medium"
+      },
+      {
+        "year": 2022,
+        "text": "被指控通过Schmidt Futures影响力渗透学术和政策研究",
+        "severity": "medium"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "阿瑟顿",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI军事应用",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI与国家安全",
+        "stance": "支持"
+      },
+      {
+        "issue": "技术人才培养",
+        "stance": "支持"
+      },
+      {
+        "issue": "中美科技竞争",
+        "stance": "支持（强硬）"
+      }
+    ],
+    "goals": [
+      "AI军事应用",
+      "国家安全科技",
+      "民主党科技议程"
+    ],
+    "interests": [
+      "AI政府合同",
+      "国防科技",
+      "技术政策制定"
+    ],
+    "threats": [
+      "AI监管",
+      "科技反垄断",
+      "政治风向转变"
+    ],
+    "resources": [
+      "Google前CEO",
+      "AI投资",
+      "国家安全人脉"
+    ],
+    "strategy": "AI军事投资·国家安全参与·民主党关系·慈善",
+    "careerHistory": [
+      {
+        "org": "Google",
+        "role": "CEO/董事长",
+        "sector": "tech",
+        "start": 2001,
+        "end": 2018
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "国防创新顾问委员会主席",
+        "sector": "government",
+        "start": 2016,
+        "end": 2017
+      },
+      {
+        "org": "Schmidt Futures",
+        "role": "创始人",
+        "sector": "thinktank",
+        "start": 2019,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_bezos",
+    "name": "Jeff Bezos",
+    "nameZh": "杰夫·贝索斯",
+    "role": "Amazon创始人 / Washington Post owner",
+    "nationality": "美国",
+    "birthYear": 1964,
+    "description": "Amazon创始人，全球首富之一。拥有Washington Post。通过Blue Origin进入军工航天领域。Trump的媒体批评目标之一。",
+    "groupIds": [
+      "g_tech",
+      "g_media"
+    ],
+    "education": "普林斯顿大学 (BSE)",
+    "netWorth": "$2000亿+",
+    "party": "无党派",
+    "leaning": "自由派",
+    "orgs": [
+      {
+        "name": "Amazon",
+        "role": "创始人/执行董事长",
+        "type": "corporate"
+      },
+      {
+        "name": "Washington Post",
+        "role": "所有者",
+        "type": "media"
+      }
+    ],
+    "controversies": [
+      {
+        "year": 2021,
+        "text": "泄露短信显示婚外情",
+        "severity": "medium"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "西雅图",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "迈阿密",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "比佛利山庄",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "Van Horn",
+        "country": "美国",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "气候变化",
+        "stance": "支持（承诺100亿美元）"
+      },
+      {
+        "issue": "太空探索商业化",
+        "stance": "支持"
+      },
+      {
+        "issue": "反垄断/科技监管",
+        "stance": "反对（针对Amazon）"
+      },
+      {
+        "issue": "工会权利",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "Amazon商业帝国扩张",
+      "Washington Post影响力",
+      "太空商业化"
+    ],
+    "interests": [
+      "反垄断豁免",
+      "云计算政府合同",
+      "媒体影响力"
+    ],
+    "threats": [
+      "反垄断诉讼",
+      "劳工组织化",
+      "竞争加剧"
+    ],
+    "resources": [
+      "Amazon生态系统",
+      "Washington Post",
+      "Blue Origin"
+    ],
+    "strategy": "商业帝国·媒体影响力·政治中立·长期投资",
+    "careerHistory": [
+      {
+        "org": "Amazon",
+        "role": "创始人/CEO/执行董事长",
+        "sector": "tech",
+        "start": 1994,
+        "end": null
+      },
+      {
+        "org": "Washington Post",
+        "role": "所有者",
+        "sector": "media",
+        "start": 2013,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "太空/科技顾问",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_karp",
+    "name": "Alex Karp",
+    "nameZh": "亚历克斯·卡普",
+    "role": "Palantir CEO",
+    "nationality": "美国",
+    "birthYear": 1967,
+    "description": "Palantir CEO，Thiel联合创始人。公司为CIA、FBI等情报机构提供大数据分析平台。硅谷-情报复合体核心人物。",
+    "groupIds": [
+      "g_tech",
+      "g_paypal_mafia"
+    ],
+    "education": "Haverford学院 (BA) · 牛津大学 (DPhil)",
+    "netWorth": "$5亿",
+    "party": "民主党",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "Palantir被指控为ICE提供数据分析协助移民驱逐行动",
+        "severity": "high"
+      },
+      {
+        "year": 2023,
+        "text": "被批评Palantir技术被用于预测性警务侵犯民权",
+        "severity": "high"
+      },
+      {
+        "year": 2023,
+        "text": "公开支持Trump的AI政策引发硅谷内部批评",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Palantir Technologies",
+        "role": "CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Founders Fund",
+        "role": "关联",
+        "type": "corporate"
+      },
+      {
+        "name": "Stanford University",
+        "role": "校友",
+        "type": "board"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "丹佛",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "费城",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI军事应用",
+        "stance": "支持"
+      },
+      {
+        "issue": "情报技术升级",
+        "stance": "支持"
+      },
+      {
+        "issue": "数据隐私",
+        "stance": "中立"
+      },
+      {
+        "issue": "西方技术优势",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Palantir政府合同扩张",
+      "AI情报应用",
+      "国防科技主导"
+    ],
+    "interests": [
+      "情报合同续约",
+      "AI军事应用",
+      "数据访问权"
+    ],
+    "threats": [
+      "隐私立法",
+      "反垄断",
+      "合同流失"
+    ],
+    "resources": [
+      "Palantir平台",
+      "情报机构关系",
+      "蒂尔合作"
+    ],
+    "strategy": "政府合同深耕·AI转型·情报界关系·国际扩张"
+  },
+  {
+    "id": "p_singer",
+    "name": "Paul Singer",
+    "nameZh": "保罗·辛格",
+    "role": "Elliott Management创始人",
+    "nationality": "美国",
+    "birthYear": 1944,
+    "description": "对冲基金Elliott Management创始人。共和党大金主。Thiel的政治盟友。通过主权债务收购影响阿根廷等国的政治格局。",
+    "groupIds": [
+      "g_finance",
+      "g_trump"
+    ],
+    "education": "罗格斯大学 (BA) · 哈佛法学院 (JD)",
+    "netWorth": "$40亿",
+    "party": "共和党",
+    "leaning": "保守派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "Elliott Management被指控利用主权债务诉讼勒索发展中国家",
+        "severity": "high"
+      },
+      {
+        "year": 2016,
+        "text": "在阿根廷主权债务纠纷中拒绝让步长达15年",
+        "severity": "medium"
+      },
+      {
+        "year": 2020,
+        "text": "被曝光通过超级PAC大规模影响共和党初选",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Elliott Management",
+        "role": "创始人/CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "American Enterprise Institute",
+        "role": "董事会主席",
+        "type": "thinktank"
+      },
+      {
+        "name": "Republican Jewish Coalition",
+        "role": "主要捐赠者",
+        "type": "club"
+      },
+      {
+        "name": "Club for Growth",
+        "role": "资助者",
+        "type": "thinktank"
+      },
+      {
+        "name": "FIRE",
+        "role": "资助者",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "自由市场/金融自由化",
+        "stance": "支持"
+      },
+      {
+        "issue": "对以色列支持",
+        "stance": "支持"
+      },
+      {
+        "issue": "同性婚姻",
+        "stance": "支持"
+      },
+      {
+        "issue": "移民改革",
+        "stance": "中立"
+      }
+    ],
+    "goals": [
+      "对冲基金回报最大化",
+      "激进投资者影响力",
+      "外交政策话语权"
+    ],
+    "interests": [
+      "有利税收政策",
+      "公司治理改革",
+      "外交鹰派议程"
+    ],
+    "threats": [
+      " carried interest 税改革",
+      "市场波动",
+      "政治孤立"
+    ],
+    "resources": [
+      "Elliott Management",
+      "激进投资策略",
+      "共和党关系"
+    ],
+    "strategy": "激进投资·外交政策参与·共和党金主·法律诉讼",
+    "careerHistory": [
+      {
+        "org": "Elliott Management",
+        "role": "创始人/CEO",
+        "sector": "finance",
+        "start": 1977,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "情报顾问委员会成员",
+        "sector": "government",
+        "start": 2001,
+        "end": 2005
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "经济顾问",
+        "sector": "government",
+        "start": 2017,
+        "end": 2021
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_biden",
+    "name": "Joe Biden",
+    "nameZh": "乔·拜登",
+    "role": "美国前总统(第46任)",
+    "nationality": "美国",
+    "birthYear": 1942,
+    "description": "第46任美国总统。代表建制派政治势力。与Trump形成直接权力对抗。与黑石、华尔街关系深厚。与Obama形成政治传承。",
+    "groupIds": [
+      "g_democratic"
+    ],
+    "education": "德拉华大学 (BA) · 雪城大学 (JD)",
+    "netWorth": "$900万",
+    "party": "民主党",
+    "leaning": "中间派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "特赦其子Hunter Biden引发争议",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "美国总统办公室",
+        "role": "前总统(第46任)",
+        "type": "government"
+      },
+      {
+        "name": "美国参议院",
+        "role": "前参议员（特拉华州，36年）",
+        "type": "government"
+      },
+      {
+        "name": "Biden Foundation",
+        "role": "创始人",
+        "type": "foundation"
+      },
+      {
+        "name": "Penn Biden Center",
+        "role": "名誉主席",
+        "type": "thinktank"
+      }
+    ],
+    "socialMedia": {
+      "x": "@JoeBiden",
+      "followers": "3800万+"
+    },
+    "locations": [
+      {
+        "city": "威尔明顿",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "斯克兰顿",
+        "country": "美国",
+        "type": "birth"
+      },
+      {
+        "city": "里霍博斯海滩",
+        "country": "美国",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "基础设施投资",
+        "stance": "支持"
+      },
+      {
+        "issue": "气候变化立法",
+        "stance": "支持"
+      },
+      {
+        "issue": "NATO/多边主义",
+        "stance": "支持"
+      },
+      {
+        "issue": "对华竞争",
+        "stance": "支持"
+      },
+      {
+        "issue": "医疗改革",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "维护民主制度",
+      "保护奥巴马政治遗产",
+      "民主党团结"
+    ],
+    "interests": [
+      "民主规范",
+      "NATO联盟",
+      "气候变化议程"
+    ],
+    "threats": [
+      "特朗普主义",
+      "民主党分裂",
+      "政治遗产被特朗普政府逆转"
+    ],
+    "resources": [
+      "总统职位（历史）",
+      "民主党基本盘",
+      "外交联盟"
+    ],
+    "strategy": "制度维护·联盟外交·中间路线·经验政治",
+    "careerHistory": [
+      {
+        "org": "美国参议院",
+        "role": "特拉华州参议员",
+        "sector": "government",
+        "start": 1973,
+        "end": 2009
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "副总统",
+        "sector": "government",
+        "start": 2009,
+        "end": 2017
+      },
+      {
+        "org": "宾夕法尼亚大学",
+        "role": "本杰明·富兰克林实践教授",
+        "sector": "academic",
+        "start": 2017,
+        "end": 2019
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "总统（第46任）",
+        "sector": "government",
+        "start": 2021,
+        "end": 2025
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_obama",
+    "name": "Barack Obama",
+    "nameZh": "巴拉克·奥巴马",
+    "role": "美国前总统(第44任)",
+    "nationality": "美国",
+    "birthYear": 1961,
+    "description": "第44任美国总统。与Thiel、Kissinger等保守派有跨界对话。代表民主党建制派。通过奥巴马基金会保持政治影响力。",
+    "groupIds": [
+      "g_democratic"
+    ],
+    "education": "哥伦比亚大学 (BA) · 哈佛法学院 (JD)",
+    "netWorth": "$7000万",
+    "party": "民主党",
+    "leaning": "自由派",
+    "orgs": [
+      {
+        "name": "奥巴马基金会",
+        "role": "创始人",
+        "type": "foundation"
+      }
+    ],
+    "controversies": [
+      {
+        "year": 2016,
+        "text": "被指控利用情报机构监控Trump竞选团队",
+        "severity": "high"
+      },
+      {
+        "year": 2013,
+        "text": "NSA大规模监控项目曝光后被批评侵犯隐私",
+        "severity": "high"
+      },
+      {
+        "year": 2015,
+        "text": "与Netflix签署高额制片协议被批评过度商业化",
+        "severity": "low"
+      }
+    ],
+    "socialMedia": {
+      "x": "@BarackObama",
+      "followers": "1.32亿"
+    },
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "芝加哥",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "火奴鲁鲁",
+        "country": "美国",
+        "type": "birth"
+      },
+      {
+        "city": "玛莎葡萄园岛",
+        "country": "美国",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "全民医保(Obamacare)",
+        "stance": "支持"
+      },
+      {
+        "issue": "气候变化",
+        "stance": "支持"
+      },
+      {
+        "issue": "多边外交",
+        "stance": "支持"
+      },
+      {
+        "issue": "社会正义/种族平等",
+        "stance": "支持"
+      },
+      {
+        "issue": "移民改革",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "维护政治遗产",
+      "培养新一代民主党领袖",
+      "进步派议程推进"
+    ],
+    "interests": [
+      "奥巴马医改延续",
+      "气候变化",
+      "民主党团结"
+    ],
+    "threats": [
+      "政治遗产被推翻",
+      "民主党分裂",
+      "影响力下降"
+    ],
+    "resources": [
+      "奥巴马基金会",
+      "演讲收入",
+      "党内影响力"
+    ],
+    "strategy": "幕后指导·基金会运作·公开演讲·人才培育",
+    "careerHistory": [
+      {
+        "org": "芝加哥大学法学院",
+        "role": "宪法学教授",
+        "sector": "academic",
+        "start": 1992,
+        "end": 2004
+      },
+      {
+        "org": "美国参议院",
+        "role": "伊利诺伊州参议员",
+        "sector": "government",
+        "start": 2005,
+        "end": 2008
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "总统（第44任）",
+        "sector": "government",
+        "start": 2009,
+        "end": 2017
+      },
+      {
+        "org": "Higher Ground Productions",
+        "role": "联合创始人/制作人",
+        "sector": "media",
+        "start": 2018,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_powell",
+    "name": "Jerome Powell",
+    "nameZh": "杰罗姆·鲍威尔",
+    "role": "美联储主席",
+    "nationality": "美国",
+    "birthYear": 1953,
+    "description": "美联储主席。Trump任命但后来关系紧张。控制全球最大经济体的货币政策。金融体系的核心权力节点。",
+    "groupIds": [
+      "g_finance"
+    ],
+    "education": "普林斯顿大学 (BA) · 乔治城大学 (JD)",
+    "netWorth": "$5500万",
+    "party": "无党派",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "被批评加息过快导致银行业危机（硅谷银行倒闭）",
+        "severity": "high"
+      },
+      {
+        "year": 2022,
+        "text": "2021年声称通胀是「暂时性」被证明严重误判",
+        "severity": "high"
+      },
+      {
+        "year": 2024,
+        "text": "被Trump威胁若连任将撤换美联储主席",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Federal Reserve",
+        "role": "主席",
+        "type": "government"
+      },
+      {
+        "name": "Carlyle Group",
+        "role": "前合伙人",
+        "type": "corporate"
+      },
+      {
+        "name": "Bankers Trust",
+        "role": "前副总裁",
+        "type": "corporate"
+      },
+      {
+        "name": "Bipartisan Policy Center",
+        "role": "前董事会成员",
+        "type": "thinktank"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "美联储独立性",
+        "stance": "支持"
+      },
+      {
+        "issue": "通胀控制",
+        "stance": "支持"
+      },
+      {
+        "issue": "利率政策",
+        "stance": "中立（数据驱动）"
+      },
+      {
+        "issue": "银行监管",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "美联储独立性",
+      "经济软着陆",
+      "通胀控制"
+    ],
+    "interests": [
+      "货币政策自主权",
+      "金融稳定",
+      "央行信誉"
+    ],
+    "threats": [
+      "政治压力",
+      "经济衰退",
+      "通胀反弹"
+    ],
+    "resources": [
+      "美联储主席权力",
+      "利率工具",
+      "市场影响力"
+    ],
+    "strategy": "数据驱动·渐进调整·沟通管理·制度独立性维护",
+    "careerHistory": [
+      {
+        "org": "美国陆军",
+        "role": "军官（两星将军）",
+        "sector": "military",
+        "start": 1975,
+        "end": 1993
+      },
+      {
+        "org": "白宫",
+        "role": "国家安全顾问",
+        "sector": "government",
+        "start": 1987,
+        "end": 1989
+      },
+      {
+        "org": "Carlyle Group",
+        "role": "合伙人",
+        "sector": "finance",
+        "start": 1993,
+        "end": 2005
+      },
+      {
+        "org": "美国联邦储备委员会",
+        "role": "理事",
+        "sector": "government",
+        "start": 2012,
+        "end": 2017
+      },
+      {
+        "org": "美国联邦储备委员会",
+        "role": "主席",
+        "sector": "government",
+        "start": 2018,
+        "end": 2026
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_yellen",
+    "name": "Janet Yellen",
+    "nameZh": "珍妮特·耶伦",
+    "role": "前美国财政部长（拜登政府）",
+    "nationality": "美国",
+    "birthYear": 1946,
+    "description": "美国财政部长。前美联储主席。连接华尔街和华盛顿的政策执行者。BlackRock等金融机构的监管者。",
+    "groupIds": [
+      "g_finance",
+      "g_democratic"
+    ],
+    "education": "布朗大学 (BA) · 耶鲁大学 (PhD)",
+    "netWorth": "$2000万",
+    "party": "民主党",
+    "leaning": "中间派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被批评对中国经济威胁的评估过于温和",
+        "severity": "medium"
+      },
+      {
+        "year": 2023,
+        "text": "被质疑在硅谷银行倒闭事件中反应迟缓",
+        "severity": "medium"
+      },
+      {
+        "year": 2023,
+        "text": "被曝在美联储期间未能有效监管银行风险",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "美国财政部",
+        "role": "财政部长",
+        "type": "government"
+      },
+      {
+        "name": "Federal Reserve",
+        "role": "前主席",
+        "type": "government"
+      },
+      {
+        "name": "Brookings Institution",
+        "role": "前研究员",
+        "type": "thinktank"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "布鲁克林",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "对华经济政策",
+        "stance": "中立（竞争性）"
+      },
+      {
+        "issue": "全球最低企业税",
+        "stance": "支持"
+      },
+      {
+        "issue": "气候金融政策",
+        "stance": "支持"
+      },
+      {
+        "issue": "银行监管",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "财政政策影响力",
+      "金融监管",
+      "经济稳定"
+    ],
+    "interests": [
+      "税收政策",
+      "金融监管框架",
+      "美元地位"
+    ],
+    "threats": [
+      "政治压力",
+      "经济危机",
+      "国会阻挠"
+    ],
+    "resources": [
+      "财政部权力",
+      "Fed经验",
+      "经济专业能力"
+    ],
+    "strategy": "制度内运作·专业管理·国际合作·渐进改革",
+    "careerHistory": [
+      {
+        "org": "哈佛大学",
+        "role": "经济学教授",
+        "sector": "academic",
+        "start": 1971,
+        "end": 1976
+      },
+      {
+        "org": "加州大学伯克利分校",
+        "role": "经济学教授",
+        "sector": "academic",
+        "start": 1980,
+        "end": 1994
+      },
+      {
+        "org": "美国联邦储备委员会",
+        "role": "主席",
+        "sector": "government",
+        "start": 2014,
+        "end": 2018
+      },
+      {
+        "org": "Brookings Institution",
+        "role": "杰出研究员",
+        "sector": "thinktank",
+        "start": 2018,
+        "end": 2021
+      },
+      {
+        "org": "美国财政部",
+        "role": "财政部长",
+        "sector": "government",
+        "start": 2021,
+        "end": 2025
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_gates",
+    "name": "Bill Gates",
+    "nameZh": "比尔·盖茨",
+    "role": "Microsoft联合创始人",
+    "nationality": "美国",
+    "birthYear": 1955,
+    "description": "Microsoft联合创始人。全球最大慈善基金会联合主席。与Trump在疫情期间公开冲突。在AI、疫苗、气候领域有巨大影响力。",
+    "groupIds": [
+      "g_tech"
+    ],
+    "education": "哈佛大学（辍学）",
+    "netWorth": "$1300亿",
+    "party": "民主党",
+    "leaning": "自由派",
+    "controversies": [
+      {
+        "year": 2021,
+        "text": "与Epstein会面引发公众质疑",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Bill & Melinda Gates Foundation",
+        "role": "联合主席",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": {
+      "x": "@BillGates",
+      "followers": "6600万+"
+    },
+    "locations": [
+      {
+        "city": "麦地那",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "西雅图",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "西雅图",
+        "country": "美国",
+        "type": "birth"
+      },
+      {
+        "city": "兰乔圣菲",
+        "country": "美国",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "全球卫生/疫苗",
+        "stance": "支持"
+      },
+      {
+        "issue": "气候变化/清洁能源",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI发展",
+        "stance": "支持"
+      },
+      {
+        "issue": "全球减贫",
+        "stance": "支持"
+      },
+      {
+        "issue": "农业创新/GMO",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "全球健康议程",
+      "慈善基金会影响力",
+      "绿色能源投资"
+    ],
+    "interests": [
+      "全球健康政策",
+      "农业技术",
+      "教育改革"
+    ],
+    "threats": [
+      "反疫苗运动",
+      "反垄断历史",
+      "慈善效果质疑"
+    ],
+    "resources": [
+      "比尔盖茨基金会",
+      "技术专长",
+      "全球人脉"
+    ],
+    "strategy": "慈善外交·技术投资·全球治理参与·温和倡导",
+    "careerHistory": [
+      {
+        "org": "Microsoft",
+        "role": "联合创始人/CEO/董事长",
+        "sector": "tech",
+        "start": 1975,
+        "end": 2014
+      },
+      {
+        "org": "Bill & Melinda Gates Foundation",
+        "role": "联合创始人/联席主席",
+        "sector": "thinktank",
+        "start": 2000,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_ellison",
+    "name": "Larry Ellison",
+    "nameZh": "拉里·埃里森",
+    "role": "Oracle创始人/CTO",
+    "nationality": "美国",
+    "birthYear": 1944,
+    "description": "Oracle创始人。全球最富有的人之一。Trump亲密盟友。2024年向支持Trump的超级PAC捐赠。代表硅谷老钱势力。",
+    "groupIds": [
+      "g_tech",
+      "g_trump"
+    ],
+    "education": "芝加哥大学（辍学）",
+    "netWorth": "$1500亿+",
+    "party": "共和党",
+    "leaning": "保守派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "向支持Trump的超级PAC捐赠数百万美元",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "Oracle被指控向中国政府提供数据访问权限",
+        "severity": "high"
+      },
+      {
+        "year": 2018,
+        "text": "被揭露拥有太平洋小岛拉奈岛并限制当地居民权利",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Oracle Corporation",
+        "role": "创始人/CTO",
+        "type": "corporate"
+      },
+      {
+        "name": "Tesla",
+        "role": "前董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "Ellison Medical Foundation",
+        "role": "创始人",
+        "type": "foundation"
+      },
+      {
+        "name": "Lawrence Ellison Foundation",
+        "role": "创始人",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "伍德赛德",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "拉奈岛",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "日本京都",
+        "country": "日本",
+        "type": "property"
+      },
+      {
+        "city": "芝加哥",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI发展",
+        "stance": "支持"
+      },
+      {
+        "issue": "加密货币",
+        "stance": "中立"
+      },
+      {
+        "issue": "企业税收优惠",
+        "stance": "支持"
+      },
+      {
+        "issue": "科技去监管",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Oracle市场主导",
+      "AI基础设施",
+      "日本影响力"
+    ],
+    "interests": [
+      "云计算政府合同",
+      "数据主权",
+      "AI芯片"
+    ],
+    "threats": [
+      "云竞争加剧",
+      "反垄断",
+      "技术过时"
+    ],
+    "resources": [
+      "Oracle数据库垄断",
+      "Lanai岛地产",
+      "政治捐款"
+    ],
+    "strategy": "技术垄断·政治捐款·房地产投资·AI转型"
+  },
+  {
+    "id": "p_cook",
+    "name": "Tim Cook",
+    "nameZh": "蒂姆·库克",
+    "role": "Apple CEO",
+    "nationality": "美国",
+    "birthYear": 1960,
+    "description": "Apple CEO。硅谷最有影响力的CEO之一。与Trump在关税和制造业政策上有冲突。在隐私和AI政策上积极游说。",
+    "groupIds": [
+      "g_tech"
+    ],
+    "education": "奥本大学 (BSIE) · 杜克大学 (MBA)",
+    "netWorth": "$20亿",
+    "party": "无党派",
+    "leaning": "中间派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被批评过度依赖中国制造，在美中关系紧张中立场模糊",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "被欧盟罚款18亿欧元因音乐流媒体垄断",
+        "severity": "high"
+      },
+      {
+        "year": 2023,
+        "text": "Apple Store反垄断诉讼在全球多地持续",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Apple Inc.",
+        "role": "CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Nike",
+        "role": "董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "National Gay & Lesbian Chamber of Commerce",
+        "role": "支持者",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": {
+      "x": "@tim_cook",
+      "followers": "950万+"
+    },
+    "locations": [
+      {
+        "city": "帕洛阿尔托",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "库比蒂诺",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "罗伯茨代尔",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "隐私保护",
+        "stance": "支持"
+      },
+      {
+        "issue": "LGBTQ+权利",
+        "stance": "支持"
+      },
+      {
+        "issue": "碳排放/可再生能源",
+        "stance": "支持"
+      },
+      {
+        "issue": "关税/贸易战",
+        "stance": "反对"
+      },
+      {
+        "issue": "AI隐私保护",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Apple生态延续",
+      "中国市场份额",
+      "供应链稳定"
+    ],
+    "interests": [
+      "中国制造基地",
+      "隐私立法有利",
+      "App Store佣金"
+    ],
+    "threats": [
+      "中美脱钩",
+      "反垄断诉讼",
+      "创新放缓"
+    ],
+    "resources": [
+      "Apple品牌",
+      "全球供应链",
+      "现金储备"
+    ],
+    "strategy": "生态封闭·中国平衡·隐私叙事·渐进创新"
+  },
+  {
+    "id": "p_pichai",
+    "name": "Sundar Pichai",
+    "nameZh": "桑达尔·皮查伊",
+    "role": "Google/Alphabet CEO",
+    "nationality": "美国/印度",
+    "birthYear": 1972,
+    "description": "Google和Alphabet CEO。掌控全球最大搜索引擎和AI平台。在反垄断诉讼中代表硅谷面对华盛顿监管。",
+    "groupIds": [
+      "g_tech"
+    ],
+    "education": "印度理工学院 (BS) · 斯坦福大学 (MS) · 沃顿商学院 (MBA)",
+    "netWorth": "$15亿",
+    "party": "无党派",
+    "leaning": "中间派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "Google反垄断案中出庭作证",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Google/Alphabet",
+        "role": "CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Stanford University",
+        "role": "校友/捐赠者",
+        "type": "board"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "洛斯阿尔托斯",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "马德拉斯",
+        "country": "印度",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI安全",
+        "stance": "支持"
+      },
+      {
+        "issue": "搜索引擎反垄断",
+        "stance": "反对（针对Google）"
+      },
+      {
+        "issue": "数据隐私",
+        "stance": "中立"
+      },
+      {
+        "issue": "气候变化",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Google搜索/AI主导",
+      "监管适应",
+      "云计算增长"
+    ],
+    "interests": [
+      "搜索垄断维持",
+      "AI监管有利",
+      "数据访问"
+    ],
+    "threats": [
+      "反垄断拆分",
+      "AI竞争",
+      "隐私立法"
+    ],
+    "resources": [
+      "Google搜索垄断",
+      "AI基础设施",
+      "游说团队"
+    ],
+    "strategy": "技术领先·监管游说·AI投资·全球扩张"
+  },
+  {
+    "id": "p_huang",
+    "name": "Jensen Huang",
+    "nameZh": "黄仁勋",
+    "role": "NVIDIA CEO",
+    "nationality": "美国/台湾",
+    "birthYear": 1963,
+    "description": "NVIDIA CEO。AI芯片时代的核心人物。公司市值从数千亿飙升至数万亿。与Musk在AI芯片领域既有合作又有竞争。",
+    "groupIds": [
+      "g_tech"
+    ],
+    "education": "俄勒冈州立大学 (BSEE) · 斯坦福大学 (MSEE)",
+    "netWorth": "$1200亿+",
+    "party": "无党派",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2025,
+        "text": "被批评NVIDIA芯片在中国大陆出口受限但通过特供版规避",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "NVIDIA市值暴涨引发AI泡沫担忧",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "被指控利用AI芯片短缺人为抬高价格",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "NVIDIA",
+        "role": "CEO/联合创始人/董事长",
+        "type": "corporate"
+      },
+      {
+        "name": "AMD",
+        "role": "前工程师（早期职业生涯）",
+        "type": "corporate"
+      },
+      {
+        "name": "Stanford University",
+        "role": "校友/捐赠者",
+        "type": "board"
+      }
+    ],
+    "socialMedia": {
+      "x": "@JenHsun_Huang",
+      "followers": "150万+"
+    },
+    "locations": [
+      {
+        "city": "圣克拉拉",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "台南",
+        "country": "台湾",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "AI发展",
+        "stance": "支持"
+      },
+      {
+        "issue": "芯片出口管制",
+        "stance": "反对（针对NVIDIA）"
+      },
+      {
+        "issue": "半导体产业补贴",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "NVIDIA AI芯片垄断",
+      "GPU市场主导",
+      "AI基础设施标准"
+    ],
+    "interests": [
+      "芯片出口管制有利",
+      "AI计算需求增长",
+      "供应链安全"
+    ],
+    "threats": [
+      "出口管制加剧",
+      "自研芯片竞争",
+      "AI泡沫"
+    ],
+    "resources": [
+      "GPU技术垄断",
+      "AI训练依赖",
+      "市值优势"
+    ],
+    "strategy": "技术垄断·AI叙事推动·供应链管理·生态绑定"
+  },
+  {
+    "id": "p_dorsey",
+    "name": "Jack Dorsey",
+    "nameZh": "杰克·多西",
+    "role": "Twitter/X联合创始人",
+    "nationality": "美国",
+    "birthYear": 1976,
+    "description": "Twitter联合创始人。被Musk收购后公开关系紧张。比特币和去中心化倡导者。与Thiel在政治立场上接近。",
+    "groupIds": [
+      "g_tech",
+      "g_crypto"
+    ],
+    "education": "纽约大学（辍学）",
+    "netWorth": "$50亿",
+    "party": "无党派",
+    "leaning": "自由意志派",
+    "socialMedia": {
+      "x": "@Jack",
+      "followers": "600万"
+    },
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "「Twitter Files」曝光政府施压平台审查内容",
+        "severity": "high"
+      },
+      {
+        "year": 2022,
+        "text": "被指控在Musk收购Twitter前提供误导性信息",
+        "severity": "medium"
+      },
+      {
+        "year": 2021,
+        "text": "被参议院传唤关于Twitter内容审查政策",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Block (Square)",
+        "role": "CEO/创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Twitter/X",
+        "role": "联合创始人（已离开）",
+        "type": "corporate"
+      },
+      {
+        "name": "Bluesky",
+        "role": "早期资助者",
+        "type": "corporate"
+      },
+      {
+        "name": "Bitcoin Development",
+        "role": "资助者/倡导者",
+        "type": "foundation"
+      }
+    ],
+    "locations": [
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "圣路易斯",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "比特币/加密货币",
+        "stance": "支持"
+      },
+      {
+        "issue": "去中心化社交媒体",
+        "stance": "支持"
+      },
+      {
+        "issue": "言论自由/反审查",
+        "stance": "支持"
+      },
+      {
+        "issue": "Web3/去中心化",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "去中心化社交媒体",
+      "比特币主流化",
+      "言论自由倡导"
+    ],
+    "interests": [
+      "去中心化协议",
+      "加密货币监管有利",
+      "反审查"
+    ],
+    "threats": [
+      "SEC监管",
+      "中心化平台竞争",
+      "加密货币波动"
+    ],
+    "resources": [
+      "Bluesky/Mastodon",
+      "Block（原Square）",
+      "比特币影响力"
+    ],
+    "strategy": "去中心化信仰·比特币原生·反建制科技"
+  },
+  {
+    "id": "p_pompeo",
+    "name": "Mike Pompeo",
+    "nameZh": "迈克·蓬佩奥",
+    "role": "前国务卿/CIA局长",
+    "nationality": "美国",
+    "birthYear": 1963,
+    "description": "Trump第一任期国务卿和CIA局长。代表鹰派外交势力。Thiel推荐进入Trump团队。与Koch网络关系密切。",
+    "groupIds": [
+      "g_trump"
+    ],
+    "education": "西点军校 (BS) · 哈佛法学院 (JD)",
+    "netWorth": "$200万",
+    "party": "共和党",
+    "leaning": "保守派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "被指控在CIA期间参与针对美国公民的监控项目",
+        "severity": "high"
+      },
+      {
+        "year": 2020,
+        "text": "被批评在国务卿任内将国务院政治化",
+        "severity": "high"
+      },
+      {
+        "year": 2023,
+        "text": "被曝光与Koch Industries关系过密",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "美国国务院",
+        "role": "前国务卿",
+        "type": "government"
+      },
+      {
+        "name": "CIA",
+        "role": "前局长",
+        "type": "government"
+      },
+      {
+        "name": "美国众议院",
+        "role": "前众议员（堪萨斯州）",
+        "type": "government"
+      },
+      {
+        "name": "Koch Industries",
+        "role": "前董事会成员",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": {
+      "x": "@mikepompeo",
+      "followers": "320万+"
+    },
+    "locations": [
+      {
+        "city": "Wichita",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "奥兰治县",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "洛杉矶",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "对华强硬政策",
+        "stance": "支持"
+      },
+      {
+        "issue": "伊朗制裁",
+        "stance": "支持"
+      },
+      {
+        "issue": "军事干预（有条件）",
+        "stance": "支持"
+      },
+      {
+        "issue": "减税",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "对华强硬政策",
+      "共和党总统候选",
+      "鹰派外交遗产"
+    ],
+    "interests": [
+      "中美对抗",
+      "以色列安全",
+      "国防强硬"
+    ],
+    "threats": [
+      "政治边缘化",
+      "特朗普竞争",
+      "温和派共和党"
+    ],
+    "resources": [
+      "国务卿经验",
+      "CIA背景",
+      "鹰派选民基础"
+    ],
+    "strategy": "鹰派外交·对华强硬·保守派媒体·基层动员",
+    "careerHistory": [
+      {
+        "org": "美国陆军",
+        "role": "军官",
+        "sector": "military",
+        "start": 1986,
+        "end": 1991
+      },
+      {
+        "org": "美国中央情报局",
+        "role": "局长",
+        "sector": "government",
+        "start": 2017,
+        "end": 2018
+      },
+      {
+        "org": "美国国务院",
+        "role": "国务卿",
+        "sector": "government",
+        "start": 2018,
+        "end": 2021
+      },
+      {
+        "org": "Hudson Institute",
+        "role": "高级研究员",
+        "sector": "thinktank",
+        "start": 2021,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_mcconnell",
+    "name": "Mitch McConnell",
+    "nameZh": "米奇·麦康奈尔",
+    "role": "参议院共和党领袖",
+    "nationality": "美国",
+    "birthYear": 1942,
+    "description": "参议院共和党前领袖。与Trump从盟友变为公开对手。代表共和党建制派。与Schwarzman等华尔街金主关系密切。",
+    "groupIds": [
+      "g_gop_establishment"
+    ],
+    "education": "路易斯维尔大学 (BA/JD)",
+    "netWorth": "$3500万",
+    "party": "共和党",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2021,
+        "text": "与Trump在选举欺诈论上公开决裂",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "美国参议院",
+        "role": "参议员（肯塔基州）/前共和党领袖",
+        "type": "government"
+      },
+      {
+        "name": "Senate Leadership Fund",
+        "role": "关联",
+        "type": "government"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "路易斯维尔",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "雅典",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "保守派法官任命",
+        "stance": "支持"
+      },
+      {
+        "issue": "减税",
+        "stance": "支持"
+      },
+      {
+        "issue": "对乌援助",
+        "stance": "支持"
+      },
+      {
+        "issue": "Trump政治影响力",
+        "stance": "反对"
+      }
+    ],
+    "goals": [
+      "共和党参议院多数",
+      "保守派司法任命",
+      "制度性权力"
+    ],
+    "interests": [
+      "参议院规则维持",
+      "保守派法官任命",
+      "共和党团结"
+    ],
+    "threats": [
+      "特朗普民粹压力",
+      "选举失利",
+      "党内分裂"
+    ],
+    "resources": [
+      "参议院领袖位置",
+      "司法任命记录",
+      "筹款能力"
+    ],
+    "strategy": "制度权力运作·渐进保守主义·司法长期主义·党内纪律",
+    "careerHistory": [
+      {
+        "org": "美国参议院",
+        "role": "肯塔基州参议员/多数党领袖",
+        "sector": "government",
+        "start": 1985,
+        "end": 2025
+      },
+      {
+        "org": "American Enterprise Institute",
+        "role": "顾问委员会",
+        "sector": "thinktank",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_pelosi",
+    "name": "Nancy Pelosi",
+    "nameZh": "南希·佩洛西",
+    "role": "前众议院议长",
+    "nationality": "美国",
+    "birthYear": 1940,
+    "description": "前众议院议长。民主党建制派核心。与Trump的直接政治对手。丈夫Paul Pelosi的股票交易引发争议。代表旧金山政治机器。",
+    "groupIds": [
+      "g_democratic"
+    ],
+    "education": "三一大学 (BA)",
+    "netWorth": "$1.2亿",
+    "party": "民主党",
+    "leaning": "自由派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "丈夫股票交易引发内幕交易质疑",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "美国众议院",
+        "role": "前众议院议长/众议员（旧金山）",
+        "type": "government"
+      },
+      {
+        "name": "Democratic Congressional Campaign Committee",
+        "role": "前主席",
+        "type": "government"
+      }
+    ],
+    "socialMedia": {
+      "x": "@SpeakerPelosi",
+      "followers": "830万+"
+    },
+    "locations": [
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "华盛顿特区",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "巴尔的摩",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "气候变化立法",
+        "stance": "支持"
+      },
+      {
+        "issue": "枪支管控",
+        "stance": "支持"
+      },
+      {
+        "issue": "对华竞争",
+        "stance": "支持"
+      },
+      {
+        "issue": "医疗改革",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "民主党众议院多数",
+      "进步派议程推进",
+      "政治遗产"
+    ],
+    "interests": [
+      "民主党团结",
+      "众议院规则",
+      "加州利益"
+    ],
+    "threats": [
+      "选举失利",
+      "党内代际交替",
+      "进步派挑战"
+    ],
+    "resources": [
+      "众议院议长经验",
+      "筹款能力",
+      "加州政治基础"
+    ],
+    "strategy": "立法策略·党内纪律·筹款主导·渐进进步主义",
+    "careerHistory": [
+      {
+        "org": "美国国会",
+        "role": "众议员/众议院议长",
+        "sector": "government",
+        "start": 1987,
+        "end": 2023
+      },
+      {
+        "org": "华尔街投资者关系",
+        "role": "投资顾问/配偶关联交易",
+        "sector": "finance",
+        "start": 2007,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_parker",
+    "name": "Sean Parker",
+    "nameZh": "肖恩·帕克",
+    "role": "Napster联合创始人/投资人",
+    "nationality": "美国",
+    "birthYear": 1979,
+    "description": "Napster联合创始人，Facebook早期关键人物。Obama竞选的重要筹款人。与Thiel关系复杂（同为Facebook早期人物但政治立场不同）。",
+    "groupIds": [
+      "g_tech"
+    ],
+    "education": "弗吉尼亚大学（辍学）",
+    "netWorth": "$30亿",
+    "party": "民主党",
+    "leaning": "自由派",
+    "controversies": [
+      {
+        "year": 2016,
+        "text": "被曝光在Facebook早期数据隐私策略中扮演关键角色",
+        "severity": "medium"
+      },
+      {
+        "year": 2013,
+        "text": "婚礼上被投诉破坏红杉国家公园",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Napster",
+        "role": "联合创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Facebook",
+        "role": "前总裁",
+        "type": "corporate"
+      },
+      {
+        "name": "Parker Institute for Cancer Immunotherapy",
+        "role": "创始人",
+        "type": "foundation"
+      },
+      {
+        "name": "Founders Fund",
+        "role": "前合伙人",
+        "type": "corporate"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "洛杉矶",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "赫恩登",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "癌症免疫治疗研究",
+        "stance": "支持"
+      },
+      {
+        "issue": "网络中立性",
+        "stance": "支持"
+      },
+      {
+        "issue": "开放互联网",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Napster音乐革命遗产",
+      "Facebook早期投资人回报",
+      "风险投资"
+    ],
+    "interests": [
+      "科技投资",
+      "知识产权改革",
+      "创新自由"
+    ],
+    "threats": [
+      "投资失败",
+      "市场波动",
+      "技术过时"
+    ],
+    "resources": [
+      "Napster创始人光环",
+      "Facebook投资回报",
+      "VC网络"
+    ],
+    "strategy": "早期投资·技术趋势判断·风险承担"
+  },
+  {
+    "id": "p_page",
+    "name": "Larry Page",
+    "nameZh": "拉里·佩奇",
+    "role": "Google联合创始人",
+    "nationality": "美国",
+    "birthYear": 1973,
+    "description": "Google联合创始人。近年来保持低调。与Schmidt共同构建Google的政治影响力。斯坦福校友。",
+    "groupIds": [
+      "g_tech",
+      "g_stanford"
+    ],
+    "education": "密歇根大学 (BSE) · 斯坦福大学 (MS)",
+    "netWorth": "$1600亿+",
+    "party": "无党派",
+    "leaning": "中间派",
+    "controversies": [
+      {
+        "year": 2020,
+        "text": "被批评在Alphabet任期内忽视YouTube儿童内容安全",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "因持有飞行汽车公司Kitty Hawk未披露而受SEC审查",
+        "severity": "low"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Alphabet/Google",
+        "role": "联合创始人/前CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Planetary Resources",
+        "role": "投资人",
+        "type": "corporate"
+      },
+      {
+        "name": "Kitty Hawk",
+        "role": "投资人/联合创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "Google.org",
+        "role": "联合创始人",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "洛斯阿尔托斯山",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "East Lansing",
+        "country": "美国",
+        "type": "birth"
+      },
+      {
+        "city": "斐济",
+        "country": "斐济",
+        "type": "property"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "自动驾驶",
+        "stance": "支持"
+      },
+      {
+        "issue": "可再生能源",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI发展",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Google核心技术遗产",
+      "飞行汽车",
+      "隐私技术"
+    ],
+    "interests": [
+      "技术自由",
+      "隐私保护",
+      "AI发展"
+    ],
+    "threats": [
+      "隐私诉讼",
+      "反垄断",
+      "技术失败"
+    ],
+    "resources": [
+      "Google联合创始人",
+      "技术专长",
+      "投资资本"
+    ],
+    "strategy": "技术理想主义·低调运作·长期投资"
+  },
+  {
+    "id": "p_benioff",
+    "name": "Marc Benioff",
+    "nameZh": "马克·贝尼奥夫",
+    "role": "Salesforce创始人",
+    "nationality": "美国",
+    "birthYear": 1964,
+    "description": "Salesforce创始人。硅谷最活跃的政治人物之一。与多位加州政客关系密切。通过AI收购扩展企业版图。",
+    "groupIds": [
+      "g_tech"
+    ],
+    "education": "南加州大学 (BA)",
+    "netWorth": "$100亿+",
+    "party": "民主党",
+    "leaning": "自由派",
+    "controversies": [
+      {
+        "year": 2024,
+        "text": "Salesforce被批评向CBP和ICE提供技术支持",
+        "severity": "medium"
+      },
+      {
+        "year": 2023,
+        "text": "大规模裁员被批评与CEO公开价值观矛盾",
+        "severity": "medium"
+      },
+      {
+        "year": 2020,
+        "text": "被曝光利用檀香山市长职位影响力推动私人开发项目",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Salesforce",
+        "role": "CEO/联合创始人/董事长",
+        "type": "corporate"
+      },
+      {
+        "name": "Time Magazine",
+        "role": "所有者",
+        "type": "corporate"
+      },
+      {
+        "name": "Salesforce Foundation",
+        "role": "联合创始人",
+        "type": "foundation"
+      },
+      {
+        "name": "University of Southern California",
+        "role": "捐赠者",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": {
+      "x": "@Benioff",
+      "followers": "32万+"
+    },
+    "locations": [
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "檀香山",
+        "country": "美国",
+        "type": "property"
+      },
+      {
+        "city": "旧金山",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "企业社会责任",
+        "stance": "支持"
+      },
+      {
+        "issue": "LGBTQ+权利",
+        "stance": "支持"
+      },
+      {
+        "issue": "AI伦理",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Salesforce市场扩张",
+      "企业AI应用",
+      "慈善影响力"
+    ],
+    "interests": [
+      "云计算增长",
+      "AI企业应用",
+      "税收政策有利"
+    ],
+    "threats": [
+      "云计算竞争",
+      "经济衰退",
+      "AI泡沫"
+    ],
+    "resources": [
+      "Salesforce平台",
+      "政治捐款",
+      "CEO影响力"
+    ],
+    "strategy": "企业软件·AI整合·慈善品牌·政治参与"
+  },
+  {
+    "id": "p_dalio",
+    "name": "Ray Dalio",
+    "nameZh": "瑞·达利欧",
+    "role": "Bridgewater Associates创始人",
+    "nationality": "美国",
+    "birthYear": 1949,
+    "description": "全球最大对冲基金Bridgewater创始人。'原则'作者。与多国政要有直接接触。代表金融界精英的外交影响力。",
+    "groupIds": [
+      "g_finance"
+    ],
+    "education": "长岛大学 (BA)",
+    "netWorth": "$150亿",
+    "party": "无党派",
+    "leaning": "务实派",
+    "controversies": [
+      {
+        "year": 2022,
+        "text": "被批评在中国市场投资同时批评美国政策",
+        "severity": "medium"
+      },
+      {
+        "year": 2023,
+        "text": "在LinkedIn上发文称美国可能爆发内战引发争议",
+        "severity": "medium"
+      },
+      {
+        "year": 2024,
+        "text": "被指责Bridgewater在中国的业务与价值观矛盾",
+        "severity": "medium"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "Bridgewater Associates",
+        "role": "创始人/联合首席投资官",
+        "type": "corporate"
+      },
+      {
+        "name": "Dalio Family Office",
+        "role": "创始人",
+        "type": "corporate"
+      },
+      {
+        "name": "David Rockefeller Foundation",
+        "role": "捐赠者",
+        "type": "foundation"
+      },
+      {
+        "name": "Lincoln Center",
+        "role": "董事会成员",
+        "type": "board"
+      },
+      {
+        "name": "Smith College",
+        "role": "捐赠者",
+        "type": "foundation"
+      }
+    ],
+    "socialMedia": {
+      "x": "@raydalio",
+      "followers": "300万+ (LinkedIn)"
+    },
+    "locations": [
+      {
+        "city": "格林威治",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "activity"
+      },
+      {
+        "city": "皇后区",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "全球债务危机应对",
+        "stance": "中立"
+      },
+      {
+        "issue": "中美关系",
+        "stance": "中立（对话）"
+      },
+      {
+        "issue": "经济周期管理",
+        "stance": "中立"
+      },
+      {
+        "issue": "多极世界秩序",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "Bridgewater基金表现",
+      "经济研究影响力",
+      "中国关系"
+    ],
+    "interests": [
+      "全球宏观自由",
+      "中国市场准入",
+      "经济研究"
+    ],
+    "threats": [
+      "基金表现",
+      "中美脱钩",
+      "市场波动"
+    ],
+    "resources": [
+      "Bridgewater策略",
+      "经济研究",
+      "中国关系"
+    ],
+    "strategy": "宏观对冲·经济研究·中美桥梁·知识传播",
+    "careerHistory": [
+      {
+        "org": "Bridgewater Associates",
+        "role": "创始人/联合首席投资官",
+        "sector": "finance",
+        "start": 1975,
+        "end": null
+      },
+      {
+        "org": "达利奥家族办公室",
+        "role": "首席投资官",
+        "sector": "thinktank",
+        "start": 2018,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  },
+  {
+    "id": "p_murdoch_sr",
+    "name": "Rupert Murdoch",
+    "nameZh": "鲁珀特·默多克",
+    "role": "新闻集团创始人",
+    "nationality": "美国/澳大利亚",
+    "birthYear": 1931,
+    "description": "新闻集团创始人。全球最有影响力的媒体大亨。Fox News、WSJ等媒体帝国的缔造者。与Trump从盟友到对手再到盟友。现已将权力移交Lachlan。",
+    "groupIds": [
+      "g_media"
+    ],
+    "education": "牛津大学 (BA)",
+    "netWorth": "$90亿",
+    "party": "无党派",
+    "leaning": "保守派",
+    "controversies": [
+      {
+        "year": 2011,
+        "text": "News of the World电话窃听丑闻",
+        "severity": "high"
+      },
+      {
+        "year": 2023,
+        "text": "福克斯Dominion投票系统和解$7.87亿",
+        "severity": "high"
+      }
+    ],
+    "orgs": [
+      {
+        "name": "News Corp",
+        "role": "创始人",
+        "type": "media"
+      }
+    ],
+    "socialMedia": null,
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "伦敦",
+        "country": "英国",
+        "type": "property"
+      },
+      {
+        "city": "悉尼",
+        "country": "澳大利亚",
+        "type": "property"
+      },
+      {
+        "city": "墨尔本",
+        "country": "澳大利亚",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "保守派议程推广",
+        "stance": "支持"
+      },
+      {
+        "issue": "媒体所有权集中",
+        "stance": "支持"
+      },
+      {
+        "issue": "脱欧",
+        "stance": "支持"
+      },
+      {
+        "issue": "伊拉克战争",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "保守派媒体遗产",
+      "全球媒体影响力",
+      "家族传承"
+    ],
+    "interests": [
+      "保守派议程",
+      "媒体自由",
+      "商业利益"
+    ],
+    "threats": [
+      "权力交接危机",
+      "数字化转型",
+      "家族分裂"
+    ],
+    "resources": [
+      "新闻集团",
+      "全球媒体网络",
+      "政治影响力"
+    ],
+    "strategy": "媒体帝国·政治保守主义·全球布局·家族控制"
+  },
+  {
+    "id": "p_ackman",
+    "name": "Bill Ackman",
+    "nameZh": "比尔·阿克曼",
+    "role": "Pershing Square CEO",
+    "nationality": "美国",
+    "birthYear": 1966,
+    "description": "Pershing Square创始人。激进投资者。与Trump公开结盟后引发争议。哈佛大学捐赠者，参与校园政治争议。",
+    "groupIds": [
+      "g_finance"
+    ],
+    "education": "哈佛大学 (AB) · 哈佛法学院 (MBA)",
+    "netWorth": "$45亿",
+    "party": "共和党（2024年转向）",
+    "leaning": "保守派",
+    "controversies": [
+      {
+        "year": 2023,
+        "text": "推动哈佛校长辞职引发争议",
+        "severity": "medium"
+      }
+    ],
+    "socialMedia": {
+      "x": "@PershingSq",
+      "followers": "120万"
+    },
+    "orgs": [
+      {
+        "name": "Pershing Square Capital Management",
+        "role": "创始人/CEO",
+        "type": "corporate"
+      },
+      {
+        "name": "Harvard University",
+        "role": "捐赠者/校友",
+        "type": "foundation"
+      },
+      {
+        "name": "Howard Hughes Corporation",
+        "role": "投资人/董事长",
+        "type": "board"
+      },
+      {
+        "name": "Universal Music Group",
+        "role": "投资人",
+        "type": "corporate"
+      }
+    ],
+    "locations": [
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "primary"
+      },
+      {
+        "city": "纽约",
+        "country": "美国",
+        "type": "birth"
+      }
+    ],
+    "policies": [
+      {
+        "issue": "高等教育改革",
+        "stance": "支持"
+      },
+      {
+        "issue": "反DEI/反woke",
+        "stance": "支持"
+      },
+      {
+        "issue": "言论自由",
+        "stance": "支持"
+      },
+      {
+        "issue": "激进投资/股东权益",
+        "stance": "支持"
+      }
+    ],
+    "goals": [
+      "激进投资回报",
+      "公众影响力",
+      "反 woke 文化战争"
+    ],
+    "interests": [
+      "公司治理",
+      "反DEI",
+      "学术自由"
+    ],
+    "threats": [
+      "投资失败",
+      "公众反弹",
+      "政治孤立"
+    ],
+    "resources": [
+      "Pershing Square资本",
+      "X平台影响力",
+      "媒体曝光"
+    ],
+    "strategy": "激进投资·公开运动·社交媒体影响力·文化战争",
+    "careerHistory": [
+      {
+        "org": "Pershing Square Capital Management",
+        "role": "创始人/CEO",
+        "sector": "finance",
+        "start": 2004,
+        "end": null
+      },
+      {
+        "org": "美国联邦政府",
+        "role": "政府改革顾问",
+        "sector": "government",
+        "start": 2025,
+        "end": null
+      }
+    ],
+    "revolvingDoor": true
+  }
+]

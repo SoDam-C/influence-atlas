@@ -1,0 +1,1796 @@
+{
+  "eras": [
+    {
+      "id": "roman_triumvirate",
+      "name": "罗马前三头同盟",
+      "nameEn": "First Triumvirate",
+      "period": "前60-前43年",
+      "color": "#c0392b",
+      "description": "凯撒、庞培、克拉苏三人秘密结盟，共同对抗元老院贵族派，终结了罗马共和国的权力平衡。三人的个人野心最终导致内战，同盟破裂，共和国覆灭。",
+      "lesson": "利益同盟的脆弱性：三人同盟建立在利益交换之上，缺乏制度约束。当利益失衡（克拉苏死亡、凯撒高卢征服后的实力膨胀），同盟必然瓦解。这是所有'权力分享'安排的经典困境。",
+      "pattern": "三人制衡→一人崛起→同盟破裂→新秩序",
+      "figures": [
+        {
+          "id": "hf_caesar",
+          "name": "凯撒",
+          "nameEn": "Julius Caesar",
+          "role": "执政官→独裁官",
+          "faction": "f_tri",
+          "domain": "military",
+          "importance": 5,
+          "description": "军事天才与政治家，通过高卢征服积累军事实力和财富，最终跨越卢比孔河挑战共和国。",
+          "strategy": "军事征服→民意动员→制度突破→个人独裁",
+          "fate": "前44年被元老院刺杀"
+        },
+        {
+          "id": "hf_pompey",
+          "name": "庞培",
+          "nameEn": "Pompey Magnus",
+          "role": "军事统帅",
+          "faction": "f_tri",
+          "domain": "military",
+          "importance": 4,
+          "description": "罗马最伟大的军事统帅之一，东方征服者。与凯撒从盟友转为敌人，最终在内战中败亡。",
+          "strategy": "军事声望→元老院联盟→保守立场→最终被边缘化",
+          "fate": "前48年法萨卢斯战败后逃往埃及被杀"
+        },
+        {
+          "id": "hf_crassus",
+          "name": "克拉苏",
+          "nameEn": "Marcus Licinius Crassus",
+          "role": "首富/军事统帅",
+          "faction": "f_tri",
+          "domain": "finance",
+          "importance": 4,
+          "description": "罗马最富有的人，通过房地产投机和奴隶贸易积累巨额财富。三头同盟的财政支柱。",
+          "strategy": "财富积累→政治赞助→军事远征→追求军事荣耀",
+          "fate": "前53年帕提亚战役阵亡，同盟失去制衡力量"
+        },
+        {
+          "id": "hf_cato",
+          "name": "小加图",
+          "nameEn": "Cato the Younger",
+          "role": "元老院领袖",
+          "faction": "f_senate",
+          "domain": "politics",
+          "importance": 3,
+          "description": "共和国原则的坚定捍卫者，以道德廉洁著称。反对一切个人权力扩张，最终为共和国殉道。",
+          "strategy": "道德权威→制度捍卫→绝不妥协→殉道",
+          "fate": "前46年乌提卡自杀"
+        },
+        {
+          "id": "hf_cicero",
+          "name": "西塞罗",
+          "nameEn": "Cicero",
+          "role": "执政官/演说家",
+          "faction": "f_senate",
+          "domain": "ideology",
+          "importance": 3,
+          "description": "罗马最伟大的演说家和哲学家。以'喀提林阴谋'演说闻名，在共和国与帝制之间摇摆。",
+          "strategy": "修辞权力→中间路线→机会主义→最终站错队",
+          "fate": "前43年被后三头同盟处死"
+        },
+        {
+          "id": "hf_brutus",
+          "name": "布鲁图斯",
+          "nameEn": "Marcus Brutus",
+          "role": "元老院派刺客",
+          "faction": "f_senate",
+          "domain": "politics",
+          "importance": 3,
+          "description": "罗马共和派元老，凯撒的密友但坚持共和理念。参与刺杀凯撒并非出于个人恩怨，而是出于对共和国的忠诚。",
+          "strategy": "理想主义→道德困境→暴力行动→自我毁灭",
+          "fate": "前42年腓力比战役后自杀"
+        },
+        {
+          "id": "hf_octavian",
+          "name": "屋大维",
+          "nameEn": "Octavian",
+          "role": "凯撒继承人",
+          "faction": "f_tri",
+          "domain": "politics",
+          "importance": 3,
+          "description": "凯撒的甥孙和养子，年仅18岁继承凯撒的政治遗产，最终成为奥古斯都，建立罗马帝国。",
+          "strategy": "继承合法性→舆论塑造→军事整合→制度伪装",
+          "fate": "前27年称奥古斯都，开创罗马帝国"
+        }
+      ],
+      "factions": [
+        {
+          "id": "f_tri",
+          "name": "三头同盟",
+          "color": "#e74c3c",
+          "coreInterest": "三人各自的政治野心和利益最大化",
+          "goals": [
+            "控制罗马政治",
+            "瓜分行省财富",
+            "压制元老院权力"
+          ],
+          "threats": [
+            "元老院复兴",
+            "三人之间实力失衡",
+            "公众反对独裁"
+          ],
+          "methods": [
+            "私人军队",
+            "政治赞助",
+            "立法操纵"
+          ]
+        },
+        {
+          "id": "f_senate",
+          "name": "元老院共和派",
+          "color": "#3498db",
+          "coreInterest": "维护共和制度和元老院集体领导权",
+          "goals": [
+            "阻止任何个人独裁",
+            "维持权力制衡",
+            "捍卫共和国传统"
+          ],
+          "threats": [
+            "军事强人的个人野心",
+            "平民对改革的渴望",
+            "内部分裂"
+          ],
+          "methods": [
+            "制度性权力",
+            "道德权威",
+            "政治联盟"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "source": "hf_caesar",
+          "target": "hf_pompey",
+          "type": "power",
+          "subtype": "political_ally",
+          "description": "通过凯撒之女与庞培之子的婚姻结盟",
+          "strength": 5,
+          "year": -60,
+          "evolved": "前49年转为内战"
+        },
+        {
+          "source": "hf_caesar",
+          "target": "hf_crassus",
+          "type": "capital",
+          "subtype": "political_ally",
+          "description": "克拉苏提供财政支持，凯撒提供政治保护",
+          "strength": 4,
+          "year": -60,
+          "evolved": "前53年克拉苏死后同盟瓦解"
+        },
+        {
+          "source": "hf_caesar",
+          "target": "hf_cato",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "凯撒的民粹政策与加图的保守原则根本对立",
+          "strength": 5,
+          "year": -60
+        },
+        {
+          "source": "hf_caesar",
+          "target": "hf_cicero",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "西塞罗在凯撒独裁倾向日益明显后，成为元老院反凯撒派的核心发言人。",
+          "strength": 3,
+          "year": -59
+        },
+        {
+          "source": "hf_caesar",
+          "target": "hf_brutus",
+          "type": "power",
+          "subtype": "patron_client",
+          "description": "凯撒视布鲁图斯为亲密盟友。布鲁图斯虽受凯撒器重，但出于共和信念参与刺杀。",
+          "strength": 4,
+          "year": -45,
+          "evolved": "前44年刺杀"
+        },
+        {
+          "source": "hf_pompey",
+          "target": "hf_cato",
+          "type": "power",
+          "subtype": "political_ally",
+          "description": "庞培与元老院结盟对抗凯撒",
+          "strength": 4,
+          "year": -50
+        },
+        {
+          "source": "hf_caesar",
+          "target": "hf_octavian",
+          "type": "power",
+          "subtype": "appointment",
+          "description": "凯撒指定屋大维为继承人和养子",
+          "strength": 5,
+          "year": -44
+        },
+        {
+          "source": "hf_cato",
+          "target": "hf_brutus",
+          "type": "ideology",
+          "subtype": "political_ally",
+          "description": "共和理想的同志，共同反对独裁",
+          "strength": 4,
+          "year": -50
+        }
+      ],
+      "events": [
+        {
+          "year": -60,
+          "text": "凯撒、庞培、克拉苏秘密结成前三头同盟"
+        },
+        {
+          "year": -59,
+          "text": "凯撒出任执政官，推动土地改革法案"
+        },
+        {
+          "year": -53,
+          "text": "克拉苏远征帕提亚阵亡，三头同盟失去制衡"
+        },
+        {
+          "year": -49,
+          "text": "凯撒渡过卢比孔河，'骰子已经掷下'"
+        },
+        {
+          "year": -48,
+          "text": "法萨卢斯战役，凯撒击败庞培"
+        },
+        {
+          "year": -46,
+          "text": "凯撒被任命为独裁官（十年任期）"
+        },
+        {
+          "year": -44,
+          "text": "凯撒被布鲁图斯等人刺杀于元老院"
+        },
+        {
+          "year": -43,
+          "text": "屋大维、安东尼、雷必达组成后三头同盟"
+        }
+      ]
+    },
+    {
+      "id": "medici",
+      "name": "美第奇王朝",
+      "nameEn": "House of Medici",
+      "period": "1434-1537年",
+      "color": "#8e44ad",
+      "description": "美第奇家族从银行业起家，成为佛罗伦萨的实际统治者，通过金融权力控制政治，通过艺术赞助塑造文化，是文艺复兴最重要的赞助者。他们开创了'金钱→权力→文化'的权力传承模式。",
+      "lesson": "金融权力转化为文化权力的典范：美第奇证明了一个家族可以通过经济实力建立持久的政治文化影响力。但这种模式高度依赖个人能力和运气——当家族能力衰退时，王朝迅速衰落。本质上是'软实力'帝国的原型。",
+      "pattern": "金融崛起→政治控制→文化赞助→王朝衰落",
+      "figures": [
+        {
+          "id": "hf_cosimo",
+          "name": "科西莫·美第奇",
+          "nameEn": "Cosimo de Medici",
+          "role": "银行家/佛罗伦萨统治者",
+          "faction": "f_medici",
+          "domain": "finance",
+          "importance": 5,
+          "description": "美第奇银行的继承者和扩张者。其父Giovanni di Bicci创办了银行，Cosimo将其发展为欧洲最大的银行网络，并通过金融杠杆暗中控制佛罗伦萨共和国。",
+          "strategy": "金融帝国→暗中控制→艺术赞助→建立王朝",
+          "fate": "1464年去世，留下稳固的家族权力基础"
+        },
+        {
+          "id": "hf_lorenzo",
+          "name": "洛伦佐·美第奇",
+          "nameEn": "Lorenzo the Magnificent",
+          "role": "佛罗伦萨事实统治者",
+          "faction": "f_medici",
+          "domain": "politics",
+          "importance": 5,
+          "description": "文艺复兴的黄金时代缔造者，赞助了达芬奇、米开朗基罗、波提切利。兼具政治家和艺术家的天赋。",
+          "strategy": "文化外交→艺术赞助→平衡外交→个人魅力统治",
+          "fate": "1492年去世，死后佛罗伦萨迅速衰落"
+        },
+        {
+          "id": "hf_pazzi",
+          "name": "帕齐家族",
+          "nameEn": "Pazzi Family",
+          "role": "竞争对手银行家",
+          "faction": "f_pazzi",
+          "domain": "finance",
+          "importance": 3,
+          "description": "佛罗伦萨另一个银行家族，与教皇西克斯图斯四世勾结，策划了针对美第奇的阴谋。",
+          "strategy": "银行竞争→教皇联盟→暴力阴谋→失败覆灭",
+          "fate": "1478年帕齐阴谋失败后被驱逐"
+        },
+        {
+          "id": "hf_savonarola",
+          "name": "萨沃纳罗拉",
+          "nameEn": "Savonarola",
+          "role": "修士/佛罗伦萨统治者",
+          "faction": "f_reform",
+          "domain": "ideology",
+          "importance": 3,
+          "description": "激进的多明我会修士，在美第奇衰落之际控制佛罗伦萨，推行宗教改革和'虚荣之火'。",
+          "strategy": "宗教狂热→道德审判→群众动员→最终殉道",
+          "fate": "1498年被处火刑"
+        },
+        {
+          "id": "hf_sixtus",
+          "name": "教皇西克斯图斯四世",
+          "nameEn": "Pope Sixtus IV",
+          "role": "教皇",
+          "faction": "f_pazzi",
+          "domain": "politics",
+          "importance": 3,
+          "description": "利用教廷权力支持帕齐家族对抗美第奇，代表教会权力与世俗权力的交织。",
+          "strategy": "教廷权力→家族利益→地缘政治→代理人战争",
+          "fate": "1484年去世"
+        },
+        {
+          "id": "hf_machiavelli",
+          "name": "马基雅维利",
+          "nameEn": "Machiavelli",
+          "role": "外交官/政治思想家",
+          "faction": "f_republic",
+          "domain": "ideology",
+          "importance": 3,
+          "description": "佛罗伦萨共和国外交官和政治思想家，著有《君主论》和《论李维》。共和主义者，被美第奇家族流放后写《君主论》试图重新获得赏识。其政治现实主义思想影响远超同时代。",
+          "strategy": "观察总结→理论提炼→现实主义政治学",
+          "fate": "1527年去世，但其思想影响至今"
+        }
+      ],
+      "factions": [
+        {
+          "id": "f_medici",
+          "name": "美第奇家族",
+          "color": "#8e44ad",
+          "coreInterest": "维护家族银行帝国和佛罗伦萨统治地位",
+          "goals": [
+            "银行网络扩张",
+            "政治世袭控制",
+            "文艺复兴文化领导"
+          ],
+          "threats": [
+            "竞争对手银行家",
+            "教廷干预",
+            "民众起义"
+          ],
+          "methods": [
+            "金融控制",
+            "艺术赞助",
+            "联姻外交"
+          ]
+        },
+        {
+          "id": "f_pazzi",
+          "name": "帕齐联盟",
+          "color": "#e74c3c",
+          "coreInterest": "取代美第奇成为佛罗伦萨主导力量",
+          "goals": [
+            "消灭美第奇",
+            "夺取银行控制权",
+            "教皇支持"
+          ],
+          "threats": [
+            "美第奇反击",
+            "阴谋失败",
+            "民众反对"
+          ],
+          "methods": [
+            "暴力暗杀",
+            "教皇联盟",
+            "银行竞争"
+          ]
+        },
+        {
+          "id": "f_reform",
+          "name": "宗教改革派",
+          "color": "#2ecc71",
+          "coreInterest": "净化教会和社会道德",
+          "goals": [
+            "推翻世俗腐败",
+            "建立神权统治",
+            "道德净化"
+          ],
+          "threats": [
+            "教皇反对",
+            "美第奇复辟",
+            "法国入侵"
+          ],
+          "methods": [
+            "宗教煽动",
+            "群众动员",
+            "道德审判"
+          ]
+        },
+        {
+          "id": "f_republic",
+          "name": "共和派",
+          "nameEn": "Florentine Republicans",
+          "color": "#34495e",
+          "coreInterest": "维护佛罗伦萨共和制度，反对美第奇家族统治",
+          "description": "坚持共和理想的佛罗伦萨公民和知识分子"
+        }
+      ],
+      "relations": [
+        {
+          "source": "hf_cosimo",
+          "target": "hf_lorenzo",
+          "type": "power",
+          "subtype": "patron_client",
+          "description": "祖孙传承，建立美第奇王朝基础",
+          "strength": 5,
+          "year": 1469
+        },
+        {
+          "source": "hf_lorenzo",
+          "target": "hf_pazzi",
+          "type": "capital",
+          "subtype": "competition",
+          "description": "银行和商业竞争",
+          "strength": 4,
+          "year": 1470
+        },
+        {
+          "source": "hf_lorenzo",
+          "target": "hf_savonarola",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "洛伦佐的世俗统治与萨沃纳罗拉的宗教激进主义根本对立",
+          "strength": 4,
+          "year": 1490
+        },
+        {
+          "source": "hf_pazzi",
+          "target": "hf_sixtus",
+          "type": "power",
+          "subtype": "political_ally",
+          "description": "教皇支持帕齐家族对抗美第奇",
+          "strength": 4,
+          "year": 1478
+        },
+        {
+          "source": "hf_lorenzo",
+          "target": "hf_machiavelli",
+          "type": "social",
+          "subtype": "mentor",
+          "description": "马基雅维利在美第奇治下观察权力运作",
+          "strength": 3,
+          "year": 1490
+        },
+        {
+          "source": "hf_savonarola",
+          "target": "hf_sixtus",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "萨沃纳罗拉也批评教皇腐败",
+          "strength": 3,
+          "year": 1495
+        }
+      ],
+      "events": [
+        {
+          "year": 1434,
+          "text": "科西莫·美第奇成为佛罗伦萨实际统治者"
+        },
+        {
+          "year": 1469,
+          "text": "洛伦佐·美第奇继位，文艺复兴黄金时代开始"
+        },
+        {
+          "year": 1478,
+          "text": "帕齐阴谋：在教堂中刺杀洛伦佐（未遂）但杀死其弟"
+        },
+        {
+          "year": 1480,
+          "text": "洛伦佐通过外交化解教皇威胁"
+        },
+        {
+          "year": 1492,
+          "text": "洛伦佐去世，美第奇权力开始衰落"
+        },
+        {
+          "year": 1494,
+          "text": "法国入侵佛罗伦萨，美第奇被驱逐"
+        },
+        {
+          "year": 1498,
+          "text": "萨沃纳罗拉被处以火刑"
+        }
+      ]
+    },
+    {
+      "id": "american_founding",
+      "name": "美国建国之争",
+      "nameEn": "American Founding",
+      "period": "1787-1804年",
+      "color": "#2980b9",
+      "description": "美国建国初期，汉密尔顿与杰斐逊围绕联邦权力、金融体系、外交路线展开激烈斗争，形成了美国第一个政党体系。这场争论定义了美国政治至今仍在延续的基本分歧。",
+      "lesson": "制度设计决定长期权力格局：汉密尔顿的金融体系（国家银行、国债）和杰斐逊的农业民主理想之争，本质上是'中央集权vs地方自治'的永恒矛盾。两人都为美国设计了持续200年+的制度遗产，证明制度设计比个人权力更持久。",
+      "pattern": "建国共识→路线分歧→政党形成→制度定型",
+      "figures": [
+        {
+          "id": "hf_hamilton",
+          "name": "亚历山大·汉密尔顿",
+          "nameEn": "Alexander Hamilton",
+          "role": "财政部长",
+          "faction": "f_federalist",
+          "domain": "finance",
+          "importance": 5,
+          "description": "美国金融体系的设计师，主张强大的中央政府和工业化的经济路线。",
+          "strategy": "制度设计→金融杠杆→精英联盟→行政集权",
+          "fate": "1804年与伯尔决斗身亡"
+        },
+        {
+          "id": "hf_jefferson",
+          "name": "托马斯·杰斐逊",
+          "nameEn": "Thomas Jefferson",
+          "role": "国务卿→总统",
+          "faction": "f_republican",
+          "domain": "ideology",
+          "importance": 5,
+          "description": "民主共和党的创始人，主张农业民主、有限政府和州权。",
+          "strategy": "意识形态构建→反对派组织→媒体宣传→选举胜利",
+          "fate": "1826年7月4日去世（与亚当斯同日）"
+        },
+        {
+          "id": "hf_washington",
+          "name": "乔治·华盛顿",
+          "nameEn": "George Washington",
+          "role": "总统",
+          "faction": "f_federalist",
+          "domain": "politics",
+          "importance": 5,
+          "description": "美国国父、首任总统。虽然政策上倾向汉密尔顿的联邦主义，但他本人拒绝加入任何政党，并在离任演说中警告政党分裂的危险。",
+          "strategy": "超然公正→权力平衡→制度信誉→主动退位",
+          "fate": "1799年去世，留下两党对立的遗产"
+        },
+        {
+          "id": "hf_adams",
+          "name": "约翰·亚当斯",
+          "nameEn": "John Adams",
+          "role": "副总统→总统",
+          "faction": "f_federalist",
+          "domain": "politics",
+          "importance": 4,
+          "description": "美国第二任总统，独立运动的核心领导人之一。参与《独立宣言》的编辑和推动，是杰斐逊的主要政治盟友。",
+          "strategy": "法律主义→行政权力→安全优先→孤立主义",
+          "fate": "1800年大选败给杰斐逊"
+        },
+        {
+          "id": "hf_madison",
+          "name": "詹姆斯·麦迪逊",
+          "nameEn": "James Madison",
+          "role": "众议员→总统",
+          "faction": "f_republican",
+          "domain": "politics",
+          "importance": 4,
+          "description": "宪法之父，最初与汉密尔顿合作写《联邦党人文集》，后转向杰斐逊阵营。",
+          "strategy": "制度设计→联盟转换→政党建设→宪法修订",
+          "fate": "1809-1817年任总统"
+        },
+        {
+          "id": "hf_burr",
+          "name": "阿伦·伯尔",
+          "nameEn": "Aaron Burr",
+          "role": "副总统",
+          "faction": "f_republican",
+          "domain": "politics",
+          "importance": 3,
+          "description": "野心勃勃的政治家，1800年与杰斐逊并列总统候选人，后与汉密尔顿决斗将其杀死。",
+          "strategy": "政治投机→选举操纵→西部冒险→最终身败名裂",
+          "fate": "1804年决斗杀死汉密尔顿，后因叛国嫌疑被审判"
+        }
+      ],
+      "factions": [
+        {
+          "id": "f_federalist",
+          "name": "联邦党",
+          "color": "#e74c3c",
+          "coreInterest": "建立强大的中央政府和工业化经济",
+          "goals": [
+            "国家银行体系",
+            "工业化经济",
+            "亲英外交"
+          ],
+          "threats": [
+            "杰斐逊的民主激进主义",
+            "法国大革命的外溢",
+            "各州权力过大"
+          ],
+          "methods": [
+            "制度设计",
+            "金融控制",
+            "精英治理"
+          ]
+        },
+        {
+          "id": "f_republican",
+          "name": "民主共和党",
+          "color": "#2980b9",
+          "coreInterest": "维护州权、农业民主和有限政府",
+          "goals": [
+            "州权保护",
+            "农业经济",
+            "亲法外交"
+          ],
+          "threats": [
+            "联邦党集权",
+            "金融寡头",
+            "君主制倾向"
+          ],
+          "methods": [
+            "媒体宣传",
+            "群众动员",
+            "选举组织"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "source": "hf_hamilton",
+          "target": "hf_jefferson",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "美国建国最根本的路线之争",
+          "strength": 5,
+          "year": 1790
+        },
+        {
+          "source": "hf_washington",
+          "target": "hf_hamilton",
+          "type": "power",
+          "subtype": "appointment",
+          "description": "华盛顿任命汉密尔顿为财政部长",
+          "strength": 4,
+          "year": 1789
+        },
+        {
+          "source": "hf_washington",
+          "target": "hf_jefferson",
+          "type": "power",
+          "subtype": "appointment",
+          "description": "华盛顿任命杰斐逊为国务卿",
+          "strength": 4,
+          "year": 1789
+        },
+        {
+          "source": "hf_hamilton",
+          "target": "hf_madison",
+          "type": "ideology",
+          "subtype": "political_ally",
+          "description": "共同撰写《联邦党人文集》",
+          "strength": 4,
+          "year": 1788,
+          "evolved": "1791年后分道扬镳"
+        },
+        {
+          "source": "hf_jefferson",
+          "target": "hf_madison",
+          "type": "ideology",
+          "subtype": "political_ally",
+          "description": "共同创建民主共和党",
+          "strength": 5,
+          "year": 1792
+        },
+        {
+          "source": "hf_hamilton",
+          "target": "hf_burr",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "长期政治对手",
+          "strength": 4,
+          "year": 1800
+        },
+        {
+          "source": "hf_hamilton",
+          "target": "hf_adams",
+          "type": "power",
+          "subtype": "political_ally",
+          "description": "同属联邦党，但关系紧张",
+          "strength": 3,
+          "year": 1796
+        },
+        {
+          "source": "hf_jefferson",
+          "target": "hf_adams",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "1800年大选直接对手",
+          "strength": 5,
+          "year": 1800
+        }
+      ],
+      "events": [
+        {
+          "year": 1787,
+          "text": "制宪会议，联邦党人与反联邦党人激烈辩论"
+        },
+        {
+          "year": 1789,
+          "text": "华盛顿就任首任总统，任命汉密尔顿和杰斐逊"
+        },
+        {
+          "year": 1790,
+          "text": "汉密尔顿的金融方案引发杰斐逊强烈反对"
+        },
+        {
+          "year": 1791,
+          "text": "杰斐逊和麦迪逊创建民主共和党"
+        },
+        {
+          "year": 1796,
+          "text": "亚当斯当选总统，杰斐逊任副总统，两党对立制度化"
+        },
+        {
+          "year": 1800,
+          "text": "杰斐逊赢得'革命性大选'，和平权力交接"
+        },
+        {
+          "year": 1804,
+          "text": "汉密尔顿与伯尔决斗身亡"
+        }
+      ]
+    },
+    {
+      "id": "gilded_age",
+      "name": "镀金时代财阀",
+      "nameEn": "Gilded Age Robber Barons",
+      "period": "1870-1911年",
+      "color": "#f39c12",
+      "description": "南北战争后，洛克菲勒、卡内基、JP摩根等工业巨头通过垄断、压榨工人和政治操纵积累了前所未有的财富。他们控制了美国90%以上的石油、钢铁和金融，形成了'金钱政治'的原始形态。",
+      "lesson": "垄断资本的政治化：镀金时代证明，当经济权力足够集中时，必然寻求政治保护。财阀们通过控制参议院（直接选举前）、贿赂立法和媒体操控来实现目标。最终催生了进步时代的反垄断运动——制度对资本权力的制约永远滞后于资本的扩张。",
+      "pattern": "资本积累→垄断形成→政治渗透→社会反弹→制度修正",
+      "figures": [
+        {
+          "id": "hf_rockefeller_sr",
+          "name": "老洛克菲勒",
+          "nameEn": "John D. Rockefeller Sr.",
+          "role": "标准石油创始人",
+          "faction": "f_robber",
+          "domain": "energy",
+          "importance": 5,
+          "description": "美国历史上最富有的人，控制了美国90%的石油精炼。通过残酷的商业竞争和铁路回扣建立垄断帝国。",
+          "strategy": "垂直整合→价格战消灭竞争→铁路回扣→慈善洗白",
+          "fate": "1911年标准石油被最高法院拆分为34家公司"
+        },
+        {
+          "id": "hf_carnegie",
+          "name": "卡内基",
+          "nameEn": "Andrew Carnegie",
+          "role": "卡内基钢铁创始人",
+          "faction": "f_robber",
+          "domain": "industry",
+          "importance": 4,
+          "description": "苏格兰移民出身的钢铁大王，控制了美国钢铁产量的2/3。以'财富福音'著称，将大部分财富捐给图书馆和教育。",
+          "strategy": "技术领先→垂直整合→削减成本→慈善转型",
+          "fate": "1901年将公司卖给摩根，退休后专注慈善"
+        },
+        {
+          "id": "hf_morgan_sr",
+          "name": "JP摩根",
+          "nameEn": "J.P. Morgan Sr.",
+          "role": "金融家",
+          "faction": "f_robber",
+          "domain": "finance",
+          "importance": 5,
+          "description": "美国金融体系的实际控制者，多次在金融危机中扮演'最后贷款人'角色。控制了美国铁路和钢铁的大部分。",
+          "strategy": "金融杠杆→危机套利→行业整合→幕后控制",
+          "fate": "1913年去世，同年美联储成立削弱了摩根的金融垄断"
+        },
+        {
+          "id": "hf_vanderbilt",
+          "name": "范德比尔特",
+          "nameEn": "Cornelius Vanderbilt",
+          "role": "铁路和航运巨头",
+          "faction": "f_robber",
+          "domain": "energy",
+          "importance": 4,
+          "description": "从渡船起家到铁路帝国，创造了美国第一个跨大陆交通网络。",
+          "strategy": "基础设施垄断→价格战→政治贿赂→王朝建设",
+          "fate": "1877年去世，留下巨额遗产但后代迅速挥霍"
+        },
+        {
+          "id": "hf_roosevelt",
+          "name": "西奥多·罗斯福",
+          "nameEn": "Theodore Roosevelt",
+          "role": "总统",
+          "faction": "f_progressive",
+          "domain": "politics",
+          "importance": 5,
+          "description": "以'反垄断总统'著称，打破镀金时代的财阀垄断，开创进步时代。但他本身也是精英阶层的一员。",
+          "strategy": "行政权力扩张→反垄断执行→媒体利用→总统直接诉诸民意",
+          "fate": "1912年组建进步党竞选总统，分裂了共和党"
+        },
+        {
+          "id": "hf_cleveland",
+          "name": "克利夫兰",
+          "nameEn": "Grover Cleveland",
+          "role": "总统",
+          "faction": "f_gov",
+          "domain": "politics",
+          "importance": 3,
+          "description": "美国唯一两度当选但非连续任期的总统。奉行亲商保守主义，反对高关税和激进改革，与工业巨头保持政策上的默契但不属于他们的'派系'。",
+          "strategy": "亲商保守主义→金本位捍卫→镇压罢工",
+          "fate": "1896年被麦金利击败，民主党内部分裂"
+        }
+      ],
+      "factions": [
+        {
+          "id": "f_robber",
+          "name": "财阀垄断集团",
+          "color": "#f39c12",
+          "coreInterest": "维护垄断利润和政治影响力",
+          "goals": [
+            "行业垄断",
+            "税收最小化",
+            "控制参议院"
+          ],
+          "threats": [
+            "反垄断立法",
+            "工人运动",
+            "进步主义改革"
+          ],
+          "methods": [
+            "价格战消灭竞争",
+            "铁路回扣",
+            "政治贿赂",
+            "媒体控制"
+          ]
+        },
+        {
+          "id": "f_progressive",
+          "name": "进步改革派",
+          "color": "#2ecc71",
+          "coreInterest": "遏制垄断权力，保护公众利益",
+          "goals": [
+            "反垄断拆分",
+            "工人权利",
+            "直接选举参议员"
+          ],
+          "threats": [
+            "财阀政治反击",
+            "保守派司法",
+            "公众冷漠"
+          ],
+          "methods": [
+            "行政反垄断",
+            "媒体揭露（扒粪运动）",
+            "立法改革"
+          ]
+        },
+        {
+          "id": "f_gov",
+          "name": "亲商政府",
+          "nameEn": "Pro-Business Government",
+          "color": "#95a5a6",
+          "coreInterest": "维护政府与商业资本的协作关系",
+          "description": "与工业巨头保持政策默契的政府官员"
+        }
+      ],
+      "relations": [
+        {
+          "source": "hf_rockefeller_sr",
+          "target": "hf_carnegie",
+          "type": "capital",
+          "subtype": "competition",
+          "description": "石油与钢铁帝国的间接竞争",
+          "strength": 3,
+          "year": 1890
+        },
+        {
+          "source": "hf_rockefeller_sr",
+          "target": "hf_morgan_sr",
+          "type": "capital",
+          "subtype": "co_investment",
+          "description": "摩根最终帮助融资收购了卡内基钢铁",
+          "strength": 3,
+          "year": 1901
+        },
+        {
+          "source": "hf_morgan_sr",
+          "target": "hf_carnegie",
+          "type": "capital",
+          "subtype": "investment",
+          "description": "摩根以4.8亿美元收购卡内基钢铁，创建美国钢铁公司",
+          "strength": 5,
+          "year": 1901
+        },
+        {
+          "source": "hf_roosevelt",
+          "target": "hf_rockefeller_sr",
+          "type": "power",
+          "subtype": "regulatory",
+          "description": "罗斯福反垄断起诉标准石油",
+          "strength": 5,
+          "year": 1906
+        },
+        {
+          "source": "hf_roosevelt",
+          "target": "hf_morgan_sr",
+          "type": "power",
+          "subtype": "regulatory",
+          "description": "罗斯福对北方证券公司提起反垄断诉讼",
+          "strength": 4,
+          "year": 1902
+        },
+        {
+          "source": "hf_rockefeller_sr",
+          "target": "hf_vanderbilt",
+          "type": "capital",
+          "subtype": "co_investment",
+          "description": "在铁路领域的合作与竞争",
+          "strength": 3,
+          "year": 1880
+        }
+      ],
+      "events": [
+        {
+          "year": 1870,
+          "text": "洛克菲勒创建标准石油公司"
+        },
+        {
+          "year": 1882,
+          "text": "标准石油信托成立，控制美国90%石油精炼"
+        },
+        {
+          "year": 1890,
+          "text": "谢尔曼反垄断法通过"
+        },
+        {
+          "year": 1901,
+          "text": "摩根收购卡内基钢铁，创建美国钢铁（首个十亿美元公司）"
+        },
+        {
+          "year": 1902,
+          "text": "罗斯福对北方证券公司反垄断诉讼"
+        },
+        {
+          "year": 1906,
+          "text": "罗斯福起诉标准石油垄断"
+        },
+        {
+          "year": 1911,
+          "text": "最高法院裁定拆分标准石油为34家公司"
+        }
+      ]
+    },
+    {
+      "id": "cold_war_mic",
+      "name": "冷战军工复合体",
+      "nameEn": "Cold War Military-Industrial Complex",
+      "period": "1950-1991年",
+      "color": "#1abc9c",
+      "description": "艾森豪威尔1961年离任演说中警告的'军工复合体'——国防承包商、军方和情报机构形成的铁三角。这个网络以'国家安全'为名，获得了前所未有的预算和权力，深刻影响了美国内政外交半个世纪。",
+      "lesson": "安全叙事的权力放大效应：军工复合体的核心在于'国家安全'这一不可质疑的叙事框架。一旦'威胁'被建构出来（苏联、恐怖主义），任何质疑都会被贴上'不爱国'的标签。这使得军费预算几乎不受民主监督。这是'恐惧政治'的教科书案例。",
+      "pattern": "外部威胁建构→军费扩张→利益网络形成→自我强化循环",
+      "figures": [
+        {
+          "id": "hf_eisenhower",
+          "name": "艾森豪威尔",
+          "nameEn": "Dwight Eisenhower",
+          "role": "总统/将军",
+          "faction": "f_warning",
+          "domain": "military",
+          "importance": 5,
+          "description": "前盟军总司令，作为总统警告了军工复合体的危险——但他本人也扩大了军费预算。",
+          "strategy": "核威慑→代理人战争→隐蔽行动→离任警告",
+          "fate": "1961年离任演说发出军工复合体警告"
+        },
+        {
+          "id": "hf_dulles",
+          "name": "杜勒斯兄弟",
+          "nameEn": "Allen & John Foster Dulles",
+          "role": "CIA局长/国务卿",
+          "faction": "f_mic",
+          "domain": "military",
+          "importance": 4,
+          "description": "约翰·杜勒斯任国务卿，艾伦·杜勒斯任CIA局长，兄弟二人共同主导了冷战初期的隐蔽行动。",
+          "strategy": "隐蔽行动→政权颠覆→情报网络→核威胁外交",
+          "fate": "1961年猪湾入侵失败后艾伦被肯尼迪解职"
+        },
+        {
+          "id": "hf_kissinger_sr",
+          "name": "基辛格（冷战）",
+          "nameEn": "Henry Kissinger",
+          "role": "国家安全顾问/国务卿",
+          "faction": "f_mic",
+          "domain": "politics",
+          "importance": 4,
+          "description": "现实主义外交大师，通过'穿梭外交'和'秘密渠道'重塑了冷战格局。",
+          "strategy": "现实主义外交→秘密渠道→均势政治→权力平衡",
+          "fate": "1977年卸任后成为地缘政治咨询大师"
+        },
+        {
+          "id": "hf_mcnamara",
+          "name": "麦克纳马拉",
+          "nameEn": "Robert McNamara",
+          "role": "国防部长",
+          "faction": "f_mic",
+          "domain": "military",
+          "importance": 4,
+          "description": "福特汽车总裁转任国防部长，将企业管理方法引入五角大楼。越战的主要设计者，后期公开反思战争错误。",
+          "strategy": "数据驱动决策→系统分析→升级对抗→最终反思",
+          "fate": "越战后公开反战，晚年致力于核武器削减"
+        },
+        {
+          "id": "hf_leMay",
+          "name": "李梅将军",
+          "nameEn": "Curtis LeMay",
+          "role": "空军参谋长",
+          "faction": "f_mic",
+          "domain": "military",
+          "importance": 3,
+          "description": "二战战略轰炸的设计者，冷战期间主张对苏联进行先发制人的核打击。",
+          "strategy": "战略轰炸→核威慑最大化→军事压力→极端鹰派",
+          "fate": "1968年作为华莱士竞选搭档参选副总统"
+        }
+      ],
+      "factions": [
+        {
+          "id": "f_mic",
+          "name": "军工复合体",
+          "color": "#1abc9c",
+          "coreInterest": "维持和扩大国防预算与军事影响力",
+          "goals": [
+            "军费预算最大化",
+            "技术优势维持",
+            "全球军事存在"
+          ],
+          "threats": [
+            "预算削减压力",
+            "和平主义运动",
+            "苏联解体后失去敌人"
+          ],
+          "methods": [
+            "威胁夸大",
+            "旋转门人事",
+            "国会游说",
+            "地区冲突制造"
+          ]
+        },
+        {
+          "id": "f_warning",
+          "name": "制衡警示派",
+          "color": "#e67e22",
+          "coreInterest": "防止军工复合体侵蚀民主制度",
+          "goals": [
+            "预算透明",
+            "文官控制军队",
+            "外交优先于军事"
+          ],
+          "threats": [
+            "政治压力",
+            "被贴上'不爱国'标签",
+            "选举失败"
+          ],
+          "methods": [
+            "公开警告",
+            "内部制衡",
+            "外交谈判"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "source": "hf_eisenhower",
+          "target": "hf_dulles",
+          "type": "power",
+          "subtype": "appointment",
+          "description": "任命杜勒斯兄弟执掌外交和情报",
+          "strength": 5,
+          "year": 1953
+        },
+        {
+          "source": "hf_eisenhower",
+          "target": "hf_mcnamara",
+          "type": "power",
+          "subtype": "appointment",
+          "description": "艾森豪威尔的国防政策遗产——大规模核威慑和军工复合体——被继任者延续。麦克纳马拉（肯尼迪任命）进一步将企业管理引入五角大楼。",
+          "strength": 4,
+          "year": 1961
+        },
+        {
+          "source": "hf_dulles",
+          "target": "hf_kissinger_sr",
+          "type": "social",
+          "subtype": "mentor",
+          "description": "杜勒斯的现实主义外交深刻影响了基辛格",
+          "strength": 3,
+          "year": 1960
+        },
+        {
+          "source": "hf_mcnamara",
+          "target": "hf_leMay",
+          "type": "ideology",
+          "subtype": "opposition",
+          "description": "麦克纳马拉的理性主义与李梅的军事激进主义冲突",
+          "strength": 4,
+          "year": 1962
+        },
+        {
+          "source": "hf_kissinger_sr",
+          "target": "hf_mcnamara",
+          "type": "social",
+          "subtype": "peer",
+          "description": "越战问题上的政策分歧",
+          "strength": 3,
+          "year": 1968
+        }
+      ],
+      "events": [
+        {
+          "year": 1953,
+          "text": "CIA在伊朗推翻摩萨台政权"
+        },
+        {
+          "year": 1954,
+          "text": "CIA在危地马拉推翻阿本斯政权"
+        },
+        {
+          "year": 1947,
+          "text": "杜鲁门签署国家安全法案，建立国防部、CIA和国家安全委员会，为军工复合体奠定制度基础"
+        },
+        {
+          "year": 1961,
+          "text": "艾森豪威尔离任演说警告'军工复合体'"
+        },
+        {
+          "year": 1964,
+          "text": "东京湾事件，越战升级"
+        },
+        {
+          "year": 1968,
+          "text": "麦克纳马拉辞去国防部长职务。他私下已对越战产生严重怀疑，但公开反思要到数十年后才发表"
+        },
+        {
+          "year": 1983,
+          "text": "里根提出'星球大战'计划，军工预算大幅增加"
+        },
+        {
+          "year": 1991,
+          "text": "苏联解体，军工复合体失去主要敌人"
+        }
+      ]
+    },
+    {
+      "id": "neoliberal_revolution",
+      "name": "新自由主义革命",
+      "nameEn": "Neoliberal Revolution",
+      "period": "1979-2008年",
+      "color": "#27ae60",
+      "description": "从撒切尔和里根开始的新自由主义革命，通过减税、放松监管、私有化和全球化，重塑了全球经济秩序。华盛顿共识将这套模式推向全世界，最终在2008年金融危机中暴露了其根本缺陷。",
+      "lesson": "意识形态成功的代价：新自由主义是20世纪最成功的意识形态运动——它从学术理论（哈耶克、弗里德曼）变为全球政策。但其成功恰恰埋下了自我毁灭的种子：不平等扩大、金融泡沫、产业空心化。2008年金融危机不是外部冲击，而是这套体系的内在矛盾爆发。",
+      "pattern": "学术理论→政策实验→全球推广→内在矛盾爆发→体系危机",
+      "figures": [
+        {
+          "id": "hf_thatcher",
+          "name": "撒切尔夫人",
+          "nameEn": "Margaret Thatcher",
+          "role": "英国首相",
+          "faction": "f_neo",
+          "domain": "politics",
+          "importance": 5,
+          "description": "新自由主义的实践先驱，通过私有化、工会打击和金融放松监管彻底改变了英国。",
+          "strategy": "意识形态坚定→对抗工会→金融自由化→私有化",
+          "fate": "1990年因人头税争议被迫下台"
+        },
+        {
+          "id": "hf_reagan",
+          "name": "里根",
+          "nameEn": "Ronald Reagan",
+          "role": "美国总统",
+          "faction": "f_neo",
+          "domain": "politics",
+          "importance": 5,
+          "description": "通过里根经济学（减税+放松监管+增加军费）开创了美国的新自由主义时代。",
+          "strategy": "减税→放松监管→反工会→军备竞赛→乐观主义叙事",
+          "fate": "1989年卸任，被视为现代共和党的奠基人"
+        },
+        {
+          "id": "hf_friedman",
+          "name": "弗里德曼",
+          "nameEn": "Milton Friedman",
+          "role": "经济学家/意识形态导师",
+          "faction": "f_neo",
+          "domain": "ideology",
+          "importance": 4,
+          "description": "芝加哥学派领袖，新自由主义的知识产权建筑师。主张自由市场解决一切问题。",
+          "strategy": "学术理论→政策咨询→媒体传播→培养弟子",
+          "fate": "2006年去世，但其思想仍主导全球经济政策"
+        },
+        {
+          "id": "hf_greenspan",
+          "name": "格林斯潘",
+          "nameEn": "Alan Greenspan",
+          "role": "美联储主席",
+          "faction": "f_neo",
+          "domain": "finance",
+          "importance": 4,
+          "description": "1987-2006年执掌美联储，是'大缓和'时期的象征。其低利率政策助长了金融泡沫。",
+          "strategy": "利率调控→市场信心管理→放松金融监管→危机时干预",
+          "fate": "2008年金融危机后被追究责任，承认'自我监管'假设有缺陷"
+        },
+        {
+          "id": "hf_summers_sr",
+          "name": "萨默斯",
+          "nameEn": "Lawrence Summers",
+          "role": "财长/经济学家",
+          "faction": "f_neo",
+          "domain": "finance",
+          "importance": 3,
+          "description": "克林顿政府财长，推动了金融放松监管（废除格拉斯-斯蒂格尔法案）。",
+          "strategy": "学术权威→政策制定→金融自由化→精英网络",
+          "fate": "2008年后从新自由主义转向支持更积极的政府干预"
+        },
+        {
+          "id": "hf_rubin_sr",
+          "name": "鲁宾",
+          "nameEn": "Robert Rubin",
+          "role": "财长/花旗高管",
+          "faction": "f_neo",
+          "domain": "finance",
+          "importance": 3,
+          "description": "克林顿财长，从高盛到政府再到花旗，代表了华尔街-华盛顿旋转门的典型。",
+          "strategy": "华尔街→政府→金融放松监管→旋转门回华尔街",
+          "fate": "花旗在2008年危机中需要政府救助"
+        }
+      ],
+      "factions": [
+        {
+          "id": "f_neo",
+          "name": "新自由主义联盟",
+          "color": "#27ae60",
+          "coreInterest": "建立全球自由市场秩序，最大化资本流动自由",
+          "goals": [
+            "减税",
+            "放松金融监管",
+            "全球化自由贸易",
+            "私有化"
+          ],
+          "threats": [
+            "工会运动",
+            "保护主义",
+            "金融危机暴露矛盾"
+          ],
+          "methods": [
+            "学术理论传播",
+            "政策实验",
+            "国际机构推行（IMF/WB）",
+            "旋转门人事"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "source": "hf_thatcher",
+          "target": "hf_reagan",
+          "type": "ideology",
+          "subtype": "political_ally",
+          "description": "新自由主义的政治先驱，密切合作",
+          "strength": 5,
+          "year": 1980
+        },
+        {
+          "source": "hf_friedman",
+          "target": "hf_reagan",
+          "type": "ideology",
+          "subtype": "mentor",
+          "description": "弗里德曼的货币主义理论直接影响里根经济学",
+          "strength": 4,
+          "year": 1980
+        },
+        {
+          "source": "hf_friedman",
+          "target": "hf_thatcher",
+          "type": "ideology",
+          "subtype": "mentor",
+          "description": "弗里德曼曾访问撒切尔，提供政策建议",
+          "strength": 4,
+          "year": 1979
+        },
+        {
+          "source": "hf_reagan",
+          "target": "hf_greenspan",
+          "type": "power",
+          "subtype": "appointment",
+          "description": "里根任命格林斯潘为美联储主席",
+          "strength": 4,
+          "year": 1987
+        },
+        {
+          "source": "hf_rubin_sr",
+          "target": "hf_summers_sr",
+          "type": "social",
+          "subtype": "peer",
+          "description": "共同推动克林顿政府的金融放松监管",
+          "strength": 4,
+          "year": 1995
+        },
+        {
+          "source": "hf_greenspan",
+          "target": "hf_rubin_sr",
+          "type": "capital",
+          "subtype": "co_investment",
+          "description": "共同推动金融自由化政策",
+          "strength": 4,
+          "year": 1995
+        }
+      ],
+      "events": [
+        {
+          "year": 1979,
+          "text": "撒切尔当选英国首相，开始私有化改革"
+        },
+        {
+          "year": 1980,
+          "text": "里根当选美国总统，'里根经济学'开始"
+        },
+        {
+          "year": 1989,
+          "text": "华盛顿共识确立，新自由主义推向全球"
+        },
+        {
+          "year": 1999,
+          "text": "废除格拉斯-斯蒂格尔法案，金融混业经营合法化"
+        },
+        {
+          "year": 2001,
+          "text": "中国加入WTO，全球化达到顶峰"
+        },
+        {
+          "year": 2008,
+          "text": "全球金融危机爆发，新自由主义模式受质疑"
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "name": "权力集中与反弹循环",
+      "description": "几乎所有权力集中最终都引发反弹——从罗马元老院反击凯撒，到进步时代反垄断，到2008年反全球化浪潮。权力越集中，反弹越猛烈。",
+      "eras": [
+        "roman_triumvirate",
+        "medici",
+        "gilded_age",
+        "neoliberal_revolution"
+      ]
+    },
+    {
+      "name": "三人制衡的不稳定性",
+      "description": "三人权力分享结构（罗马三头、现代政治三角）天然不稳定——因为任何两人结盟就能排挤第三人。",
+      "eras": [
+        "roman_triumvirate",
+        "american_founding"
+      ]
+    },
+    {
+      "name": "金钱→权力→制度传承",
+      "description": "财富如何转化为持久政治影响力：美第奇（银行→文化）、镀金时代财阀（垄断→参议院）、现代（捐款→游说）。形式变化，本质不变。",
+      "eras": [
+        "medici",
+        "gilded_age",
+        "cold_war_mic"
+      ]
+    },
+    {
+      "name": "安全叙事的权力放大",
+      "description": "外部威胁叙事（罗马的'蛮族入侵'、冷战的'共产主义'、反恐的'恐怖主义'）总是被用来正当化权力扩张和预算增加。",
+      "eras": [
+        "roman_triumvirate",
+        "cold_war_mic",
+        "american_founding"
+      ]
+    },
+    {
+      "name": "制度设计 > 个人权力",
+      "description": "个人权力终将消逝，但制度遗产持久——汉密尔顿的金融体系、弗里德曼的经济理论、罗马的法律体系都比创造者更长久。",
+      "eras": [
+        "american_founding",
+        "neoliberal_revolution",
+        "roman_triumvirate"
+      ]
+    }
+  ],
+  "lineages": [
+    {
+      "id": "l_finance",
+      "name": "金融权力500年",
+      "nameEn": "500 Years of Financial Power",
+      "color": "#f39c12",
+      "icon": "🏦",
+      "description": "从美第奇银行到现代华尔街——金融权力如何通过机构化、代际传承和政治渗透，成为跨越500年的持久权力形态",
+      "thesis": "金融权力的本质演变：家族银行（美第奇）→工业垄断（洛克菲勒/摩根）→制度性金融帝国（现代华尔街）。每一次演变，权力从个人向制度转移，从显性向隐性转移，使得金融权力越来越难以被约束。",
+      "links": [
+        {
+          "from": {
+            "era": "medici",
+            "figure": "hf_cosimo",
+            "name": "科西莫·美第奇"
+          },
+          "to": {
+            "era": "gilded_age",
+            "figure": "hf_rockefeller_sr",
+            "name": "老洛克菲勒"
+          },
+          "type": "evolution",
+          "desc": "银行家族控制→工业垄断帝国。美第奇用银行网络控制佛罗伦萨政治，洛克菲勒用标准石油垄断美国石油产业。模式相同：金融控制→政治渗透→制度锁定",
+          "lesson": "金钱权力的第一次进化：从银行到工业，金融工具从汇兑/信贷变为股权/垄断"
+        },
+        {
+          "from": {
+            "era": "gilded_age",
+            "figure": "hf_morgan_sr",
+            "name": "JP摩根"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_schwarzman",
+            "name": "施瓦茨曼"
+          },
+          "type": "inheritance",
+          "desc": "摩根创立的私募股权模式→黑石集团。施瓦茨曼被称为'华尔街的摩根'，继承了摩根的金融帝国模式——通过兼并和杠杆控制产业",
+          "lesson": "摩根的并购模式演变为现代PE/VC，金融权力从银行家转向基金管理者"
+        },
+        {
+          "from": {
+            "era": "gilded_age",
+            "figure": "hf_rockefeller_sr",
+            "name": "老洛克菲勒"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_rockefeller_d",
+            "name": "大卫·洛克菲勒"
+          },
+          "type": "descent",
+          "desc": "洛克菲勒家族直系后裔。从工业垄断到金融政治：大卫·洛克菲勒通过大通曼哈顿银行和外交关系委员会延续家族影响力",
+          "lesson": "家族权力的代际转型：从工业巨头→金融政治精英→智库外交网络"
+        },
+        {
+          "from": {
+            "era": "gilded_age",
+            "figure": "hf_roosevelt",
+            "name": "西奥多·罗斯福"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_biden",
+            "name": "拜登"
+          },
+          "type": "institutional",
+          "desc": "进步主义反垄断→民主党制度。罗斯福的反垄断遗产被民主党继承，但金融监管的逻辑已经完全不同",
+          "lesson": "制度遗产的双面性：同一制度遗产可以被不同政治力量以不同方式利用"
+        },
+        {
+          "from": {
+            "era": "gilded_age",
+            "figure": "hf_cleveland",
+            "name": "克利夫兰"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_dimon",
+            "name": "戴蒙"
+          },
+          "type": "institutional",
+          "desc": "亲商保守主义→华尔街银行家。克利夫兰的亲银行立场和戴蒙的'银行家银行家'定位一脉相承",
+          "lesson": "华尔街对政府的影响从'亲商总统'演变为'银行家直接掌权'"
+        },
+        {
+          "from": {
+            "era": "neoliberal_revolution",
+            "figure": "hf_rubin_sr",
+            "name": "鲁宾"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_fink",
+            "name": "芬克"
+          },
+          "type": "institutional",
+          "desc": "鲁宾推动废除格拉斯-斯蒂格尔法案→芬克的BlackRock从万亿资管中获利。金融放松监管的直接受益者",
+          "lesson": "政策制定者与政策受益者的旋转门是金融权力持续扩张的关键机制"
+        },
+        {
+          "from": {
+            "era": "neoliberal_revolution",
+            "figure": "hf_greenspan",
+            "name": "格林斯潘"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_powell",
+            "name": "鲍威尔"
+          },
+          "type": "institutional",
+          "desc": "格林斯潘的低利率政策→2008年危机→鲍威尔接手。美联储从'管理大师'变成'危机消防员'",
+          "lesson": "中央银行权力的悖论：越是成功管理危机，越会被危机定义"
+        }
+      ]
+    },
+    {
+      "id": "l_military",
+      "name": "军工安全权力",
+      "nameEn": "Military-Security Power",
+      "color": "#1abc9c",
+      "icon": "⚔️",
+      "description": "从罗马军团到硅谷军工——安全权力如何从军事征服演变为技术监控和情报分析",
+      "thesis": "安全权力的演变：军事征服（罗马军团）→核威慑（冷战）→情报技术（Palantir/Anduril）。暴力形式变化，但'以安全之名扩张权力'的叙事逻辑从未改变。",
+      "links": [
+        {
+          "from": {
+            "era": "roman_triumvirate",
+            "figure": "hf_caesar",
+            "name": "凯撒"
+          },
+          "to": {
+            "era": "american_founding",
+            "figure": "hf_hamilton",
+            "name": "汉密尔顿"
+          },
+          "type": "institutional",
+          "desc": "凯撒用军事力量建立个人独裁的教训，直接影响了美国建国者的制度设计。汉密尔顿吸取了罗马共和国崩溃的教训——他设计了一个有常备军和强大联邦的宪政体系，但用三权分立和选举制度防止凯撒式的个人独裁",
+          "lesson": "制度是对权力的回应——美国宪法的许多设计直接是对罗马共和国失败的反思"
+        },
+        {
+          "from": {
+            "era": "american_founding",
+            "figure": "hf_hamilton",
+            "name": "汉密尔顿"
+          },
+          "to": {
+            "era": "cold_war_mic",
+            "figure": "hf_eisenhower",
+            "name": "艾森豪威尔"
+          },
+          "type": "institutional",
+          "desc": "汉密尔顿设计的强大联邦政府在170年后演变为军工-情报-国防承包商的铁三角。艾森豪威尔本人帮助建立了这个体系，却在离任时警告其危险性",
+          "lesson": "制度权力一旦启动就自我强化——建国者设计的联邦权力在两个世纪后膨胀到他们无法想象的程度"
+        },
+        {
+          "from": {
+            "era": "cold_war_mic",
+            "figure": "hf_kissinger_sr",
+            "name": "基辛格"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_kissinger",
+            "name": "基辛格"
+          },
+          "type": "descent",
+          "desc": "冷战现实主义外交→现代地缘政治咨询。基辛格创立的外交咨询模式（秘密渠道+均势政治）至今仍是全球地缘政治的标准玩法",
+          "lesson": "外交权力可以超越任期——基辛格卸任后的影响力比在任时更大"
+        },
+        {
+          "from": {
+            "era": "cold_war_mic",
+            "figure": "hf_dulles",
+            "name": "杜勒斯兄弟"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_pompeo",
+            "name": "蓬佩奥"
+          },
+          "type": "institutional",
+          "desc": "CIA隐蔽行动→现代鹰派外交。杜勒斯兄弟开创的'政权颠覆'和'秘密行动'模式被现代鹰派继承",
+          "lesson": "情报机构的权力一旦建立就难以废除——因为'威胁'永远不会消失"
+        },
+        {
+          "from": {
+            "era": "cold_war_mic",
+            "figure": "hf_mcnamara",
+            "name": "麦克纳马拉"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_karp",
+            "name": "卡普"
+          },
+          "type": "evolution",
+          "desc": "五角大楼的系统分析→硅谷的大数据情报。麦克纳马拉将企业管理引入国防，卡普将大数据引入情报分析。Palantir是这条脉络的直接产物",
+          "lesson": "安全技术的进化：从核弹到大数据，'更精确的杀伤'一直是安全技术的追求"
+        },
+        {
+          "from": {
+            "era": "cold_war_mic",
+            "figure": "hf_leMay",
+            "name": "李梅将军"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_luckey",
+            "name": "拉基"
+          },
+          "type": "evolution",
+          "desc": "军事鹰派→硅谷军工企业家。拉基的Anduril延续了李梅'不惜一切代价确保安全'的理念，但用技术替代了核弹",
+          "lesson": "军工权力的去中心化：从五角大楼到硅谷创业公司，安全权力变得更加分散和难以监管"
+        }
+      ]
+    },
+    {
+      "id": "l_ideology",
+      "name": "意识形态传承",
+      "nameEn": "Ideological Inheritance",
+      "color": "#9b59b6",
+      "icon": "📜",
+      "description": "从汉密尔顿vs杰斐逊到现代两党之争——美国政治的基本分歧如何跨越200年持续至今",
+      "thesis": "意识形态的持久性：美国政治的核心分歧（联邦vs州权、精英vs民粹、全球化vs保护主义）200年来从未解决，只是在不同的历史条件下以不同形式反复出现。",
+      "links": [
+        {
+          "from": {
+            "era": "american_founding",
+            "figure": "hf_jefferson",
+            "name": "杰斐逊"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_bannon",
+            "name": "班农"
+          },
+          "type": "evolution",
+          "desc": "杰斐逊创造了'人民vs腐败精英'的政治叙事框架，这一框架被后世民粹主义者反复借用。需要注意的是，杰斐逊本人是启蒙时代知识分子，与班农的运作方式有本质区别，但叙事结构的相似性不容忽视",
+          "lesson": "反建制叙事是美国政治的永恒暗流——叙事框架可以跨越时代被反复借用，即使使用者的意识形态完全不同"
+        },
+        {
+          "from": {
+            "era": "american_founding",
+            "figure": "hf_jefferson",
+            "name": "杰斐逊"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_trump",
+            "name": "特朗普"
+          },
+          "type": "evolution",
+          "desc": "杰斐逊的'平民总统vs精英'叙事被特朗普借用。两人都声称代表'真正的人民'对抗'腐败的精英'，但杰斐逊相信启蒙理性，特朗普的运作方式更接近情感动员",
+          "lesson": "叙事框架的寿命超过任何政治家——'人民vs精英'这个框架被用了240年仍然有效"
+        },
+        {
+          "from": {
+            "era": "american_founding",
+            "figure": "hf_hamilton",
+            "name": "汉密尔顿"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_obama",
+            "name": "奥巴马"
+          },
+          "type": "institutional",
+          "desc": "汉密尔顿的联邦主义→奥巴马的'实用主义中间路线'。两人都相信精英治理和强大的行政权力，但奥巴马的政策议程（全民医保、金融监管）是汉密尔顿无法想象的",
+          "lesson": "中间路线的脆弱性——汉密尔顿被杰斐逊挑战，奥巴马被茶党阻击，都说明'中间'从来不是一个稳定的政治位置"
+        },
+        {
+          "from": {
+            "era": "american_founding",
+            "figure": "hf_hamilton",
+            "name": "汉密尔顿"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_schwarzman",
+            "name": "施瓦茨曼"
+          },
+          "type": "institutional",
+          "desc": "汉密尔顿的金融制度→施瓦茨曼的金融帝国。两人都相信金融实力是国家安全的基础",
+          "lesson": "汉密尔顿的金融联邦主义是美国最具持久性的制度遗产"
+        },
+        {
+          "from": {
+            "era": "american_founding",
+            "figure": "hf_madison",
+            "name": "麦迪逊"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_mcconnell",
+            "name": "麦康奈尔"
+          },
+          "type": "institutional",
+          "desc": "麦迪逊设计了美国宪法分权制度→麦康奈尔精通参议院规则和程序控制。两人都是'制度派'，但麦迪逊设计制度是为了限制权力，麦康奈尔运用制度是为了行使权力",
+          "lesson": "制度是中性的工具——同一套规则可以被设计来限制权力，也可以被用来集中权力"
+        },
+        {
+          "from": {
+            "era": "neoliberal_revolution",
+            "figure": "hf_reagan",
+            "name": "里根"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_trump",
+            "name": "特朗普"
+          },
+          "type": "evolution",
+          "desc": "里根的'让美国再次伟大'→特朗普的'MAGA'。两人都绕过建制直接诉诸选民，都用乐观主义叙事对抗悲观现实",
+          "lesson": "民粹复兴的核心要素：强势领袖+反建制叙事+经济焦虑+文化战争"
+        }
+      ]
+    },
+    {
+      "id": "l_media",
+      "name": "叙事控制权力",
+      "nameEn": "Narrative Control Power",
+      "color": "#e67e22",
+      "icon": "📺",
+      "description": "从马基雅维利的政治学到现代社交媒体——谁控制了叙事，谁就控制了现实",
+      "thesis": "叙事权力的演变：政治理论（马基雅维利）→纸媒帝国（默多克）→电视政治→社交媒体（Musk/Zuckerberg）。叙事载体的每一次变革都带来权力格局的重塑。",
+      "links": [
+        {
+          "from": {
+            "era": "medici",
+            "figure": "hf_machiavelli",
+            "name": "马基雅维利"
+          },
+          "to": {
+            "era": "american_founding",
+            "figure": "hf_hamilton",
+            "name": "汉密尔顿"
+          },
+          "type": "intellectual",
+          "desc": "马基雅维利的《君主论》为汉密尔顿的强联邦政府提供了理论武器——'为了国家安全可以牺牲自由'",
+          "lesson": "政治理论的寿命超过任何政治家——《君主论》500年后仍是政治操作手册"
+        },
+        {
+          "from": {
+            "era": "medici",
+            "figure": "hf_machiavelli",
+            "name": "马基雅维利"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_bannon",
+            "name": "班农"
+          },
+          "type": "intellectual",
+          "desc": "马基雅维利的权力政治学→班农的文化战争。班农的Breitbart就是现代版的《君主论》——用叙事控制现实",
+          "lesson": "马基雅维利的核心洞察——'所有人都被表象支配'——在社交媒体时代更加正确"
+        },
+        {
+          "from": {
+            "era": "gilded_age",
+            "figure": "hf_morgan_sr",
+            "name": "JP摩根"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_murdoch_sr",
+            "name": "默多克"
+          },
+          "type": "evolution",
+          "desc": "19世纪末金融资本开始渗透媒体——摩根通过金融杠杆影响报纸编辑立场。20世纪末，这种'资本+媒体'的模式被默多克推向极致，他建立了全球最大的媒体帝国",
+          "lesson": "金融权力和媒体权力的结合是20世纪最有影响力的权力模式——谁同时控制金钱和叙事，谁就能塑造'常识'"
+        },
+        {
+          "from": {
+            "era": "neoliberal_revolution",
+            "figure": "hf_friedman",
+            "name": "弗里德曼"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_thiel",
+            "name": "蒂尔"
+          },
+          "type": "intellectual",
+          "desc": "弗里德曼的自由市场理论→蒂尔的反建制科技投资。蒂尔将弗里德曼的学术理论转化为投资策略和人才网络",
+          "lesson": "意识形态的实践化：理论家（弗里德曼）→投资人（蒂尔）→政治家（特朗普政府）的权力链条"
+        },
+        {
+          "from": {
+            "era": "cold_war_mic",
+            "figure": "hf_dulles",
+            "name": "杜勒斯"
+          },
+          "to": {
+            "era": "modern",
+            "figure": "p_musk",
+            "name": "马斯克"
+          },
+          "type": "evolution",
+          "desc": "冷战时期CIA对信息流的控制→现代社交媒体平台的信息治理。虽然两者在性质上完全不同（国家情报行动vs私营平台），但都揭示了同一个核心问题：谁有权决定什么信息可以被看到",
+          "lesson": "信息控制的形式在变——从审查到算法推荐——但'谁控制信息流'这个核心问题从未改变"
+        }
+      ]
+    }
+  ]
+}

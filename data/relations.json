@@ -1,0 +1,1823 @@
+[
+  {
+    "id": "r_trump_musk",
+    "source": "p_trump",
+    "target": "p_musk",
+    "type": "power",
+    "subtype": "alliance",
+    "strength": 5,
+    "year": 2024,
+    "description": "Musk在2024大选投入超2亿美元支持Trump，被任命为DOGE负责人。Trump政府中影响力最大的外部人物。",
+    "evidence": "https://www.reuters.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "2024大选公开支持Trump，被任命DOGE负责人"
+      },
+      {
+        "type": "capital",
+        "subtype": "donor",
+        "brief": "Musk向Trump超级PAC捐款超1亿美元"
+      },
+      {
+        "type": "media",
+        "subtype": "platform",
+        "brief": "X平台成为Trump最重要的直接传播渠道"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Musk endorses Trump, donates over $200M to pro-Trump super PAC", "url": "https://www.reuters.com/world/us/musk-endorses-trump-2024", "date": "2024-10" },
+      { "type": "filing", "title": "FEC filings reveal Musk super PAC contributions", "url": "https://www.fec.gov/data", "date": "2024-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_trump_thiel",
+    "source": "p_trump",
+    "target": "p_thiel",
+    "type": "power",
+    "subtype": "alliance",
+    "strength": 4,
+    "year": 2016,
+    "description": "Thiel是2016年共和党大会上唯一公开支持Trump的硅谷巨头。推荐Vance为副总统候选人。硅谷势力进入Trump核心圈的引路人。",
+    "evidence": "https://www.nytimes.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "2016年唯一公开支持Trump的硅谷巨头"
+      },
+      {
+        "type": "capital",
+        "subtype": "donor",
+        "brief": "通过多种渠道向共和党捐款"
+      },
+      {
+        "type": "ideology",
+        "subtype": "conservative",
+        "brief": "共享反建制、反觉醒文化的保守主义世界观"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Peter Thiel's RNC speech: the only Silicon Valley titan to back Trump", "url": "https://www.nytimes.com/2016/07/21/us/politics/peter-thiel-republican-convention.html", "date": "2016-07" },
+      { "type": "news", "title": "Thiel recommended JD Vance as VP pick", "url": "https://www.nytimes.com/2024/07/16/us/politics/peter-thiel-vance-vp.html", "date": "2024-07" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_trump_vance",
+    "source": "p_trump",
+    "target": "p_vance",
+    "type": "power",
+    "subtype": "subordinate",
+    "strength": 5,
+    "year": 2024,
+    "description": "Vance被选为Trump 2024竞选搭档，现任副总统。Thiel推荐。代表硅谷保守派在行政权力中的直接代表。",
+    "evidence": "https://www.cnn.com",
+    "sources": [
+      { "type": "news", "title": "Trump selects JD Vance as running mate", "url": "https://www.cnn.com/2024/07/15/politics/trump-vance-vp-pick", "date": "2024-07" },
+      { "type": "filing", "title": "Federal Election Commission VP filing", "url": "https://www.fec.gov", "date": "2024-08" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-11"
+  },
+  {
+    "id": "r_trump_kushner",
+    "source": "p_trump",
+    "target": "p_kushner",
+    "type": "blood",
+    "subtype": "marriage",
+    "strength": 5,
+    "year": 2009,
+    "description": "Kushner娶Trump女儿Ivanka。第一任期白宫高级顾问，负责中东政策。库什纳家族通过Affinity Partners获得沙特主权基金投资。",
+    "evidence": "https://www.wsj.com",
+    "aspects": [
+      {
+        "type": "blood",
+        "subtype": "marriage",
+        "brief": "娶Trump长女Ivanka"
+      },
+      {
+        "type": "capital",
+        "subtype": "business",
+        "brief": "通过白宫职位建立中东商业关系，获沙特主权基金投资"
+      },
+      {
+        "type": "power",
+        "subtype": "subordinate",
+        "brief": "第一任期白宫高级顾问，负责中东和平协议"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Kushner's White House role and Saudi investment ties", "url": "https://www.wsj.com/articles/jared-kushner-saudi-investment", "date": "2022-01" },
+      { "type": "news", "title": "Ivanka Trump and Jared Kushner: marriage and political partnership", "url": "https://www.nytimes.com/2017/01/16/us/politics/jared-kushner-ivanka-trump.html", "date": "2017-01" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_trump_ivanka",
+    "source": "p_trump",
+    "target": "p_ivanka",
+    "type": "blood",
+    "subtype": "family",
+    "strength": 5,
+    "year": 1981,
+    "description": "Trump长女。第一任期担任白宫非正式顾问。",
+    "evidence": "https://www.biography.com",
+    "sources": [
+      { "type": "news", "title": "Ivanka Trump's role as informal White House advisor", "url": "https://www.biography.com/political-figure/ivanka-trump", "date": "2018-03" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-01"
+  },
+  {
+    "id": "r_ivanka_kushner",
+    "source": "p_ivanka",
+    "target": "p_kushner",
+    "type": "blood",
+    "subtype": "marriage",
+    "strength": 5,
+    "year": 2009,
+    "description": "2009年结婚。连接Trump家族和库什纳家族（纽约犹太房地产商）。",
+    "evidence": "https://www.nytimes.com"
+  },
+  {
+    "id": "r_thiel_vance",
+    "source": "p_thiel",
+    "target": "p_vance",
+    "type": "power",
+    "subtype": "patron_client",
+    "strength": 4,
+    "year": 2022,
+    "description": "Thiel是Vance进入风险投资界和政界的导师。资助Vance的参议院竞选（1500万美元）。推荐Vance为副总统。",
+    "evidence": "https://www.theatlantic.com",
+    "sources": [
+      { "type": "news", "title": "Peter Thiel's $15M donation boosted JD Vance Senate campaign", "url": "https://www.theatlantic.com/politics/archive/2022/05/peter-thiel-jd-vance", "date": "2022-05" },
+      { "type": "filing", "title": "FEC filings: Thiel's super PAC contributions to Vance", "url": "https://www.fec.gov/data", "date": "2022-06" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-07"
+  },
+  {
+    "id": "r_thiel_musk",
+    "source": "p_thiel",
+    "target": "p_musk",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 4,
+    "year": 2002,
+    "description": "PayPal时代的关键人物。Thiel创办Confinity，Musk创办X.com，两家公司合并为PayPal。虽然不是'共同创办'，但这段共同经历奠定了硅谷最紧密的商业关系。",
+    "evidence": "https://www.forbes.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "competition",
+        "brief": "在AI安全和政治影响力上存在分歧"
+      },
+      {
+        "type": "social",
+        "subtype": "former_ally",
+        "brief": "PayPal时代的老战友，曾共同创业"
+      },
+      {
+        "type": "ideology",
+        "subtype": "divergent",
+        "brief": "从盟友到渐行渐远——Thiel更谨慎，Musk更激进"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "The PayPal Mafia: how Thiel and Musk built the foundation of Silicon Valley power", "url": "https://www.forbes.com/sites/stevenbertoni/paypal-mafia-thiel-musk", "date": "2022-06" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_thiel_sacks",
+    "source": "p_thiel",
+    "target": "p_sacks",
+    "type": "social",
+    "subtype": "paypal_mafia",
+    "strength": 5,
+    "year": 2000,
+    "description": "PayPal时期密切合作，Sacks曾任COO。两人同住旧金山Pacific Heights社区。Sacks现掌管Trump的AI和加密货币政策。",
+    "evidence": "https://www.technologyreview.com",
+    "aspects": [
+      {
+        "type": "social",
+        "subtype": "peer",
+        "brief": "PayPal Mafia核心成员，多年好友"
+      },
+      {
+        "type": "capital",
+        "subtype": "co_investment",
+        "brief": "多次共同投资"
+      },
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "共同支持Trump，在硅谷推动保守派势力"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "David Sacks: from PayPal COO to Trump's AI and crypto czar", "url": "https://www.technologyreview.com/2024/12/david-sacks-trump-ai-czar", "date": "2024-12" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_thiel_andreessen",
+    "source": "p_thiel",
+    "target": "p_andreessen",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 3,
+    "year": 2009,
+    "description": "a16z早期投资了Thiel的Palantir。两人同属硅谷'技术乐观主义'阵营。在加密货币和AI政策上有共同利益。",
+    "evidence": "https://www.bloomberg.com",
+    "aspects": [
+      {
+        "type": "capital",
+        "subtype": "co_investment",
+        "brief": "通过Founders Fund和a16z共同投资多个项目"
+      },
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "在反觉醒文化、支持Trump等议题上结盟"
+      },
+      {
+        "type": "ideology",
+        "subtype": "tech_libertarian",
+        "brief": "共享科技自由意志主义世界观"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Andreessen Horowitz and Palantir: the tech alliance behind Trump's Silicon Valley pivot", "url": "https://www.bloomberg.com/news/articles/tech-investors-trump", "date": "2024-07" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-10"
+  },
+  {
+    "id": "r_thiel_altman",
+    "source": "p_thiel",
+    "target": "p_altman",
+    "type": "social",
+    "subtype": "investment",
+    "strength": 3,
+    "year": 2015,
+    "description": "Thiel曾投资OpenAI（后退出）。两人在AI发展方向上有根本分歧（Thiel倾向去中心化AI，Altman代表集中式路线）。复杂的投资+竞争关系。",
+    "evidence": "https://www.wired.com",
+    "sources": [
+      { "type": "news", "title": "Peter Thiel's complex relationship with OpenAI and Sam Altman", "url": "https://www.wired.com/story/peter-thiel-openai-sam-altman", "date": "2023-11" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-03"
+  },
+  {
+    "id": "r_thiel_hoffman",
+    "source": "p_thiel",
+    "target": "p_hoffman",
+    "type": "social",
+    "subtype": "paypal_mafia",
+    "strength": 3,
+    "year": 2002,
+    "description": "PayPal帮成员。Thiel在LinkedIn早期投资。政治立场对立（Thiel支持Trump，Hoffman支持民主党），但硅谷内部保持关系。",
+    "evidence": "https://www.vanityfair.com",
+    "aspects": [
+      {
+        "type": "social",
+        "subtype": "former_ally",
+        "brief": "PayPal时代的同事，曾是密友"
+      },
+      {
+        "type": "power",
+        "subtype": "opposition",
+        "brief": "政治立场严重对立——Hoffman公开反对Trump"
+      },
+      {
+        "type": "ideology",
+        "subtype": "divergent",
+        "brief": "从硅谷内部盟友变为政治敌人"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Silicon Valley's political divide: Thiel vs Hoffman", "url": "https://www.vanityfair.com/news/2024/silicon-valley-politics-thiel-hoffman", "date": "2024-03" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_thiel_karp",
+    "source": "p_thiel",
+    "target": "p_karp",
+    "type": "capital",
+    "subtype": "co_founder",
+    "strength": 5,
+    "year": 2004,
+    "description": "共同创立Palantir。Thiel提供初始资金和构想，Karp负责运营。Palantir为CIA/FBI提供大数据分析，是硅谷-情报复合体核心。",
+    "evidence": "https://www.wsj.com",
+    "sources": [
+      { "type": "news", "title": "Palantir co-founders Thiel and Karp: the Silicon Valley-intelligence complex", "url": "https://www.wsj.com/articles/palantir-thiel-karp-cia-contract", "date": "2020-09" },
+      { "type": "filing", "title": "Palantir SEC S-1 filing: founders and corporate structure", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001321655", "date": "2020-08" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_thiel_zuckerberg",
+    "source": "p_thiel",
+    "target": "p_zuckerberg",
+    "type": "capital",
+    "subtype": "investment",
+    "strength": 4,
+    "year": 2004,
+    "description": "Thiel是Facebook首个外部投资人（50万美元天使投资），获回报超10亿美元。Facebook董事会成员至2022年。通过Facebook连接社交媒体权力。",
+    "evidence": "https://www.forbes.com",
+    "sources": [
+      { "type": "news", "title": "Peter Thiel: Facebook's first outside investor and board member", "url": "https://www.forbes.com/profile/peter-thiel/#facebook-investment", "date": "2022-02" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-03"
+  },
+  {
+    "id": "r_thiel_luckey",
+    "source": "p_thiel",
+    "target": "p_luckey",
+    "type": "capital",
+    "subtype": "investment",
+    "strength": 4,
+    "year": 2017,
+    "description": "Thiel投资Luckey的Anduril国防科技公司。Anduril专注于边境监控和军事AI，与Trump政府国防政策高度契合。",
+    "evidence": "https://www.defenseone.com",
+    "sources": [
+      { "type": "news", "title": "Peter Thiel backs Palmer Luckey's Anduril defense startup", "url": "https://www.defenseone.com/technology/2017/07/peter-thiel-anduril-palmer-luckey", "date": "2017-07" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_thiel_singer",
+    "source": "p_thiel",
+    "target": "p_singer",
+    "type": "ideology",
+    "subtype": "political_ally",
+    "strength": 3,
+    "year": 2016,
+    "description": "两人在共和党内都是非传统保守派。Singer是对冲基金界最大的共和党金主。Thiel通过Singer扩大在金融界政治影响力。",
+    "evidence": "https://www.politico.com",
+    "sources": [
+      { "type": "news", "title": "Paul Singer and Peter Thiel: hedge fund titans shaping GOP politics", "url": "https://www.politico.com/story/2016/12/paul-singer-peter-thiel-gop-donors", "date": "2016-12" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_thiel_kissinger",
+    "source": "p_thiel",
+    "target": "p_kissinger",
+    "type": "ideology",
+    "subtype": "mentor",
+    "strength": 4,
+    "year": 2010,
+    "description": "Thiel称Kissinger为自己的政治导师。Kissinger连接Rockefeller家族和冷战权力网络。这条线代表硅谷新势力与旧权力结构的传承。",
+    "evidence": "https://www.nytimes.com",
+    "sources": [
+      { "type": "news", "title": "Peter Thiel on Henry Kissinger: my political mentor", "url": "https://www.nytimes.com/2022/11/30/world/peter-thiel-henry-kissinger.html", "date": "2022-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-01"
+  },
+  {
+    "id": "r_musk_sacks",
+    "source": "p_musk",
+    "target": "p_sacks",
+    "type": "social",
+    "subtype": "paypal_mafia",
+    "strength": 4,
+    "year": 2000,
+    "description": "PayPal时期密友。Sacks是Musk2024转向支持Trump的关键推手之一。两人在加密货币和AI政策上立场一致。",
+    "evidence": "https://www.theverge.com",
+    "sources": [
+      { "type": "news", "title": "How David Sacks helped push Elon Musk toward Trump endorsement", "url": "https://www.theverge.com/2024/10/27/elon-musk-david-sacks-trump-endorsement", "date": "2024-10" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-11"
+  },
+  {
+    "id": "r_musk_trump_doge",
+    "source": "p_musk",
+    "target": "p_ramaswamy",
+    "type": "power",
+    "subtype": "alliance",
+    "strength": 4,
+    "year": 2024,
+    "description": "DOGE联合负责人。Musk负责技术方向，Ramaswamy负责政策推进。共同推动联邦政府削减。",
+    "evidence": "https://www.foxnews.com",
+    "sources": [
+      { "type": "news", "title": "Trump announces Musk and Ramaswamy to lead Department of Government Efficiency", "url": "https://www.foxnews.com/politics/trump-announces-musk-ramaswamy-doge", "date": "2024-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_musk_andreessen",
+    "source": "p_musk",
+    "target": "p_andreessen",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 3,
+    "year": 2024,
+    "description": "两人都在2024年转向支持Trump。a16z和Musk在加密货币和AI监管上有共同政策利益。",
+    "evidence": "https://www.ft.com",
+    "sources": [
+      { "type": "news", "title": "Musk and Andreessen align behind Trump on crypto and AI policy", "url": "https://www.ft.com/content/musk-andreessen-trump-tech-policy", "date": "2024-10" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-11"
+  },
+  {
+    "id": "r_musk_zuckerberg",
+    "source": "p_musk",
+    "target": "p_zuckerberg",
+    "type": "capital",
+    "subtype": "competition",
+    "strength": 3,
+    "year": 2023,
+    "description": "竞争关系。X vs Threads，Tesla vs... 多领域竞争。曾约架（后来取消）。但两人在AI发展上都投入巨资。",
+    "evidence": "https://www.theverge.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "competition",
+        "brief": "社交媒体领域直接竞争（X vs Threads）"
+      },
+      {
+        "type": "capital",
+        "subtype": "competition",
+        "brief": "AI领域竞争（xAI vs Meta AI）"
+      },
+      {
+        "type": "social",
+        "subtype": "rivalry",
+        "brief": "公开互相嘲讽，2024年曾约架"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Musk vs Zuckerberg: the tech rivalry from social media to AI", "url": "https://www.theverge.com/2023/7/7/musk-zuckerberg-rivalry-cage-match", "date": "2023-07" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_sacks_trump",
+    "source": "p_sacks",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "appointment",
+    "strength": 4,
+    "year": 2024,
+    "description": "被Trump任命为白宫AI和加密货币沙皇。PayPal帮在Trump政府中的直接权力代表。",
+    "evidence": "https://www.reuters.com",
+    "sources": [
+      { "type": "news", "title": "Trump names David Sacks as White House AI and crypto czar", "url": "https://www.reuters.com/technology/trump-david-sacks-ai-crypto-czar", "date": "2024-12" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_andreessen_crypto",
+    "source": "p_andreessen",
+    "target": "p_sacks",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 3,
+    "year": 2021,
+    "description": "a16z和Sacks在加密货币领域大量共同投资。两人共同推动Trump对加密货币的友好政策。",
+    "evidence": "https://www.coindesk.com"
+  },
+  {
+    "id": "r_altman_schmidt",
+    "source": "p_altman",
+    "target": "p_schmidt",
+    "type": "capital",
+    "subtype": "investment",
+    "strength": 3,
+    "year": 2019,
+    "description": "Schmidt是OpenAI早期投资者。两人同属斯坦福-硅谷AI权力核心。在AI监管政策上合作。",
+    "evidence": "https://www.information.com"
+  },
+  {
+    "id": "r_altman_thiel_ai",
+    "source": "p_altman",
+    "target": "p_thiel",
+    "type": "ideology",
+    "subtype": "competition",
+    "strength": 3,
+    "year": 2018,
+    "description": "AI发展方向的根本分歧。Altman代表集中式AI（OpenAI），Thiel倾向去中心化AI。两人曾共同投资后来分道扬镳。",
+    "evidence": "https://www.wired.com"
+  },
+  {
+    "id": "r_dimon_trump",
+    "source": "p_dimon",
+    "target": "p_trump",
+    "type": "capital",
+    "subtype": "regulatory",
+    "strength": 3,
+    "year": 2024,
+    "description": "JPMorgan作为Trump政府的银行。Dimon公开批评过Trump但也在会面。代表华尔街-华盛顿的共生关系。",
+    "evidence": "https://www.cnbc.com",
+    "sources": [
+      { "type": "news", "title": "Jamie Dimon's complex relationship with Trump: criticism and cooperation", "url": "https://www.cnbc.com/2024/11/07/jamie-dimon-trump-wall-street.html", "date": "2024-11" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_dimon_fink",
+    "source": "p_dimon",
+    "target": "p_fink",
+    "type": "capital",
+    "subtype": "peer",
+    "strength": 3,
+    "year": 2000,
+    "description": "华尔街两大巨头。JPMorgan和BlackRock在多个市场交叉。共同参与联邦储备的咨询委员会。",
+    "evidence": "https://www.bloomberg.com",
+    "aspects": [
+      {
+        "type": "capital",
+        "subtype": "peer",
+        "brief": "华尔街两大巨头——摩根大通CEO vs 黑石创始人"
+      },
+      {
+        "type": "power",
+        "subtype": "regulatory",
+        "brief": "在金融监管政策上共同游说，但利益未必一致"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Dimon and Fink: the two most powerful men in American finance", "url": "https://www.bloomberg.com/features/dimon-fink-wall-street-power", "date": "2023-09" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_schwarzman_trump",
+    "source": "p_schwarzman",
+    "target": "p_trump",
+    "type": "capital",
+    "subtype": "donor",
+    "strength": 4,
+    "year": 2016,
+    "description": "Trump最坚定的华尔街金主。Blackstone CEO。通过大量政治捐款获得政府政策影响力。清华苏世民学院连接中国权力网络。",
+    "evidence": "https://www.wsj.com",
+    "aspects": [
+      {
+        "type": "capital",
+        "subtype": "donor",
+        "brief": "黑石CEO，Trump主要金主之一"
+      },
+      {
+        "type": "power",
+        "subtype": "peer",
+        "brief": "特朗普过渡团队顾问，华尔街与白宫的桥梁"
+      },
+      {
+        "type": "social",
+        "subtype": "peer",
+        "brief": "纽约上层社会的长期社交圈"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Stephen Schwarzman: Trump's most loyal Wall Street backer", "url": "https://www.wsj.com/articles/stephen-schwarzman-trump-donor-blackstone", "date": "2024-09" },
+      { "type": "filing", "title": "FEC records: Schwarzman political donations", "url": "https://www.fec.gov/data", "date": "2024-10" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-11"
+  },
+  {
+    "id": "r_fink_soros",
+    "source": "p_fink",
+    "target": "p_soros",
+    "type": "ideology",
+    "subtype": "complex",
+    "strength": 3,
+    "year": 2020,
+    "description": "金融界两大力量。Fink代表机构资本（BlackRock的ESG议程），Soros代表激进金融行动主义。两人都支持进步派议程，但方法论截然不同。右翼叙事中将两者合称为'全球主义者'。",
+    "evidence": "https://www.ft.com",
+    "sources": [
+      { "type": "news", "title": "Fink vs Soros: two visions of progressive finance", "url": "https://www.ft.com/content/blackrock-soros-esg-globalism", "date": "2022-06" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-03"
+  },
+  {
+    "id": "r_hamm_trump",
+    "source": "p_hamm",
+    "target": "p_trump",
+    "type": "capital",
+    "subtype": "donor",
+    "strength": 4,
+    "year": 2016,
+    "description": "Trump能源政策核心顾问。大陆资源公司CEO。通过大量捐款和政策游说推动石油友好政策。Trump内阁多位能源官员来自其推荐。",
+    "evidence": "https://www.politico.com",
+    "sources": [
+      { "type": "news", "title": "Harold Hamm: oil billionaire and Trump energy policy adviser", "url": "https://www.politico.com/story/2017/03/harold-hamm-trump-energy-policy", "date": "2017-03" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_rockefeller_kissinger",
+    "source": "p_rockefeller_d",
+    "target": "p_kissinger",
+    "type": "power",
+    "subtype": "patron_client",
+    "strength": 5,
+    "year": 1970,
+    "description": "Rockefeller是Kissinger进入尼克松政府的关键推手。大通曼哈顿银行为Kissinger的外交活动提供金融支持。冷战时期金融-外交复合体的核心纽带。",
+    "evidence": "https://www.foreignaffairs.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "patron_client",
+        "brief": "洛克菲勒家族是基辛格政治生涯的主要赞助者"
+      },
+      {
+        "type": "capital",
+        "subtype": "advisory",
+        "brief": "基辛格为洛克菲勒家族提供地缘政治咨询"
+      },
+      {
+        "type": "ideology",
+        "subtype": "realist",
+        "brief": "共享现实主义的国际关系世界观"
+      }
+    ]
+  },
+  {
+    "id": "r_rockefeller_dimon",
+    "source": "p_rockefeller_d",
+    "target": "p_dimon",
+    "type": "capital",
+    "subtype": "institutional",
+    "strength": 3,
+    "year": 2000,
+    "description": "JPMorgan Chase是大通曼哈顿银行与Rockefeller金融帝国的现代继承者。Dimon继承Rockefeller建立的银行体系。",
+    "evidence": "https://www.wsj.com"
+  },
+  {
+    "id": "r_koch_thinktank",
+    "source": "p_koch_d",
+    "target": "p_rice",
+    "type": "ideology",
+    "subtype": "thinktank_network",
+    "strength": 2,
+    "year": 2015,
+    "description": "Koch Industries资助多个保守派智库，包括斯坦福胡佛研究所（Rice任所长）。通过智库网络影响政策制定。",
+    "evidence": "https://www.newyorker.com",
+    "aspects": [
+      {
+        "type": "ideology",
+        "subtype": "thinktank_network",
+        "brief": "通过共同参与保守派智库网络建立联系"
+      },
+      {
+        "type": "capital",
+        "subtype": "energy",
+        "brief": "科赫工业的能源利益与赖斯的能源政策立场重叠"
+      },
+      {
+        "type": "power",
+        "subtype": "peer",
+        "brief": "共和党内部的影响力人物"
+      }
+    ],
+    "sources": [
+      { "type": "report", "title": "Koch network funding of conservative think tanks including Hoover Institution", "url": "https://www.newyorker.com/magazine/2019/05/koch-network-think-tanks", "date": "2019-05" }
+    ],
+    "confidence": "low",
+    "lastVerified": "2024-01"
+  },
+  {
+    "id": "r_rice_stanford",
+    "source": "p_rice",
+    "target": "p_thiel",
+    "type": "social",
+    "subtype": "stanford",
+    "strength": 3,
+    "year": 2010,
+    "description": "两人都是斯坦福大学的重要关联人物。Rice在胡佛研究所，Thiel在斯坦福法学院任教。共同参与斯坦福相关的外交政策讨论。",
+    "evidence": "https://www.stanforddaily.com"
+  },
+  {
+    "id": "r_rice_schmidt",
+    "source": "p_rice",
+    "target": "p_schmidt",
+    "type": "social",
+    "subtype": "stanford",
+    "strength": 3,
+    "year": 2016,
+    "description": "两人共同参与斯坦福大学和胡佛研究所的活动。Rice曾是Chevron董事会成员，Schmidt的Google与能源政策关系密切。",
+    "evidence": "https://www.stanford.edu"
+  },
+  {
+    "id": "r_murdoch_trump",
+    "source": "p_murdoch",
+    "target": "p_trump",
+    "type": "media",
+    "subtype": "propaganda",
+    "strength": 4,
+    "year": 2015,
+    "description": "Fox News是Trump最重要的媒体盟友。Murdoch家族对Trump的政治崛起起到关键的舆论塑造作用。但关系时有波动。",
+    "evidence": "https://www.nytimes.com",
+    "sources": [
+      { "type": "news", "title": "Fox News and Trump: the media alliance that reshaped American politics", "url": "https://www.nytimes.com/2024/10/17/us/politics/fox-news-trump-murdoch.html", "date": "2024-10" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-11"
+  },
+  {
+    "id": "r_bannon_trump",
+    "source": "p_bannon",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "former_ally",
+    "strength": 3,
+    "year": 2016,
+    "description": "Trump 2016竞选CEO，白宫首席策略师。后因公开冲突被解雇。代表民粹主义力量与Trump的复杂关系。",
+    "evidence": "https://www.theatlantic.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "former_ally",
+        "brief": "2016竞选CEO，后因分歧被驱逐"
+      },
+      {
+        "type": "media",
+        "subtype": "narrative",
+        "brief": "Bannon通过Breitbart构建MAGA叙事体系"
+      },
+      {
+        "type": "ideology",
+        "subtype": "populist",
+        "brief": "共同推动民粹主义议程，但手段和目标逐渐分歧"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Steve Bannon: from Trump campaign CEO to fired chief strategist", "url": "https://www.theatlantic.com/politics/archive/2017/08/bannon-trump-firing", "date": "2017-08" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_bannon_soros",
+    "source": "p_bannon",
+    "target": "p_soros",
+    "type": "ideology",
+    "subtype": "opposition",
+    "strength": 4,
+    "year": 2017,
+    "description": "Bannon公开将Soros描绘为'全球主义者'的主要代表。右翼反Soros叙事的主要构建者。",
+    "evidence": "https://www.theatlantic.com",
+    "aspects": [
+      {
+        "type": "ideology",
+        "subtype": "opposition",
+        "brief": "民粹主义vs全球自由主义——意识形态上的死敌"
+      },
+      {
+        "type": "media",
+        "subtype": "narrative_war",
+        "brief": "Bannon公开指责Soros是\"邪恶的全球主义者\""
+      },
+      {
+        "type": "capital",
+        "subtype": "competition",
+        "brief": "在多国政治中资助对立阵营"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Bannon's war on Soros: how the right built the anti-globalist narrative", "url": "https://www.theatlantic.com/politics/archive/2018/01/bannon-soros-globalist", "date": "2018-01" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-03"
+  },
+  {
+    "id": "r_soros_trump",
+    "source": "p_soros",
+    "target": "p_trump",
+    "type": "ideology",
+    "subtype": "opposition",
+    "strength": 4,
+    "year": 2016,
+    "description": "Soros是Trump最大的政治对手之一。通过开放社会基金会资助反对Trump的组织和运动。",
+    "evidence": "https://www.politico.com",
+    "sources": [
+      { "type": "news", "title": "George Soros vs Donald Trump: the billionaire behind the anti-Trump resistance", "url": "https://www.politico.com/story/2018/11/george-soros-anti-trump-funding", "date": "2018-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_hoffman_altman",
+    "source": "p_hoffman",
+    "target": "p_altman",
+    "type": "social",
+    "subtype": "stanford",
+    "strength": 3,
+    "year": 2014,
+    "description": "两人同属Y Combinator-斯坦福网络。Hoffman在OpenAI早期有参与讨论。代表硅谷温和派在AI发展中的角色。",
+    "evidence": "https://www.recode.net"
+  },
+  {
+    "id": "r_zuckerberg_murdoch",
+    "source": "p_zuckerberg",
+    "target": "p_murdoch",
+    "type": "media",
+    "subtype": "competition",
+    "strength": 2,
+    "year": 2020,
+    "description": "Facebook与Fox News在媒体广告市场上有竞争。但两人在反对传统媒体监管上有共同利益。",
+    "evidence": "https://www.niemanlab.org",
+    "aspects": [
+      {
+        "type": "media",
+        "subtype": "complex",
+        "brief": "Meta与新闻集团在内容版权上的长期博弈"
+      },
+      {
+        "type": "power",
+        "subtype": "regulatory",
+        "brief": "在媒体监管立法上既合作又对抗"
+      },
+      {
+        "type": "capital",
+        "subtype": "advertising",
+        "brief": "新闻媒体依赖Meta平台分发，形成不对等依赖"
+      }
+    ]
+  },
+  {
+    "id": "r_bezos_trump",
+    "source": "p_bezos",
+    "target": "p_trump",
+    "type": "media",
+    "subtype": "opposition",
+    "strength": 3,
+    "year": 2015,
+    "description": "Trump长期攻击Washington Post（Bezos所有）。Amazon与Trump在税收和反垄断上有冲突。但Bezos也向Trump就职典礼捐款。",
+    "evidence": "https://www.washingtonpost.com"
+  },
+  {
+    "id": "r_schmidt_thiel",
+    "source": "p_schmidt",
+    "target": "p_thiel",
+    "type": "social",
+    "subtype": "stanford",
+    "strength": 2,
+    "year": 2016,
+    "description": "两人同属硅谷-军方连接。Schmidt通过国防创新委员会，Thiel通过Palantir/Anduril，各自连接军方和情报体系。",
+    "evidence": "https://www.theintercept.com"
+  },
+  {
+    "id": "r_schwarzman_singer",
+    "source": "p_schwarzman",
+    "target": "p_singer",
+    "type": "capital",
+    "subtype": "peer",
+    "strength": 3,
+    "year": 2016,
+    "description": "华尔街两大巨头，都是共和党金主。Blackstone和Elliott在多项投资上交叉。共同影响共和党政策方向。",
+    "evidence": "https://www.wsj.com",
+    "aspects": [
+      {
+        "type": "capital",
+        "subtype": "peer",
+        "brief": "华尔街顶级私募之间的同行关系"
+      },
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "在共和党建制派中共同发挥影响力"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Schwarzman and Singer: Wall Street's top Republican donors and policy influencers", "url": "https://www.wsj.com/articles/schwarzman-singer-gop-donors-wall-street", "date": "2024-03" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_singer_trump",
+    "source": "p_singer",
+    "target": "p_trump",
+    "type": "capital",
+    "subtype": "donor",
+    "strength": 3,
+    "year": 2016,
+    "description": "共和党最大金主之一。2016年大选后支持Trump。通过捐款获得政策影响力。",
+    "evidence": "https://www.politico.com",
+    "aspects": [
+      {
+        "type": "capital",
+        "subtype": "donor",
+        "brief": "Elliott Management创始人，共和党最大捐款人之一"
+      },
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "在外交政策上影响Trump的鹰派立场"
+      },
+      {
+        "type": "ideology",
+        "subtype": "conservative",
+        "brief": "推动保守派司法任命"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Paul Singer: top Republican donor and Trump foreign policy influence", "url": "https://www.politico.com/story/2017/03/paul-singer-trump-gop-donor", "date": "2017-03" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_rfj_trump",
+    "source": "p_rfj",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "appointment",
+    "strength": 3,
+    "year": 2024,
+    "description": "Kennedy家族成员加入Trump内阁。代表反建制力量与传统政治家族的结合。特朗普通过此举争取中间选区和反疫苗运动支持者。",
+    "evidence": "https://www.cnn.com",
+    "sources": [
+      { "type": "news", "title": "RFK Jr. joins Trump cabinet as health secretary nominee", "url": "https://www.cnn.com/2024/11/politics/rfk-jr-trump-cabinet-nomination", "date": "2024-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_ramaswamy_trump",
+    "source": "p_ramaswamy",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "alliance",
+    "strength": 3,
+    "year": 2024,
+    "description": "初期竞选对手后转为盟友。DOGE联合负责人。代表技术企业家进入联邦政府管理。",
+    "evidence": "https://www.foxnews.com",
+    "sources": [
+      { "type": "news", "title": "Vivek Ramaswamy drops out, endorses Trump and joins DOGE", "url": "https://www.foxnews.com/politics/ramaswamy-drops-out-endorses-trump-doge", "date": "2024-01" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_hoffman_andreessen",
+    "source": "p_hoffman",
+    "target": "p_andreessen",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 3,
+    "year": 2019,
+    "description": "Hoffman是a16z的general partner。两人在多个科技投资上合作。但政治立场不同（Hoffman民主党，Andreessen近期转右）。",
+    "evidence": "https://www.forbes.com",
+    "aspects": [
+      {
+        "type": "capital",
+        "subtype": "co_investment",
+        "brief": "通过LinkedIn和a16z共同投资科技项目"
+      },
+      {
+        "type": "social",
+        "subtype": "peer",
+        "brief": "硅谷社交圈的长期朋友"
+      },
+      {
+        "type": "ideology",
+        "subtype": "divergent",
+        "brief": "在AI监管和政治立场上日益分歧"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Reid Hoffman and Marc Andreessen: tech investment partners diverge politically", "url": "https://www.forbes.com/sites/stevenbertoni/hoffman-andreessen-political-divide", "date": "2024-08" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-10"
+  },
+  {
+    "id": "r_luckey_schmidt",
+    "source": "p_luckey",
+    "target": "p_schmidt",
+    "type": "capital",
+    "subtype": "competition",
+    "strength": 2,
+    "year": 2020,
+    "description": "Anduril与Google（Schmidt前CEO）在国防科技合同上有竞争。但同属硅谷-军方复合体。",
+    "evidence": "https://www.defenseone.com"
+  },
+  {
+    "id": "r_gabbard_trump",
+    "source": "p_gabbard",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "appointment",
+    "strength": 3,
+    "year": 2024,
+    "description": "被Trump任命为国家情报总监。前民主党众议员，代表党内跨界的反建制力量。",
+    "evidence": "https://www.reuters.com",
+    "sources": [
+      { "type": "news", "title": "Trump nominates Tulsi Gabbard as Director of National Intelligence", "url": "https://www.reuters.com/world/us/trump-nominates-tulsi-gabbard-dni", "date": "2024-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_biden_trump",
+    "source": "p_biden",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "opposition",
+    "strength": 5,
+    "year": 2020,
+    "description": "2020大选直接对手。美国政治两极化的核心对立。Biden代表建制派政治秩序，Trump代表反建制民粹运动。",
+    "evidence": "https://www.cnn.com",
+    "sources": [
+      { "type": "filing", "title": "2020 presidential election results: Biden defeats Trump", "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information", "date": "2020-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-11"
+  },
+  {
+    "id": "r_biden_obama",
+    "source": "p_biden",
+    "target": "p_obama",
+    "type": "power",
+    "subtype": "patron_client",
+    "strength": 4,
+    "year": 2008,
+    "description": "Obama选择Biden为副总统。Biden继承Obama的政治遗产和民主党基本盘。两人代表民主党建制派传承。",
+    "evidence": "https://www.nytimes.com",
+    "sources": [
+      { "type": "news", "title": "Obama picks Biden as VP: the Democratic establishment ticket", "url": "https://www.nytimes.com/2008/08/23/us/politics/23biden.html", "date": "2008-08" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_biden_powell",
+    "source": "p_biden",
+    "target": "p_powell",
+    "type": "power",
+    "subtype": "appointment",
+    "strength": 4,
+    "year": 2021,
+    "description": "Biden在2021年选择Powell连任美联储主席，延续了货币政策的连续性。Powell最初由Obama在2012年任命为Fed理事，由Trump在2018年提拔为主席。",
+    "evidence": "https://www.federalreserve.gov",
+    "sources": [
+      { "type": "news", "title": "Biden nominates Jerome Powell for second term as Fed chair", "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20211122a.htm", "date": "2021-11" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-01"
+  },
+  {
+    "id": "r_biden_yellen",
+    "source": "p_biden",
+    "target": "p_yellen",
+    "type": "power",
+    "subtype": "appointment",
+    "strength": 4,
+    "year": 2021,
+    "description": "任命Yellen为财政部长。Yellen此前任美联储主席，代表华尔街-华盛顿的政策连续性。",
+    "evidence": "https://www.treasury.gov",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "appointment",
+        "brief": "拜登任命耶伦为财政部长"
+      },
+      {
+        "type": "ideology",
+        "subtype": "democratic",
+        "brief": "共享民主党的经济政策理念"
+      }
+    ],
+    "sources": [
+      { "type": "filing", "title": "Janet Yellen confirmed as Treasury Secretary", "url": "https://www.treasury.gov/about/leadership/secretary-janet-yellen", "date": "2021-01" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_biden_dimon",
+    "source": "p_biden",
+    "target": "p_dimon",
+    "type": "capital",
+    "subtype": "regulatory",
+    "strength": 3,
+    "year": 2021,
+    "description": "JPMorgan作为Biden政府的银行。Dimon公开表示与白宫保持'适当距离'但持续沟通。",
+    "evidence": "https://www.cnbc.com",
+    "sources": [
+      { "type": "news", "title": "Jamie Dimon on his relationship with the Biden White House", "url": "https://www.cnbc.com/2023/06/07/jamie-dimon-biden-white-house-relationship.html", "date": "2023-06" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_biden_fink",
+    "source": "p_biden",
+    "target": "p_fink",
+    "type": "capital",
+    "subtype": "regulatory",
+    "strength": 3,
+    "year": 2021,
+    "description": "BlackRock管理联邦退休基金。Biden政府的ESG政策与Fink的可持续投资方向一致。",
+    "evidence": "https://www.ft.com",
+    "sources": [
+      { "type": "news", "title": "Larry Fink's BlackRock and the Biden ESG policy alignment", "url": "https://www.ft.com/content/blackrock-biden-esg-pension-fund", "date": "2023-03" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_biden_mcconnell",
+    "source": "p_biden",
+    "target": "p_mcconnell",
+    "type": "power",
+    "subtype": "former_ally",
+    "strength": 3,
+    "year": 2021,
+    "description": "Biden任期与McConnell在基础设施法案上合作，但整体关系紧张。McConnell在2021后逐渐与Trump和解。",
+    "evidence": "https://www.politico.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "former_ally",
+        "brief": "在基础设施法案等议题上曾跨党合作"
+      },
+      {
+        "type": "ideology",
+        "subtype": "divergent",
+        "brief": "建制派之间的实用主义合作，但底层意识形态对立"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Biden and McConnell: bipartisan deal on infrastructure, then divergence", "url": "https://www.politico.com/story/2021/08/biden-mcconnell-infrastructure-deal", "date": "2021-08" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_biden_pelosi",
+    "source": "p_biden",
+    "target": "p_pelosi",
+    "type": "power",
+    "subtype": "alliance",
+    "strength": 3,
+    "year": 2020,
+    "description": "民主党内的权力搭档。Pelosi作为议长推动Biden的立法议程。",
+    "evidence": "https://www.washingtonpost.com",
+    "sources": [
+      { "type": "news", "title": "Pelosi and Biden: the Democratic leadership partnership", "url": "https://www.washingtonpost.com/politics/2022/01/biden-pelosi-democratic-agenda", "date": "2022-01" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_obama_trump",
+    "source": "p_obama",
+    "target": "p_trump",
+    "type": "ideology",
+    "subtype": "opposition",
+    "strength": 4,
+    "year": 2016,
+    "description": "Trump通过'birther'运动攻击Obama legitimacy。代表两党从政策分歧到身份政治对抗的转折。",
+    "evidence": "https://www.theatlantic.com",
+    "sources": [
+      { "type": "news", "title": "From birtherism to presidency: the Obama-Trump rivalry that defined an era", "url": "https://www.theatlantic.com/politics/archive/2020/10/obama-trump-rivalry", "date": "2020-10" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_obama_thiel",
+    "source": "p_obama",
+    "target": "p_thiel",
+    "type": "social",
+    "subtype": "stanford",
+    "strength": 2,
+    "year": 2016,
+    "description": "Thiel在2016年转向支持Trump，与Obama公开决裂。代表硅谷保守派与民主党精英的分裂。",
+    "evidence": "https://www.nytimes.com"
+  },
+  {
+    "id": "r_obama_kissinger",
+    "source": "p_obama",
+    "target": "p_kissinger",
+    "type": "power",
+    "subtype": "advisor",
+    "strength": 3,
+    "year": 2009,
+    "description": "Obama多次向Kissinger请教外交政策。冷战外交智慧跨越党派传承。",
+    "evidence": "https://www.foreignaffairs.com"
+  },
+  {
+    "id": "r_powell_dimon",
+    "source": "p_powell",
+    "target": "p_dimon",
+    "type": "capital",
+    "subtype": "regulatory",
+    "strength": 3,
+    "year": 2020,
+    "description": "Fed主席与最大银行CEO之间的监管关系。JPMorgan在Fed政策下获得系统性优势。",
+    "evidence": "https://www.bloomberg.com"
+  },
+  {
+    "id": "r_powell_fink",
+    "source": "p_powell",
+    "target": "p_fink",
+    "type": "capital",
+    "subtype": "peer",
+    "strength": 3,
+    "year": 2020,
+    "description": "Fed与BlackRock在货币政策和金融稳定上紧密合作。BlackRock是最大的美国国债持有者。",
+    "evidence": "https://www.reuters.com"
+  },
+  {
+    "id": "r_powell_yellen",
+    "source": "p_powell",
+    "target": "p_yellen",
+    "type": "power",
+    "subtype": "peer",
+    "strength": 3,
+    "year": 2014,
+    "description": "两人在Fed共事多年（Yellen任副主席时Powell是理事，后分别执掌Fed和财政部）。虽然不是上下级关系，但他们在货币-财政政策协调中密切合作。",
+    "evidence": "https://www.federalreserve.gov",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "peer",
+        "brief": "美联储主席与财政部长——美国经济政策双引擎"
+      },
+      {
+        "type": "capital",
+        "subtype": "regulatory",
+        "brief": "在银行监管和货币政策上密切协调"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Powell and Yellen: coordinating monetary and fiscal policy", "url": "https://www.federalreserve.gov/newsevents/speeches.htm", "date": "2022-06" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_gates_thiel",
+    "source": "p_gates",
+    "target": "p_thiel",
+    "type": "ideology",
+    "subtype": "opposition",
+    "strength": 3,
+    "year": 2016,
+    "description": "科技界最有权力的两人之间的理念对立。Gates代表科技自由主义+全球化，Thiel代表科技保守主义+去中心化。",
+    "evidence": "https://www.wired.com",
+    "sources": [
+      { "type": "news", "title": "Bill Gates vs Peter Thiel: the ideological divide in tech", "url": "https://www.wired.com/story/bill-gates-peter-thiel-tech-ideology-divide", "date": "2023-05" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_gates_musk",
+    "source": "p_gates",
+    "target": "p_musk",
+    "type": "capital",
+    "subtype": "competition",
+    "strength": 3,
+    "year": 2020,
+    "description": "在疫苗和气候变化上公开冲突。Gates批评Musk的特斯拉股票炒作，Musk嘲讽Gates的做空特斯拉。",
+    "evidence": "https://www.theverge.com",
+    "sources": [
+      { "type": "news", "title": "Gates vs Musk: the public feud over vaccines, climate, and Tesla shorts", "url": "https://www.theverge.com/2022/4/25/bill-gates-elon-musk-feud-tesla-short", "date": "2022-04" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_gates_altman",
+    "source": "p_gates",
+    "target": "p_altman",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 3,
+    "year": 2015,
+    "description": "Gates是OpenAI的早期投资者（10亿美元）。后因与OpenAI的商业化方向分歧而公开关系紧张。",
+    "evidence": "https://www.nytimes.com",
+    "aspects": [
+      {
+        "type": "capital",
+        "subtype": "investment",
+        "brief": "比尔·盖茨向OpenAI投资超10亿美元"
+      },
+      {
+        "type": "power",
+        "subtype": "influence",
+        "brief": "盖茨对OpenAI发展方向有重要影响力"
+      },
+      {
+        "type": "social",
+        "subtype": "advisory",
+        "brief": "盖茨作为科技前辈为Altman提供战略建议"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Bill Gates invested $1B in OpenAI and his complex relationship with Sam Altman", "url": "https://www.nytimes.com/2023/05/technology/bill-gates-openai-sam-altman.html", "date": "2023-05" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_gates_zuckerberg",
+    "source": "p_gates",
+    "target": "p_zuckerberg",
+    "type": "social",
+    "subtype": "peer",
+    "strength": 2,
+    "year": 2010,
+    "description": "慈善领域合作伙伴。但在Facebook反垄断和 misinformation上存在分歧。",
+    "evidence": "https://www.washingtonpost.com"
+  },
+  {
+    "id": "r_ellison_trump",
+    "source": "p_ellison",
+    "target": "p_trump",
+    "type": "capital",
+    "subtype": "donor",
+    "strength": 4,
+    "year": 2024,
+    "description": "Ellison向支持Trump的超级PAC捐赠超百万美元。Trump第二任期与硅谷关系的转折点之一。",
+    "evidence": "https://www.reuters.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "Oracle创始人，Trump核心支持者"
+      },
+      {
+        "type": "capital",
+        "subtype": "donor",
+        "brief": "向Trump竞选活动大量捐款"
+      },
+      {
+        "type": "social",
+        "subtype": "peer",
+        "brief": "共同出席Mar-a-Lago活动"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Oracle's Larry Ellison donates to pro-Trump super PAC", "url": "https://www.reuters.com/technology/2024/09/larry-ellison-trump-donation", "date": "2024-09" },
+      { "type": "filing", "title": "FEC filings: Ellison super PAC contributions", "url": "https://www.fec.gov/data", "date": "2024-10" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-11"
+  },
+  {
+    "id": "r_ellison_musk",
+    "source": "p_ellison",
+    "target": "p_musk",
+    "type": "capital",
+    "subtype": "competition",
+    "strength": 2,
+    "year": 2023,
+    "description": "Oracle与Tesla在AI云计算上存在竞争。两人同属硅谷巨头但关系不亲近。",
+    "evidence": "https://www.cnbc.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "共同支持Trump"
+      },
+      {
+        "type": "capital",
+        "subtype": "co_investment",
+        "brief": "在AI和科技领域有投资交集"
+      },
+      {
+        "type": "social",
+        "subtype": "peer",
+        "brief": "硅谷和南加州社交圈"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Larry Ellison and Elon Musk: tech titans' shared Trump support and AI rivalry", "url": "https://www.cnbc.com/2024/11/larry-ellison-elon-musk-trump", "date": "2024-11" }
+    ],
+    "confidence": "low",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_cook_musk",
+    "source": "p_cook",
+    "target": "p_musk",
+    "type": "capital",
+    "subtype": "competition",
+    "strength": 2,
+    "year": 2025,
+    "description": "Apple与Tesla在汽车领域竞争。Cook在AI政策上与Trump政府有分歧。",
+    "evidence": "https://www.bloomberg.com"
+  },
+  {
+    "id": "r_pichai_schmidt",
+    "source": "p_pichai",
+    "target": "p_schmidt",
+    "type": "power",
+    "subtype": "subordinate",
+    "strength": 3,
+    "year": 2015,
+    "description": "Schmidt推荐Pichai接任Google CEO。代表Google内部权力交接。",
+    "evidence": "https://www.recode.net"
+  },
+  {
+    "id": "r_pichai_altman",
+    "source": "p_pichai",
+    "target": "p_altman",
+    "type": "capital",
+    "subtype": "competition",
+    "strength": 4,
+    "year": 2023,
+    "description": "Google与OpenAI在AI搜索领域直接竞争。科技界最大的AI对抗之一。Google投资Anthropic对抗OpenAI。",
+    "evidence": "https://www.ft.com"
+  },
+  {
+    "id": "r_huang_altman",
+    "source": "p_huang",
+    "target": "p_altman",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 3,
+    "year": 2023,
+    "description": "NVIDIA GPU是OpenAI训练的核心硬件。双方在AI基础设施上深度绑定。",
+    "evidence": "https://www.reuters.com"
+  },
+  {
+    "id": "r_huang_musk",
+    "source": "p_huang",
+    "target": "p_musk",
+    "type": "capital",
+    "subtype": "co_investment",
+    "strength": 3,
+    "year": 2024,
+    "description": "NVIDIA与Tesla在AI和自动驾驶芯片上合作。但Tesla也在自研芯片减少对NVIDIA依赖。",
+    "evidence": "https://www.theinformation.com"
+  },
+  {
+    "id": "r_dorsey_musk",
+    "source": "p_dorsey",
+    "target": "p_musk",
+    "type": "capital",
+    "subtype": "competition",
+    "strength": 4,
+    "year": 2022,
+    "description": "Musk以440亿美元收购Twitter（X），Dorsey作为创始人公开批评收购后的平台方向。科技界最具戏剧性的对抗之一。",
+    "evidence": "https://www.nytimes.com",
+    "aspects": [
+      {
+        "type": "social",
+        "subtype": "peer",
+        "brief": "硅谷老友，在加密货币和言论自由上有共识"
+      },
+      {
+        "type": "capital",
+        "subtype": "crypto",
+        "brief": "共同支持比特币和去中心化理念"
+      },
+      {
+        "type": "media",
+        "subtype": "competition",
+        "brief": "Twitter卖给Musk后，Dorsey公开表达复杂态度"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Jack Dorsey on Musk's Twitter takeover: complicated feelings from the founder", "url": "https://www.nytimes.com/2023/07/technology/jack-dorsey-elon-musk-twitter-x.html", "date": "2023-07" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_dorsey_thiel",
+    "source": "p_dorsey",
+    "target": "p_thiel",
+    "type": "ideology",
+    "subtype": "political_ally",
+    "strength": 2,
+    "year": 2018,
+    "description": "两人在比特币和去中心化理念上接近。Dorsey逐渐向Thiel的政治立场靠拢。",
+    "evidence": "https://www.theatlantic.com"
+  },
+  {
+    "id": "r_pompeo_trump",
+    "source": "p_pompeo",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "former_ally",
+    "strength": 3,
+    "year": 2018,
+    "description": "Trump第一任期国务卿和CIA局长。忠诚的鹰派盟友。但2024年后因政治分歧公开关系降温。",
+    "evidence": "https://www.politico.com",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "former_ally",
+        "brief": "CIA局长和国务卿，后被Trump疏远"
+      },
+      {
+        "type": "ideology",
+        "subtype": "hawk",
+        "brief": "对华鹰派立场的一致，但2024年政治竞争关系"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Mike Pompeo: from Trump's CIA director and secretary of state to falling out", "url": "https://www.politico.com/news/2024/04/mike-pompeo-trump-relationship", "date": "2024-04" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_pompeo_koch",
+    "source": "p_pompeo",
+    "target": "p_koch_d",
+    "type": "ideology",
+    "subtype": "thinktank_network",
+    "strength": 2,
+    "year": 2019,
+    "description": "通过Koch Industries的政治网络建立保守派关系。代表鹰派外交+保守派资金的结合。",
+    "evidence": "https://www.newyorker.com"
+  },
+  {
+    "id": "r_mcconnell_schwarzman",
+    "source": "p_mcconnell",
+    "target": "p_schwarzman",
+    "type": "capital",
+    "subtype": "donor",
+    "strength": 3,
+    "year": 2016,
+    "description": "Schwarzman是McConnell的长期金主。两人共同影响共和党在参议院的议程。",
+    "evidence": "https://www.wsj.com"
+  },
+  {
+    "id": "r_mcconnell_trump",
+    "source": "p_mcconnell",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "former_ally",
+    "strength": 3,
+    "year": 2020,
+    "description": "McConnell在2020大选后与Trump公开决裂，拒绝承认选举欺诈论。2024年后逐渐和解。",
+    "evidence": "https://www.cnn.com",
+    "sources": [
+      { "type": "news", "title": "McConnell breaks with Trump after January 6, gradual reconciliation in 2024", "url": "https://www.cnn.com/2024/03/politics/mcconnell-trump-reconciliation", "date": "2024-03" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_pelosi_trump",
+    "source": "p_pelosi",
+    "target": "p_trump",
+    "type": "power",
+    "subtype": "opposition",
+    "strength": 4,
+    "year": 2019,
+    "description": "两次弹劾Trump的核心推手。代表国会民主党对Trump权力的直接制衡。撕碎State of the Union演讲名场面。",
+    "evidence": "https://www.nytimes.com",
+    "sources": [
+      { "type": "news", "title": "Pelosi tears up Trump's State of the Union speech: the image of Democratic opposition", "url": "https://www.nytimes.com/2020/02/05/us/politics/pelosi-trump-state-union.html", "date": "2020-02" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_parker_obama",
+    "source": "p_parker",
+    "target": "p_obama",
+    "type": "capital",
+    "subtype": "donor",
+    "strength": 3,
+    "year": 2012,
+    "description": "Parker在2012年Obama竞选中的筹款活动起到关键作用。Napster创始人的政治影响力。",
+    "evidence": "https://www.vanityfair.com"
+  },
+  {
+    "id": "r_page_benioff",
+    "source": "p_page",
+    "target": "p_benioff",
+    "type": "social",
+    "subtype": "stanford",
+    "strength": 2,
+    "year": 2004,
+    "description": "同为斯坦福校友和硅谷创始人。代表硅谷早期的紧密社交网络。",
+    "evidence": "https://www.wired.com"
+  },
+  {
+    "id": "r_dalio_kissinger",
+    "source": "p_dalio",
+    "target": "p_kissinger",
+    "type": "ideology",
+    "subtype": "mentor",
+    "strength": 2,
+    "year": 2018,
+    "description": "Dalio公开称Kissinger为自己的导师。通过Bridgewater的外交分析继承Kissinger的地缘政治分析框架。",
+    "evidence": "https://www.bloomberg.com"
+  },
+  {
+    "id": "r_dalio_dimon",
+    "source": "p_dalio",
+    "target": "p_dimon",
+    "type": "capital",
+    "subtype": "peer",
+    "strength": 2,
+    "year": 2015,
+    "description": "全球两大金融巨头。在宏观经济周期和政策讨论上有交集。",
+    "evidence": "https://www.cnbc.com"
+  },
+  {
+    "id": "r_murdoch_sr_trump",
+    "source": "p_murdoch_sr",
+    "target": "p_trump",
+    "type": "media",
+    "subtype": "propaganda",
+    "strength": 5,
+    "year": 2015,
+    "description": "Fox News是Trump最重要的媒体盟友和造势机器。Murdoch-Trump关系历经多次起伏但始终相互需要。",
+    "evidence": "https://www.nytimes.com"
+  },
+  {
+    "id": "r_murdoch_sr_murdoch",
+    "source": "p_murdoch_sr",
+    "target": "p_murdoch",
+    "type": "blood",
+    "subtype": "family",
+    "strength": 5,
+    "year": 2023,
+    "description": "父子关系。Rupert将媒体帝国移交Lachlan。代表保守派媒体的代际传承。",
+    "evidence": "https://www.wsj.com"
+  },
+  {
+    "id": "r_murdoch_sr_bannon",
+    "source": "p_murdoch_sr",
+    "target": "p_bannon",
+    "type": "media",
+    "subtype": "former_ally",
+    "strength": 3,
+    "year": 2017,
+    "description": "Bannon曾通过Breitbart作为Murdoch媒体帝国和Trump之间的桥梁。后因策略分歧分开。",
+    "evidence": "https://www.huffpost.com",
+    "aspects": [
+      {
+        "type": "media",
+        "subtype": "former_ally",
+        "brief": "福克斯新闻曾是Bannon传播MAGA叙事的主要平台"
+      },
+      {
+        "type": "power",
+        "subtype": "alliance",
+        "brief": "2024年后因立场分歧关系破裂"
+      },
+      {
+        "type": "ideology",
+        "subtype": "populist",
+        "brief": "曾短暂共享民粹主义议程"
+      }
+    ]
+  },
+  {
+    "id": "r_ackman_trump",
+    "source": "p_ackman",
+    "target": "p_trump",
+    "type": "capital",
+    "subtype": "donor",
+    "strength": 3,
+    "year": 2024,
+    "description": "Ackman在2024年公开支持Trump。Pershing Square在Trump政策预期下进行了一系列激进投资。",
+    "evidence": "https://www.reuters.com",
+    "sources": [
+      { "type": "news", "title": "Bill Ackman publicly endorses Trump in 2024 election", "url": "https://www.reuters.com/markets/us/bill-ackman-trump-endorsement-2024", "date": "2024-11" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-12"
+  },
+  {
+    "id": "r_ackman_dimon",
+    "source": "p_ackman",
+    "target": "p_dimon",
+    "type": "capital",
+    "subtype": "peer",
+    "strength": 2,
+    "year": 2023,
+    "description": "两位华尔街最活跃的人物。在多次投资战役中处于对立面。",
+    "evidence": "https://www.bloomberg.com"
+  },
+  {
+    "id": "r_thiel_powell",
+    "source": "p_thiel",
+    "target": "p_powell",
+    "type": "ideology",
+    "subtype": "opposition",
+    "strength": 2,
+    "year": 2022,
+    "description": "Thiel公开批评Fed的货币政策。代表硅谷反建制派对传统金融监管的挑战。",
+    "evidence": "https://www.ft.com"
+  },
+  {
+    "id": "r_musk_biden",
+    "source": "p_musk",
+    "target": "p_biden",
+    "type": "ideology",
+    "subtype": "opposition",
+    "strength": 3,
+    "year": 2022,
+    "description": "Musk公开批评Biden政府的经济和监管政策。收购Twitter后成为反Biden舆论的重要阵地。",
+    "evidence": "https://www.reuters.com",
+    "sources": [
+      { "type": "news", "title": "Musk escalates criticism of Biden administration on economy and regulation", "url": "https://www.reuters.com/technology/2023/elon-musk-biden-criticism", "date": "2023-05" }
+    ],
+    "confidence": "medium",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_schwarzman_biden",
+    "source": "p_schwarzman",
+    "target": "p_biden",
+    "type": "capital",
+    "subtype": "regulatory",
+    "strength": 3,
+    "year": 2021,
+    "description": "Blackstone在Biden政府下面临更高的税收和监管压力。Schwarzman公开表达担忧但保持对话。",
+    "evidence": "https://www.ft.com"
+  },
+  {
+    "id": "r_soros_biden",
+    "source": "p_soros",
+    "target": "p_biden",
+    "type": "ideology",
+    "subtype": "political_ally",
+    "strength": 4,
+    "year": 2020,
+    "description": "Soros是Biden竞选的最大金主之一。通过开放社会基金会支持民主党和进步派议程。",
+    "evidence": "https://www.opensecrets.org",
+    "aspects": [
+      {
+        "type": "ideology",
+        "subtype": "political_ally",
+        "brief": "索罗斯在民主党内长期发挥影响力"
+      },
+      {
+        "type": "capital",
+        "subtype": "donor",
+        "brief": "索罗斯网络向民主党及其候选人大量捐款"
+      }
+    ],
+    "sources": [
+      { "type": "filing", "title": "George Soros political donations to Biden and Democratic causes", "url": "https://www.opensecrets.org/donor-lookup", "date": "2020-10" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-06"
+  },
+  {
+    "id": "r_musk_altman",
+    "source": "p_musk",
+    "target": "p_altman",
+    "type": "power",
+    "subtype": "competition",
+    "strength": 4,
+    "year": 2018,
+    "description": "Musk是OpenAI联合创始人，2018年因AI安全路线分歧退出。后创立xAI与OpenAI直接竞争。从盟友变为AI领域最大竞争对手。",
+    "aspects": [
+      {
+        "type": "power",
+        "subtype": "competition",
+        "brief": "OpenAI vs xAI的AI竞赛"
+      },
+      {
+        "type": "social",
+        "subtype": "former_ally",
+        "brief": "Musk是OpenAI联合创始人，2018年因分歧退出"
+      },
+      {
+        "type": "capital",
+        "subtype": "competition",
+        "brief": "争夺AI人才和算力资源"
+      }
+    ],
+    "sources": [
+      { "type": "news", "title": "Musk co-founded OpenAI, left in 2018, and now competes with xAI", "url": "https://www.nytimes.com/2024/03/technology/musk-openai-xai-sam-altman.html", "date": "2024-03" }
+    ],
+    "confidence": "high",
+    "lastVerified": "2024-12"
+  }
+]

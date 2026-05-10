@@ -1,0 +1,572 @@
+[
+  {
+    "id": "g_trump",
+    "name": "Trump Circle",
+    "nameZh": "特朗普核心圈",
+    "type": "political",
+    "parentId": null,
+    "color": "#e74c3c",
+    "description": "特朗普直接任命和核心顾问圈",
+    "coreInterest": "维护特朗普个人权力和MAGA运动政治生命力",
+    "goals": [
+      "赢得并巩固选举胜利",
+      "推行MAGA政策议程（减税、边境、反全球化）",
+      "清洗建制派、建立忠诚体系"
+    ],
+    "threats": [
+      "联邦司法系统追诉",
+      "共和党建制派暗中破坏",
+      "选举舞弊指控失败"
+    ],
+    "internalTensions": [
+      {
+        "issue": "民粹派vs技术精英路线之争",
+        "description": "Trump核心圈内最大的路线分歧：是坚持传统民粹主义，还是拥抱硅谷的技术精英议程",
+        "sideA": {
+          "label": "民粹原教旨派",
+          "members": [
+            "p_bannon",
+            "p_gabbard"
+          ],
+          "desc": "坚持反全球化、反精英、本土优先的纯民粹路线"
+        },
+        "sideB": {
+          "label": "技术精英派",
+          "members": [
+            "p_musk",
+            "p_thiel",
+            "p_sacks",
+            "p_vance"
+          ],
+          "desc": "推动技术赋能、去监管化、硅谷式变革"
+        },
+        "neutral": [
+          "p_trump",
+          "p_kushner",
+          "p_ivanka",
+          "p_schwarzman",
+          "p_hamm",
+          "p_singer",
+          "p_ellison",
+          "p_pompeo",
+          "p_rfj",
+          "p_ramaswamy"
+        ]
+      },
+      {
+        "issue": "个人忠诚vs能力本位的用人矛盾",
+        "description": "Trump用人的核心矛盾：是要求绝对忠诚，还是任用最有能力的人",
+        "sideA": {
+          "label": "忠诚优先",
+          "members": [
+            "p_bannon",
+            "p_gabbard",
+            "p_pompeo"
+          ],
+          "desc": "认为忠诚是第一标准，能力次之"
+        },
+        "sideB": {
+          "label": "能力优先",
+          "members": [
+            "p_musk",
+            "p_schwarzman",
+            "p_singer"
+          ],
+          "desc": "认为需要有能力的人来实际执行政策"
+        },
+        "neutral": [
+          "p_trump",
+          "p_thiel",
+          "p_vance",
+          "p_kushner",
+          "p_ivanka",
+          "p_sacks",
+          "p_hamm",
+          "p_ellison",
+          "p_rfj",
+          "p_ramaswamy"
+        ]
+      }
+    ],
+    "methods": [
+      "直接媒体沟通（Truth Social/集会）",
+      "行政命令快速推进",
+      "忠诚度测试与人事清洗"
+    ]
+  },
+  {
+    "id": "g_trump_family",
+    "name": "Trump Family",
+    "nameZh": "特朗普家族",
+    "type": "family",
+    "parentId": "g_trump",
+    "color": "#c0392b",
+    "description": "特朗普家族成员",
+    "coreInterest": "特朗普政治遗产与家族商业帝国双重利益",
+    "goals": [
+      "将政治权力转化为商业利益",
+      "建立跨代政治王朝",
+      "维护家族品牌价值"
+    ],
+    "threats": [
+      "法律风险（税务、欺诈）",
+      "特朗普失势后的清算",
+      "家族内部分歧"
+    ],
+    "internalTensions": [
+      "政治路线分歧（伊万卡vs小唐纳德）",
+      "商业利益与政治形象的冲突"
+    ],
+    "methods": [
+      "政治人脉变现",
+      "海外投资（中东等）",
+      "品牌授权与房地产"
+    ]
+  },
+  {
+    "id": "g_tech",
+    "name": "Silicon Valley Tech",
+    "nameZh": "硅谷科技势力",
+    "type": "corporate",
+    "parentId": null,
+    "color": "#3498db",
+    "description": "硅谷科技巨头和投资人网络",
+    "coreInterest": "维持科技创新自由度与监管最小化环境",
+    "goals": [
+      "主导AI、加密货币等新兴技术赛道",
+      "阻止反垄断拆分和过度监管",
+      "扩大全球市场影响力"
+    ],
+    "threats": [
+      "反垄断立法与执行",
+      "AI安全监管",
+      "地缘政治导致的供应链断裂"
+    ],
+    "internalTensions": [
+      {
+        "issue": "开源vs闭源AI路线之争",
+        "description": "硅谷最核心的技术路线分歧：AI应该是开源共享还是闭源控制",
+        "sideA": {
+          "label": "开源派",
+          "members": [
+            "p_musk",
+            "p_dorsey"
+          ],
+          "desc": "主张AI模型应开源，防止少数公司垄断"
+        },
+        "sideB": {
+          "label": "闭源/安全派",
+          "members": [
+            "p_altman",
+            "p_zuckerberg",
+            "p_gates",
+            "p_pichai",
+            "p_huang"
+          ],
+          "desc": "主张AI需要闭源控制以确保安全"
+        },
+        "neutral": [
+          "p_thiel",
+          "p_sacks",
+          "p_andreessen",
+          "p_hoffman",
+          "p_schmidt",
+          "p_bezos",
+          "p_karp",
+          "p_ellison",
+          "p_cook",
+          "p_luckey",
+          "p_parker",
+          "p_page",
+          "p_benioff",
+          "p_ramaswamy",
+          "p_vance"
+        ]
+      }
+    ],
+    "methods": [
+      "大规模政治游说",
+      "技术标准制定",
+      "人才垄断与投资布局"
+    ]
+  },
+  {
+    "id": "g_paypal_mafia",
+    "name": "PayPal Mafia",
+    "nameZh": "PayPal帮",
+    "type": "network",
+    "parentId": "g_tech",
+    "color": "#2980b9",
+    "description": "PayPal早期成员构成的紧密投资网络",
+    "coreInterest": "用科技和资本重塑政治与社会秩序",
+    "goals": [
+      "将硅谷影响力扩展到华盛顿",
+      "培育下一代保守派科技领袖",
+      "推动去中心化与反建制议程"
+    ],
+    "threats": [
+      "AI监管导致创新受阻",
+      "内部成员政治立场分化",
+      "主流媒体敌意"
+    ],
+    "internalTensions": [
+      {
+        "issue": "支持特朗普vs保持距离的分歧",
+        "description": "PayPal帮内部最大的政治分歧：是否应该公开支持Trump",
+        "sideA": {
+          "label": "支持Trump",
+          "members": [
+            "p_thiel",
+            "p_sacks"
+          ],
+          "desc": "公开支持Trump，积极参与政治"
+        },
+        "sideB": {
+          "label": "保持距离",
+          "members": [
+            "p_hoffman",
+            "p_karp"
+          ],
+          "desc": "与Trump保持距离，维持中立或反对立场"
+        },
+        "neutral": []
+      }
+    ],
+    "methods": [
+      "联合投资与交叉持股",
+      "Podcast与社交媒体叙事",
+      "政治捐款与人才输送"
+    ]
+  },
+  {
+    "id": "g_stanford",
+    "name": "Stanford Network",
+    "nameZh": "斯坦福网络",
+    "type": "academic",
+    "parentId": "g_tech",
+    "color": "#1abc9c",
+    "description": "斯坦福大学关联的科技和政界人士",
+    "coreInterest": "通过学术和智库渠道影响科技政策与国家安全议程",
+    "goals": [
+      "主导AI安全与治理话语权",
+      "为保守派提供知识产权基础",
+      "培养跨领域科技-政策人才"
+    ],
+    "threats": [
+      "学术界左倾排斥保守派",
+      "联邦研究资金削减",
+      "AI伦理争议"
+    ],
+    "internalTensions": [
+      "学术自由vs政府安全需求",
+      "开放研究vs保密需求"
+    ],
+    "methods": [
+      "智库报告与政策建议",
+      "学术会议与人脉网络",
+      "政府咨询与合同"
+    ]
+  },
+  {
+    "id": "g_finance",
+    "name": "Wall Street Finance",
+    "nameZh": "华尔街金融势力",
+    "type": "finance",
+    "parentId": null,
+    "color": "#f39c12",
+    "description": "华尔街顶级金融机构和银行家",
+    "coreInterest": "维护有利的金融监管环境和全球资本流动自由",
+    "goals": [
+      "阻止资本利得税和财富税",
+      "维持对系统性金融风险的控制权",
+      "扩大全球市场准入"
+    ],
+    "threats": [
+      "民粹反华尔街情绪",
+      "金融监管加强",
+      "加密货币对传统金融的颠覆"
+    ],
+    "internalTensions": [
+      {
+        "issue": "支持Trumpvs维护金融独立性的矛盾",
+        "description": "华尔街在Trump问题上的分裂：商业利益驱使靠拢，但金融稳定性需要保持独立",
+        "sideA": {
+          "label": "亲Trump派",
+          "members": [
+            "p_schwarzman",
+            "p_singer",
+            "p_ellison",
+            "p_ackman"
+          ],
+          "desc": "主动靠拢Trump政府，寻求政策影响力"
+        },
+        "sideB": {
+          "label": "独立/反对派",
+          "members": [
+            "p_dimon",
+            "p_fink",
+            "p_soros",
+            "p_dalio",
+            "p_powell"
+          ],
+          "desc": "保持与Trump的距离，或公开反对"
+        },
+        "neutral": [
+          "p_rockefeller_d",
+          "p_bannon",
+          "p_kissinger",
+          "p_yellen"
+        ]
+      }
+    ],
+    "methods": [
+      "政治捐款与游说",
+      "旋转门人事网络",
+      "市场操纵与危机管理"
+    ]
+  },
+  {
+    "id": "g_oil",
+    "name": "Oil & Energy",
+    "nameZh": "石油能源势力",
+    "type": "energy",
+    "parentId": null,
+    "color": "#27ae60",
+    "description": "传统能源行业利益集团",
+    "coreInterest": "保护化石燃料行业利润与政策环境",
+    "goals": [
+      "阻止绿色新政和碳税立法",
+      "扩大石油天然气生产许可",
+      "维持化石燃料补贴"
+    ],
+    "threats": [
+      "绿色能源转型加速",
+      "碳排放监管加强",
+      "新能源成本下降"
+    ],
+    "internalTensions": [
+      "传统化石vs清洁能源过渡策略分歧"
+    ],
+    "methods": [
+      "行业游说与政治捐款",
+      "草根保守派动员",
+      "就业叙事与经济胁迫"
+    ]
+  },
+  {
+    "id": "g_thinktank",
+    "name": "Conservative Think Tanks",
+    "nameZh": "保守派智库",
+    "type": "thinktank",
+    "parentId": null,
+    "color": "#9b59b6",
+    "description": "影响美国政策的保守派智库网络",
+    "coreInterest": "为保守派政策提供知识产权和叙事框架",
+    "goals": [
+      "提供保守派政策替代方案",
+      "培养下一代保守派政策人才",
+      "塑造公共舆论走向"
+    ],
+    "threats": [
+      "资金来源萎缩",
+      "进步派智库竞争",
+      "学术可信度下降"
+    ],
+    "internalTensions": [
+      "传统保守vs民粹保守的意识形态分歧"
+    ],
+    "methods": [
+      "政策研究报告发布",
+      "媒体评论与公开辩论",
+      "国会证词与立法建议"
+    ]
+  },
+  {
+    "id": "g_media",
+    "name": "Media Empire",
+    "nameZh": "媒体帝国",
+    "type": "media",
+    "parentId": null,
+    "color": "#e67e22",
+    "description": "右翼媒体和社交平台网络",
+    "coreInterest": "控制保守派叙事框架与信息流通渠道",
+    "goals": [
+      "维持右翼媒体受众主导地位",
+      "塑造选举叙事与公共议程",
+      "对抗主流媒体的话语垄断"
+    ],
+    "threats": [
+      "流媒体和社交媒体分流",
+      "广告收入持续下降",
+      "家族继承与代际交替"
+    ],
+    "internalTensions": [
+      {
+        "issue": "默多克家族控制权之争",
+        "description": "新闻集团内部权力交接引发的媒体格局变化",
+        "sideA": {
+          "label": "拉克兰·默多克阵营",
+          "members": [
+            "p_murdoch"
+          ],
+          "desc": "保守化路线，维持传统媒体影响力"
+        },
+        "sideB": {
+          "label": "编辑独立派",
+          "members": [],
+          "desc": "部分编辑和记者主张新闻独立性"
+        },
+        "neutral": [
+          "p_murdoch_sr",
+          "p_zuckerberg",
+          "p_bannon",
+          "p_bezos"
+        ]
+      }
+    ],
+    "methods": [
+      "24小时叙事循环",
+      "跨平台内容分发",
+      "与政治人物的共生关系"
+    ]
+  },
+  {
+    "id": "g_crypto",
+    "name": "Crypto Industry",
+    "nameZh": "加密货币行业",
+    "type": "crypto",
+    "parentId": null,
+    "color": "#f1c40f",
+    "description": "加密货币和区块链行业利益集团",
+    "coreInterest": "推动加密货币主流化并建立有利的监管框架",
+    "goals": [
+      "阻止SEC过度监管",
+      "推动加密货币ETF和银行接入",
+      "建立去中心化金融基础设施"
+    ],
+    "threats": [
+      "SEC执法行动",
+      "加密货币价格崩盘",
+      "监管禁令"
+    ],
+    "internalTensions": [
+      {
+        "issue": "去中心化理想vs合规化现实的矛盾",
+        "description": "加密货币行业最根本的矛盾：是坚持去中心化的创始理想，还是拥抱监管合规的现实",
+        "sideA": {
+          "label": "去中心化理想派",
+          "members": [
+            "p_dorsey"
+          ],
+          "desc": "坚持比特币和去中心化的纯粹理想"
+        },
+        "sideB": {
+          "label": "合规务实派",
+          "members": [
+            "p_andreessen"
+          ],
+          "desc": "接受监管框架，在合规中寻求发展"
+        },
+        "neutral": []
+      }
+    ],
+    "methods": [
+      "超级政治行动委员会捐款",
+      "行业联盟游说",
+      "技术社区动员"
+    ]
+  },
+  {
+    "id": "g_democratic",
+    "name": "Democratic Establishment",
+    "nameZh": "民主党建制派",
+    "type": "political",
+    "parentId": null,
+    "color": "#3498db",
+    "description": "民主党内的建制派权力网络，代表传统自由主义和全球主义议程",
+    "coreInterest": "维护民主党在联邦层面的政治影响力和制度性权力",
+    "goals": [
+      "推进进步派立法议程（医保、气候、社会正义）",
+      "维持全球联盟体系和多边外交",
+      "抵御共和党和民粹主义的政治侵蚀"
+    ],
+    "threats": [
+      "共和党选举胜利",
+      "进步派内部分裂（桑德斯派vs中间派）",
+      "选民疲劳和投票率下降"
+    ],
+    "internalTensions": [
+      {
+        "issue": "进步派vs建制派的路线之争",
+        "description": "民主党内部的代际和意识形态分歧",
+        "sideA": {
+          "label": "建制派（老一代）",
+          "members": [
+            "p_biden",
+            "p_pelosi"
+          ],
+          "desc": "传统中间路线，维持现有政治架构"
+        },
+        "sideB": {
+          "label": "进步派（新一代）",
+          "members": [
+            "p_obama"
+          ],
+          "desc": "推动更进步的社会和经济议程"
+        },
+        "neutral": [
+          "p_yellen"
+        ]
+      }
+    ],
+    "methods": [
+      "制度内立法运作",
+      "媒体联盟和舆论塑造",
+      "政治捐款和基层动员"
+    ]
+  },
+  {
+    "id": "g_gop_establishment",
+    "name": "GOP Establishment",
+    "nameZh": "共和党建制派",
+    "type": "political",
+    "parentId": null,
+    "color": "#e74c3c",
+    "description": "共和党内的传统建制派，代表保守主义制度派和商业精英利益",
+    "coreInterest": "在民粹主义浪潮中维护共和党的制度性权力和商业议程",
+    "goals": [
+      "维持参众两院的组织性控制权",
+      "推进减税和放松监管",
+      "在与特朗普的关系中保持独立空间"
+    ],
+    "threats": [
+      "特朗普民粹运动对建制派的清洗",
+      "茶党和MAGA基层的初选挑战",
+      "党内意识形态极端化"
+    ],
+    "internalTensions": [
+      {
+        "issue": "建制派vs MAGA派的权力争夺",
+        "description": "共和党建制派面临的最大挑战：是被MAGA运动吸收还是保持独立",
+        "sideA": {
+          "label": "建制保守派",
+          "members": [
+            "p_mcconnell"
+          ],
+          "desc": "维持传统共和党建制派路线"
+        },
+        "sideB": {
+          "label": "MAGA融合派",
+          "members": [],
+          "desc": "逐渐向Trump阵营靠拢"
+        },
+        "neutral": []
+      }
+    ],
+    "methods": [
+      "参议院规则和程序控制",
+      "政治行动委员会运作",
+      "媒体叙事管理"
+    ]
+  }
+]

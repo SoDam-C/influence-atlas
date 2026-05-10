@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "find_connection",
+      "question": "以下哪个人是通过「任命」关系与特朗普直接相连的？",
+      "answer": "p_vance",
+      "hint": "他是2024年大选的副总统候选人，由蒂尔推荐",
+      "options": ["p_musk", "p_vance", "p_thiel", "p_bannon"],
+      "explanation": "万斯被特朗普选为2024年竞选搭档（副总统），这是一种「任命」关系。注意马斯克和蒂尔是「联盟」关系，班农是「前盟友」关系。"
+    },
+    {
+      "id": "q2",
+      "type": "find_connection",
+      "question": "谁是通过「血缘-婚姻」关系连接特朗普家族和犹太商界的？",
+      "answer": "p_kushner",
+      "hint": "他娶了特朗普的女儿",
+      "options": ["p_sacks", "p_kushner", "p_rfj", "p_schwarzman"],
+      "explanation": "库什纳娶了伊万卡·特朗普，通过婚姻将Trump家族和纽约犹太房地产商网络连接在一起。"
+    },
+    {
+      "id": "q3",
+      "type": "find_connection",
+      "question": "谁被称为硅谷与华盛顿之间的「引路人」，是2016年唯一公开支持特朗普的硅谷巨头？",
+      "answer": "p_thiel",
+      "hint": "PayPal联合创始人，Facebook首个外部投资人",
+      "options": ["p_musk", "p_thiel", "p_hoffman", "p_sacks"],
+      "explanation": "蒂尔在2016年RNC大会上唯一公开支持特朗普的硅谷巨头，为硅谷势力进入华盛顿打开通道。"
+    },
+    {
+      "id": "q4",
+      "type": "find_connection",
+      "question": "以下谁是特朗普2024年大选中最坚定的「华尔街金主」？",
+      "answer": "p_schwarzman",
+      "hint": "私募巨头Blackstone的CEO",
+      "options": ["p_dimon", "p_schwarzman", "p_fink", "p_soros"],
+      "explanation": "施瓦茨曼（黑石CEO）是特朗普最坚定的华尔街金主。注意戴蒙和芬克与特朗普的关系更复杂，而索罗斯是特朗普的对手。"
+    },
+    {
+      "id": "q5",
+      "type": "identify_relation",
+      "question": "特朗普和拜登之间是什么关系？",
+      "answer": "对立",
+      "hint": "他们是2020大选的直接对手",
+      "options": ["联盟", "从属", "对立", "金主"],
+      "explanation": "特朗普和拜登是2020大选的直接对手，关系类型为「权力-对立」，strength为5（最强），代表美国政治两极化的核心对立。"
+    },
+    {
+      "id": "q6",
+      "type": "identify_relation",
+      "question": "蒂尔和扎克伯格之间是什么关系？",
+      "answer": "投资",
+      "hint": "蒂尔在Facebook早期投入了一笔钱",
+      "options": ["联合创始", "投资", "竞争", "师徒"],
+      "explanation": "蒂尔是Facebook首个外部投资人，投入50万美元天使投资，最终获得超10亿美元回报。这是一条「资本-投资」关系。"
+    },
+    {
+      "id": "q7",
+      "type": "identify_relation",
+      "question": "马斯克和扎克伯格之间是什么关系？",
+      "answer": "竞争",
+      "hint": "X vs Threads, 各领域直接竞争",
+      "options": ["合作", "投资", "竞争", "师徒"],
+      "explanation": "马斯克和扎克伯格在多个领域竞争：X vs Threads、Tesla vs 各家电动车、AI发展方向等。这是一条「资本-竞争」关系。"
+    },
+    {
+      "id": "q8",
+      "type": "identify_relation",
+      "question": "洛克菲勒和基辛格之间是什么关系？",
+      "answer": "庇护-依附",
+      "hint": "洛克菲勒帮助基辛格进入政府",
+      "options": ["投资", "师徒", "庇护-依附", "同盟"],
+      "explanation": "洛克菲勒是基辛格进入尼克松政府的关键推手。大通曼哈顿银行为基辛格的外交活动提供金融支持。这是一条经典的「权力-庇护-依附」关系。"
+    },
+    {
+      "id": "q9",
+      "type": "identify_group",
+      "question": "以下哪个人属于「PayPal帮」利益集团？",
+      "answer": "p_sacks",
+      "hint": "他曾担任PayPal的COO",
+      "options": ["p_altman", "p_sacks", "p_dimon", "p_bezos"],
+      "explanation": "大卫·萨克斯是PayPal前COO，属于PayPal帮（g_paypal_mafia）。奥特曼属于斯坦福网络，戴蒙属于金融集团，贝索斯属于科技集团。"
+    },
+    {
+      "id": "q10",
+      "type": "identify_group",
+      "question": "以下哪个人同时属于「特朗普集团」和「金融集团」？",
+      "answer": "p_schwarzman",
+      "hint": "私募巨头CEO，Trump的密友和金主",
+      "options": ["p_vance", "p_schwarzman", "p_musk", "p_bannon"],
+      "explanation": "施瓦茨曼同时属于特朗普集团（g_trump）和金融集团（g_finance），展示了金融资本与政治权力的直接交叉。万斯属于特朗普+科技，马斯克属于科技+特朗普，班农属于特朗普+媒体+金融。"
+    },
+    {
+      "id": "q11",
+      "type": "identify_group",
+      "question": "以下哪个人属于「能源」领域？",
+      "answer": "p_hamm",
+      "hint": "他是美国最大的独立石油生产商之一",
+      "options": ["p_dimon", "p_hamm", "p_murdoch", "p_gates"],
+      "explanation": "哈姆（Continental Resources CEO）属于能源领域（p_hamm → energy），是特朗普能源政策核心顾问。戴蒙是金融，默多克是媒体，盖茨是科技。"
+    },
+    {
+      "id": "q12",
+      "type": "identify_group",
+      "question": "以下哪个人属于「斯坦福网络」？",
+      "answer": "p_rice",
+      "hint": "前国务卿，现任斯坦福胡佛研究所所长",
+      "options": ["p_pelosi", "p_rice", "p_mcconnell", "p_powell"],
+      "explanation": "赖斯属于斯坦福网络（g_stanford），现任胡佛研究所所长。佩洛西、麦康奈尔、鲍威尔都不属于斯坦福网络。"
+    },
+    {
+      "id": "q13",
+      "type": "find_connection",
+      "question": "谁是Palantir的联合创始人，为CIA/FBI提供大数据分析？",
+      "answer": "p_karp",
+      "hint": "他是蒂尔的商业合作伙伴",
+      "options": ["p_musk", "p_karp", "p_schmidt", "p_luckey"],
+      "explanation": "卡普与蒂尔共同创立Palantir，公司为CIA、FBI等情报机构提供大数据分析平台，是硅谷-情报复合体核心。"
+    },
+    {
+      "id": "q14",
+      "type": "find_connection",
+      "question": "谁被称为民主党的最大金主之一，是特朗普和右翼势力的主要意识形态对手？",
+      "answer": "p_soros",
+      "hint": "量子基金创始人，开放社会基金会创始人",
+      "options": ["p_dimon", "p_fink", "p_soros", "p_bezos"],
+      "explanation": "索罗斯通过开放社会基金会支持民主党和进步派议程，是右翼叙事中'全球主义者'的主要代表。"
+    },
+    {
+      "id": "q15",
+      "type": "find_connection",
+      "question": "谁控制着Fox News和Wall Street Journal，构建了全球最大的保守派媒体帝国？",
+      "answer": "p_murdoch_sr",
+      "hint": "新闻集团创始人，现已将权力移交儿子",
+      "options": ["p_murdoch", "p_bannon", "p_murdoch_sr", "p_zuckerberg"],
+      "explanation": "鲁珀特·默多克（ Murdoch Sr.）是新闻集团创始人，拥有Fox News和WSJ。拉克兰·默多克是他的儿子，已于2023年接手。"
+    },
+    {
+      "id": "q16",
+      "type": "find_connection",
+      "question": "谁管理的公司是全球最大的资产管理公司，管理超10万亿美元？",
+      "answer": "p_fink",
+      "hint": "他的公司叫BlackRock",
+      "options": ["p_dimon", "p_fink", "p_dalio", "p_schwarzman"],
+      "explanation": "芬克领导的BlackRock是全球最大的资产管理公司，管理着超过10万亿美元的资产。戴蒙领导JPMorgan（银行），达利欧领导Bridgewater（对冲基金），施瓦茨曼领导Blackstone（私募）。"
+    },
+    {
+      "id": "q17",
+      "type": "identify_relation",
+      "question": "班农和索罗斯之间是什么关系？",
+      "answer": "对立",
+      "hint": "班农公开攻击索罗斯",
+      "options": ["合作", "投资", "对立", "师徒"],
+      "explanation": "班农公开将索罗斯描绘为'全球主义者'的主要代表，是右翼反索罗斯叙事的主要构建者。这是一条「意识形态-对立」关系。"
+    },
+    {
+      "id": "q18",
+      "type": "find_connection",
+      "question": "NVIDIA的CEO是谁？他控制着AI训练的核心硬件。",
+      "answer": "p_huang",
+      "hint": "他的中文名是黄仁勋",
+      "options": ["p_altman", "p_pichai", "p_huang", "p_gates"],
+      "explanation": "黄仁勋是NVIDIA CEO，AI芯片时代的核心人物。NVIDIA GPU是OpenAI等AI公司训练模型的核心硬件。"
+    },
+    {
+      "id": "q19",
+      "type": "identify_relation",
+      "question": "拜登和奥巴马之间是什么关系？",
+      "answer": "庇护-依附",
+      "hint": "奥巴马选择了拜登作为搭档",
+      "options": ["对立", "任命", "庇护-依附", "同盟"],
+      "explanation": "奥巴马选择拜登为副总统，拜登继承Obama的政治遗产和民主党基本盘。这是一种「权力-庇护-依附」关系，代表民主党建制派传承。"
+    },
+    {
+      "id": "q20",
+      "type": "find_connection",
+      "question": "谁是Anduril创始人，代表硅谷-军工复合体的新兴力量？",
+      "answer": "p_luckey",
+      "hint": "他也是Oculus的创始人",
+      "options": ["p_karp", "p_luckey", "p_schmidt", "p_grove"],
+      "explanation": "拉基是Oculus创始人，后创建Anduril国防科技公司，专注边境监控和军事AI。蒂尔是Anduril的投资人。"
+    }
+  ]
+}

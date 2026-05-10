@@ -1,0 +1,512 @@
+{
+  "lessons": [
+    {
+      "id": "history_to_modern",
+      "title": "从历史到现代",
+      "icon": "🕰️",
+      "difficulty": "高级",
+      "description": "沿着四条权力脉络——金融、军事、意识形态、叙事控制——追溯现代权力结构从古罗马到今天的演变",
+      "steps": [
+        {
+          "title": "权力结构的永恒轮回",
+          "text": "历史不是过去的碎片，而是理解现在的钥匙。\n\n现代美国权力网络中的每一种关系类型——金融资本、军事安全、意识形态、媒体叙事——都有其深远的历史根源。有些可以追溯到2000年前的罗马共和国。\n\n我们追踪四条权力脉络：\n🏦 金融权力：从美第奇银行到华尔街（约600年）\n⚔️ 军工安全：从罗马军团到硅谷军工（约2000年）\n📜 意识形态：从建国之父到现代两党（约240年）\n📺 叙事控制：从马基雅维利到社交媒体（约500年）\n\n这些脉络交织成现代权力网络的结构骨架。",
+          "era": "roman_triumvirate",
+          "focusNodes": ["hf_caesar"],
+          "highlightNodes": ["hf_pompey", "hf_crassus"],
+          "view": "force",
+          "centerOn": "hf_caesar",
+          "zoom": 0.9
+        },
+        {
+          "title": " banca → 华尔街：金融权力500年",
+          "text": "15世纪，美第奇家族用银行网络控制了佛罗伦萨的政治。\n\n科西莫·美第奇不直接担任公职，而是通过金融杠杆——贷款、赞助、贿赂——让他人为自己服务。这种「隐性的权力」模式在此后500年中被反复复制。\n\n→ 老洛克菲勒用标准石油垄断美国石油产业\n→ JP摩根用金融帝国控制美国产业命脉\n→ 现代华尔街用PE/VC和资管帝国继续这一传统\n\n金融权力的进化方向始终是：从个人向制度转移，从显性向隐性转移。",
+          "era": "medici",
+          "focusNodes": ["hf_cosimo"],
+          "highlightNodes": ["hf_machiavelli", "hf_lorenzo"],
+          "view": "force",
+          "centerOn": "hf_cosimo",
+          "zoom": 0.9
+        },
+        {
+          "title": "镀金时代的金融帝国",
+          "text": "19世纪末，美国经历了第一次大规模的财富集中——镀金时代。\n\n老洛克菲勒的标准石油控制了全美90%的石油 refining，JP摩根的个人财力超过美国财政部，卡内基垄断了钢铁产业。\n\n这些人不仅是商人，他们直接控制了美国的政策走向。克利夫兰总统的亲银行立场、罗斯福的反垄断运动，都是金融权力与政治权力博弈的产物。\n\n注意观察这些人物与现代人物的传承关系——施瓦茨曼继承了摩根的并购模式，大卫·洛克菲勒是老洛克菲勒的直系后裔，戴蒙继承了亲商保守主义传统。",
+          "era": "gilded_age",
+          "focusNodes": ["hf_rockefeller_sr"],
+          "highlightNodes": ["hf_morgan_sr", "hf_cleveland", "hf_roosevelt"],
+          "view": "force",
+          "centerOn": "hf_rockefeller_sr",
+          "zoom": 0.8
+        },
+        {
+          "title": "金融传承：回到现代",
+          "text": "回到现代图谱，追踪金融权力的历史传承。\n\n施瓦茨曼（黑石）继承了JP摩根的并购帝国模式——用杠杆和兼并控制产业。他被称为「华尔街的摩根」。\n\n大卫·洛克菲勒从工业垄断转型为金融政治精英——通过大通曼哈顿银行和外交关系委员会延续家族影响力。\n\n芬克（BlackRock）是金融放松监管的直接受益者——1990年代废除格拉斯-斯蒂格尔法案后，资管巨头从混业经营中获利，BlackRock管理资产超过10万亿美元。\n\n鲍威尔（美联储）继承了格林斯潘的央行遗产——从「管理大师」变成「危机消防员」。\n\n绿色资本关系线（虚线）就是这条600年脉络在现代网络中的投影。",
+          "focusNodes": ["p_schwarzman"],
+          "highlightNodes": ["p_rockefeller_d", "p_fink", "p_powell", "p_dimon"],
+          "highlightEdges": ["r_schwarzman_trump", "r_rockefeller_dimon", "r_dimon_fink", "r_powell_dimon", "r_powell_fink"],
+          "view": "cluster",
+          "centerOn": "p_schwarzman",
+          "zoom": 0.7
+        },
+        {
+          "title": "军团 → 硅谷：军工安全权力",
+          "text": "回到罗马，追溯安全权力的另一条脉络。\n\n凯撒用军事力量获取政治权力的模式，揭示了安全权力与政治权力之间永恒的张力。\n\n美国建国时，汉密尔顿吸取了罗马教训——他设计了一个有常备军和强大联邦政府的宪政体系，但用三权分立防止个人独裁。然而170年后，艾森豪威尔警告说，这个体系已膨胀为「军工复合体」。\n\n→ 冷战时期，杜勒斯兄弟的CIA开创了「秘密行动」和「政权颠覆」模式\n→ 麦克纳马拉将企业管理引入五角大楼\n→ 现代硅谷（Palantir、Anduril）继承了这条脉络——用大数据和AI替代了核弹和坦克",
+          "era": "roman_triumvirate",
+          "focusNodes": ["hf_caesar"],
+          "highlightNodes": ["hf_pompey"],
+          "view": "force",
+          "centerOn": "hf_caesar",
+          "zoom": 0.85
+        },
+        {
+          "title": "军工复合体的黄金时代",
+          "text": "冷战时期，安全权力达到了前所未有的规模。\n\n艾森豪威尔在1961年离任演说中警告「军工复合体」的危险——但他本人就是帮助建立这个复合体的人。这种矛盾本身就是安全权力的特征：以安全之名扩张权力，永远有新的「威胁」来证明扩张的合理性。\n\n基辛格开创的「现实主义外交」——秘密渠道+均势政治——至今仍是地缘政治的标准玩法。\n杜勒斯兄弟的CIA隐蔽行动模式被现代鹰派直接继承。\n麦克纳马拉的「系统分析」演变为Palantir的大数据情报。",
+          "era": "cold_war_mic",
+          "focusNodes": ["hf_eisenhower"],
+          "highlightNodes": ["hf_kissinger_sr", "hf_dulles", "hf_mcnamara", "hf_leMay"],
+          "view": "force",
+          "centerOn": "hf_eisenhower",
+          "zoom": 0.75
+        },
+        {
+          "title": "军工传承：回到现代",
+          "text": "回到现代，看安全权力如何从五角大楼转移到硅谷。\n\n基辛格——冷战外交的直接继承者，卸任后的影响力比在任时更大。他连接了洛克菲勒金融网络和蒂尔的硅谷网络。\n\n蓬佩奥——继承了杜勒斯兄弟的鹰派外交传统，CIA→国务卿的旋转门。\n\n卡普（Palantir CEO）——麦克纳马拉「系统分析」的直接进化，用大数据替代核弹来执行「安全使命」。\n\n拉基（Anduril）——李梅将军「不惜一切代价确保安全」理念的技术化。军工权力从五角大楼去中心化到硅谷创业公司。\n\n注意蒂尔同时连接了卡普和拉基——他是安全权力从政府转移到硅谷的关键枢纽。",
+          "focusNodes": ["p_thiel"],
+          "highlightNodes": ["p_kissinger", "p_pompeo", "p_karp", "p_luckey"],
+          "highlightEdges": ["r_thiel_karp", "r_thiel_luckey"],
+          "view": "cluster",
+          "centerOn": "p_thiel",
+          "zoom": 0.7
+        },
+        {
+          "title": "杰斐逊vs汉密尔顿：200年的意识形态之争",
+          "text": "回到美国建国时期，美国政治的基本分歧在1787年就已经定型。\n\n汉密尔顿代表联邦主义、精英治理、金融强权——他认为强大的中央政府是国家安全的基础。\n\n杰斐逊代表反精英、小政府、人民主权——他相信「真正的人民」被「腐败的精英」威胁。\n\n240年后，这些分歧仍在以新的形式反复出现：\n• 杰斐逊的「人民vs精英」叙事 → 被现代民粹主义者反复借用（尽管杰斐逊本人是启蒙知识分子，与现代民粹主义有本质区别）\n• 汉密尔顿的「联邦金融」→ 现代精英实用主义政治\n• 汉密尔顿的「制度设计」→ 麦康奈尔的立法策略\n• 里根的「让美国再次伟大」→ 特朗普的「MAGA」——两人都绕过建制直接诉诸选民",
+          "era": "american_founding",
+          "focusNodes": ["hf_jefferson"],
+          "highlightNodes": ["hf_hamilton", "hf_madison"],
+          "view": "force",
+          "centerOn": "hf_jefferson",
+          "zoom": 0.85
+        },
+        {
+          "title": "意识形态传承：回到现代",
+          "text": "回到现代图谱，看建国时期的意识形态分歧如何以新的形式延续至今。\n\n需要注意的是，现代政治人物并非建国之父的简单「复刻」。杰斐逊是启蒙时代知识分子，而现代民粹主义的运作方式完全不同。但「人民vs精英」的叙事框架确实是一脉相承的。\n\n特朗普和班农借用杰斐逊的「人民主权」叙事框架，但将其转化为更激进的民粹主义。\n\n奥巴马和施瓦茨曼代表汉密尔顿传统的现代形态——精英治理和金融强权。\n\n麦康奈尔代表麦迪逊的制度主义传统——相信制度比个人更重要（虽然他的批评者认为他恰恰在破坏制度）。\n\n里根→特朗普的传承线最值得注意：两人都绕过建制直接诉诸选民，都用乐观主义叙事对抗悲观现实。「让美国再次伟大」本身就是对里根口号的直接复用。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": ["p_bannon", "p_obama", "p_schwarzman", "p_mcconnell"],
+          "highlightEdges": ["r_bannon_trump", "r_schwarzman_trump", "r_mcconnell_trump"],
+          "view": "spectrum",
+          "centerOn": "p_trump",
+          "zoom": 0.7
+        },
+        {
+          "title": "马基雅维利→社交媒体：叙事控制权力",
+          "text": "最后一条脉络：谁控制了叙事，谁就控制了现实。\n\n1513年，马基雅维利在《君主论》中写下了权力运作的终极真理：「所有人都被表象支配。」\n\n这个洞察在过去500年中被不断验证和进化：\n• 马基雅维利为汉密尔顿的强联邦政府提供了理论武器\n• 马基雅维利的权力政治学→班农的Breitbart文化战争\n• JP摩根通过金融杠杆影响报纸编辑立场→默多克的全球媒体帝国\n• 弗里德曼的自由市场理论→蒂尔的反建制投资和人才网络\n\n叙事载体的每一次变革都带来权力格局重塑：纸→电报→广播→电视→互联网→社交媒体。但核心逻辑不变：控制信息流的人控制了政治现实。",
+          "era": "medici",
+          "focusNodes": ["hf_machiavelli"],
+          "highlightNodes": ["hf_cosimo", "hf_lorenzo"],
+          "view": "force",
+          "centerOn": "hf_machiavelli",
+          "zoom": 0.9
+        },
+        {
+          "title": "叙事传承：回到现代",
+          "text": "回到现代，看叙事权力如何从宫廷转移到社交媒体。\n\n班农——马基雅维利的现代门徒。Breitbart就是数字时代的《君主论》——用叙事控制现实。从高盛到Breitbart到白宫，班农的轨迹展示了叙事权力如何通过媒体和资本被放大。\n\n默多克——20世纪末最大的叙事权力玩家。Fox News直接影响数千万选民的投票行为，与特朗普形成共生关系。他继承了从摩根到赫斯特的「媒体大亨」传统。\n\n蒂尔——弗里德曼理论的实践者。将学术意识形态转化为投资策略和人才网络，间接影响了特朗普政府的科技政策。\n\n马斯克——X平台代表叙事权力去中心化的最新形态。他通过收购一个全球舆论平台获得了前所未有的个人叙事权力，其「反审查」立场本身也成为一种强有力的叙事工具。",
+          "focusNodes": ["p_bannon"],
+          "highlightNodes": ["p_murdoch_sr", "p_thiel", "p_musk", "p_trump"],
+          "highlightEdges": ["r_bannon_trump", "r_murdoch_sr_trump", "r_murdoch_sr_bannon", "r_trump_musk", "r_thiel_musk"],
+          "view": "force",
+          "centerOn": "p_bannon",
+          "zoom": 0.7
+        },
+        {
+          "title": "权力的永恒结构",
+          "text": "我们已经走完了从古罗马到现代的权力旅程。最后，让我们用全局视角审视现代网络。\n\n四条脉络在现代图谱中交汇：\n🏦 金融——绿色资本关系线，连接华尔街和华盛顿\n⚔️ 军工——紫色情报关系线，连接硅谷和五角大楼\n📜 意识形态——紫色意识形态线，连接两党的历史根源\n📺 叙事——黄色媒体关系线，连接舆论平台和政治权力\n\n核心发现：\n1. 权力结构的本质千年未变——只是载体从刀剑变为算法\n2. 每一次「权力革命」实际上都是权力载体的升级，而非权力结构的改变\n3. 现代网络中最具影响力的节点（特朗普、蒂尔、基辛格）恰好位于多条脉络的交叉点\n4. 理解权力网络需要同时看到「结构」和「历史」——结构告诉你权力在哪里，历史告诉你它从哪里来\n\n历史不会重复，但会押韵。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": ["p_thiel", "p_kissinger", "p_musk", "p_dimon", "p_murdoch_sr"],
+          "highlightEdges": ["r_trump_musk", "r_trump_thiel", "r_thiel_kissinger", "r_dimon_fink", "r_murdoch_sr_trump"],
+          "view": "force",
+          "centerOn": null,
+          "zoom": 0.5
+        }
+      ]
+    },
+    {
+      "id": "trump_circle",
+      "title": "特朗普核心权力圈",
+      "icon": "🏛️",
+      "difficulty": "入门",
+      "description": "从特朗普出发，逐层理解其权力网络的构成：核心家族、硅谷盟友、金融金主、媒体机器",
+      "steps": [
+        {
+          "title": "权力中心：特朗普",
+          "text": "唐纳德·特朗普是这个网络的核心节点。作为房地产大亨出身的政治家，他在2016年打破建制派垄断，建立了跨越政治、商业、媒体的新型权力网络。\n\n注意他在图中的核心位置——所有颜色的连线都从这里辐射出去，代表他同时连接着金融（绿色）、权力（橙色）、媒体（黄色）、血缘（红色）等多个领域。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": [],
+          "highlightEdges": [],
+          "view": "hierarchy",
+          "centerOn": "p_trump",
+          "zoom": 1.0
+        },
+        {
+          "title": "第一圈：家族与亲信",
+          "text": "特朗普权力网络的最内层是血缘关系。\n\n• 女儿伊万卡和女婿库什纳构成家族核心。库什纳不仅是家庭成员，还是第一任期白宫高级顾问，负责中东政策\n• 两人通过婚姻连接了纽约犹太房地产商网络\n\n家族关系（红线）是权力传承最稳固的纽带，不受选举周期影响。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": ["p_ivanka", "p_kushner"],
+          "highlightEdges": ["r_trump_ivanka", "r_trump_kushner", "r_ivanka_kushner"],
+          "view": "hierarchy",
+          "centerOn": "p_trump",
+          "zoom": 0.9
+        },
+        {
+          "title": "第二圈：硅谷新盟友",
+          "text": "2024年大选是特朗普与硅谷关系的转折点。\n\n• 马斯克投入超2亿美元，被任命为DOGE负责人——这是科技巨头直接进入行政权力的标志性事件\n• 蒂尔是硅谷最早支持特朗普的巨头（2016年），他推荐了万斯为副总统候选人\n• 萨克斯成为白宫AI和加密货币沙皇\n\nPayPal帮通过蒂尔这条线，成功将其影响力嵌入特朗普政府的核心层。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": ["p_musk", "p_thiel", "p_vance", "p_sacks"],
+          "highlightEdges": ["r_trump_musk", "r_trump_thiel", "r_trump_vance", "r_sacks_trump", "r_thiel_vance"],
+          "view": "hierarchy",
+          "centerOn": "p_trump",
+          "zoom": 0.8
+        },
+        {
+          "title": "第三圈：华尔街金主",
+          "text": "金融资本是特朗普权力的重要支柱。\n\n• 施瓦茨曼（黑石CEO）是最坚定的华尔街金主，也是清华苏世民学院的捐赠者，连接中美权力网络\n• 辛格（Elliott Management）是共和党最大金主之一\n• 阿克曼在2024年公开支持特朗普\n• 哈姆代表能源资本，是能源政策核心顾问\n\n绿色虚线（资本关系）从华尔街向华盛顿输送政治影响力。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": ["p_schwarzman", "p_singer", "p_ackman", "p_hamm"],
+          "highlightEdges": ["r_schwarzman_trump", "r_singer_trump", "r_ackman_trump", "r_hamm_trump"],
+          "view": "hierarchy",
+          "centerOn": "p_trump",
+          "zoom": 0.7
+        },
+        {
+          "title": "舆论机器：媒体关系",
+          "text": "特朗普的权力网络中，媒体扮演着特殊角色。\n\n• 默多克父子的Fox News是特朗普最重要的舆论盟友和造势机器\n• 班农曾通过Breitbart连接右翼民粹主义和特朗普\n• 但贝索斯的Washington Post和特朗普处于对立关系\n\n黄色实线（媒体关系）展示了权力如何通过舆论被放大或削弱。特朗普-默多克的关系是当代美国政治媒体复合体的缩影。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": ["p_murdoch_sr", "p_murdoch", "p_bannon", "p_bezos"],
+          "highlightEdges": ["r_murdoch_sr_trump", "r_murdoch_trump", "r_bannon_trump", "r_bezos_trump"],
+          "view": "force",
+          "centerOn": "p_trump",
+          "zoom": 0.8
+        },
+        {
+          "title": "对手网络：建制派",
+          "text": "理解权力网络，也需要看到对立面。\n\n• 拜登代表建制派政治秩序，与特朗普形成直接对抗\n• 索罗斯通过开放社会基金会资助反对特朗普的组织\n• 佩洛西两次弹劾特朗普\n• 麦康奈尔从盟友变为对手（2020大选后拒绝承认选举欺诈论）\n\n注意：即使是「对手」，他们也在同一个权力网络中。对手关系（橙色线）本身就是一种权力关系。",
+          "focusNodes": ["p_trump"],
+          "highlightNodes": ["p_biden", "p_soros", "p_pelosi", "p_mcconnell"],
+          "highlightEdges": ["r_biden_trump", "r_soros_trump", "r_pelosi_trump", "r_mcconnell_trump"],
+          "view": "force",
+          "centerOn": "p_trump",
+          "zoom": 0.7
+        }
+      ]
+    },
+    {
+      "id": "silicon_valley",
+      "title": "硅谷科技权力网",
+      "icon": "💻",
+      "difficulty": "中级",
+      "description": "探索硅谷如何从反文化运动中心演变为全球最有影响力的权力网络之一",
+      "steps": [
+        {
+          "title": "硅谷的核心：PayPal帮",
+          "text": "PayPal帮是理解硅谷权力网络的关键入口。\n\n2002年PayPal被eBay收购后，这群年轻人散布到硅谷各地，创建了多家改变世界的公司：\n\n• 马斯克 → Tesla, SpaceX, X\n• 蒂尔 → Palantir, Founders Fund\n• 萨克斯 → Craft Ventures, 后进入特朗普政府\n• 霍夫曼 → LinkedIn\n\n他们共享的不仅是商业关系，更是一种世界观：技术乐观主义、自由意志主义、对传统权力结构的不信任。",
+          "focusNodes": ["p_thiel"],
+          "highlightNodes": ["p_musk", "p_sacks", "p_hoffman"],
+          "highlightEdges": ["r_thiel_musk", "r_thiel_sacks", "r_musk_sacks", "r_thiel_hoffman"],
+          "view": "cluster",
+          "centerOn": "p_thiel",
+          "zoom": 0.9
+        },
+        {
+          "title": "蒂尔：硅谷的引路人",
+          "text": "彼得·蒂尔是这个网络中连接硅谷和传统权力结构的关键节点。\n\n他的投资版图横跨多个领域：\n• Facebook首个外部投资人（50万美元→超10亿美元回报）\n• Palantir联合创始人（连接CIA/FBI情报体系）\n• Anduril投资人（军事AI）\n\n更重要的是，他是硅谷保守派的精神领袖，在2016年公开支持特朗普，为硅谷势力进入华盛顿打开通道。",
+          "focusNodes": ["p_thiel"],
+          "highlightNodes": ["p_zuckerberg", "p_karp", "p_luckey", "p_vance", "p_sacks"],
+          "highlightEdges": ["r_thiel_zuckerberg", "r_thiel_karp", "r_thiel_luckey", "r_thiel_vance", "r_thiel_sacks"],
+          "view": "cluster",
+          "centerOn": "p_thiel",
+          "zoom": 0.85
+        },
+        {
+          "title": "AI权力中心",
+          "text": "AI正在成为硅谷新的权力中心。\n\n• 奥特曼（OpenAI CEO）代表集中式AI路线\n• 黄仁勋（NVIDIA CEO）控制着AI训练的核心硬件\n• 皮查伊（Google CEO）与OpenAI在AI搜索领域直接竞争\n• 施密特作为Google前CEO，连接硅谷和军方\n\n注意蒂尔和奥特曼之间的复杂关系——既是投资人又是竞争对手，代表AI发展方向的根本分歧。",
+          "focusNodes": ["p_altman"],
+          "highlightNodes": ["p_huang", "p_pichai", "p_schmidt", "p_thiel", "p_gates"],
+          "highlightEdges": ["r_huang_altman", "r_pichai_altman", "r_altman_schmidt", "r_thiel_altman", "r_gates_altman", "r_rice_schmidt"],
+          "view": "cluster",
+          "centerOn": "p_altman",
+          "zoom": 0.85
+        },
+        {
+          "title": "硅谷-军工复合体",
+          "text": "硅谷与军方和情报体系的关系是21世纪最重要的权力暗线。\n\n• Palantir（蒂尔+卡普）为CIA/FBI提供大数据分析\n• Anduril（拉基）专注边境监控和军事AI\n• 施密特曾任国防部国防创新委员会主席\n• 赖斯（前国务卿）连接斯坦福、胡佛研究所和军方\n\n这条线从冷战时期的「军工复合体」演变而来，但权力中心从传统军工企业转移到了硅谷科技公司。",
+          "focusNodes": ["p_karp"],
+          "highlightNodes": ["p_thiel", "p_luckey", "p_schmidt", "p_rice"],
+          "highlightEdges": ["r_thiel_karp", "r_thiel_luckey", "r_luckey_schmidt", "r_rice_schmidt", "r_rice_stanford"],
+          "view": "cluster",
+          "centerOn": "p_karp",
+          "zoom": 0.85
+        },
+        {
+          "title": "硅谷的政治分裂",
+          "text": "硅谷并非铁板一块。政治分裂正在撕裂这个网络：\n\n支持特朗普阵营：\n• 马斯克、蒂尔、萨克斯、安德森、埃里森\n\n支持民主党阵营：\n• 霍夫曼、帕克、盖茨\n\n灰色地带：\n• 扎克伯格（摇摆）、多西（去中心化理念接近蒂尔）\n\n2024年大选中，硅谷的政治版图发生了历史性重组。传统上支持民主党的科技资本开始向右转，这可能是美国政治生态最深远的变化之一。",
+          "focusNodes": [],
+          "highlightNodes": ["p_musk", "p_thiel", "p_sacks", "p_andreessen", "p_ellison", "p_hoffman", "p_parker", "p_gates"],
+          "highlightEdges": ["r_trump_musk", "r_trump_thiel", "r_sacks_trump", "r_musk_andreessen", "r_ellison_trump", "r_parker_obama"],
+          "view": "force",
+          "centerOn": null,
+          "zoom": 0.7
+        }
+      ]
+    },
+    {
+      "id": "wall_street_dc",
+      "title": "华尔街-华盛顿通道",
+      "icon": "💰",
+      "difficulty": "中级",
+      "description": "追踪金融资本如何通过捐赠、任命和旋转门影响政治决策",
+      "steps": [
+        {
+          "title": "华尔街四巨头",
+          "text": "纽约金融权力集中在四个人手中：\n\n• 戴蒙（JPMorgan Chase）——美国最大银行\n• 芬克（BlackRock）——管理超10万亿美元\n• 施瓦茨曼（Blackstone）——私募巨头\n• 辛格（Elliott Management）——激进对冲基金\n\n这四家机构控制着数十万亿美元的资产，通过资本关系（绿色虚线）形成了一张紧密的网络。",
+          "focusNodes": ["p_dimon"],
+          "highlightNodes": ["p_fink", "p_schwarzman", "p_singer"],
+          "highlightEdges": ["r_dimon_fink", "r_schwarzman_singer", "r_singer_trump"],
+          "view": "cluster",
+          "centerOn": "p_dimon",
+          "zoom": 0.85
+        },
+        {
+          "title": "旋转门：金融→政府",
+          "text": "华尔街和华盛顿之间存在持续的「旋转门」：\n\n• 鲍威尔（美联储主席）——前凯雷投资合伙人\n• 耶伦（财政部长）——前美联储主席\n• 芬克（BlackRock）——管理联邦退休基金\n\n这些人既代表金融界的利益，又掌握着公共政策制定的权力。注意他们之间的任命关系（橙色实线）。",
+          "focusNodes": ["p_powell"],
+          "highlightNodes": ["p_yellen", "p_fink", "p_dimon", "p_biden"],
+          "highlightEdges": ["r_biden_powell", "r_biden_yellen", "r_powell_dimon", "r_powell_fink", "r_powell_yellen", "r_biden_fink", "r_biden_dimon"],
+          "view": "cluster",
+          "centerOn": "p_powell",
+          "zoom": 0.8
+        },
+        {
+          "title": "历史传承：洛克菲勒网络",
+          "text": "现代华尔街-华盛顿通道可以追溯到洛克菲勒时代。\n\n• 大卫·洛克菲勒（大通曼哈顿银行CEO）是冷战时期金融-外交复合体的核心\n• 他与基辛格的关系是金融权力与外交政策的经典纽带\n• JPMorgan Chase是大通曼哈顿银行的现代继承者\n\n这条传承线展示了美国金融权力的代际延续——机构在变，但权力结构相对稳定。",
+          "focusNodes": ["p_rockefeller_d"],
+          "highlightNodes": ["p_kissinger", "p_dimon"],
+          "highlightEdges": ["r_rockefeller_kissinger", "r_rockefeller_dimon"],
+          "view": "cluster",
+          "centerOn": "p_rockefeller_d",
+          "zoom": 0.85
+        },
+        {
+          "title": "政治金主：用资本购买影响力",
+          "text": "金融资本直接影响政治的方式是政治捐款。\n\n特朗普阵营：\n• 施瓦茨曼——最坚定的金主\n• 辛格——共和党最大金主之一\n• 阿克曼——2024年公开支持\n\n拜登阵营：\n• 索罗斯——最大金主之一\n\n注意：同一个金融家可能在不同时期支持不同阵营。金融权力的忠诚对象不是政党，而是对自己最有利的政策环境。",
+          "focusNodes": ["p_schwarzman"],
+          "highlightNodes": ["p_trump", "p_singer", "p_ackman", "p_biden", "p_soros", "p_mcconnell"],
+          "highlightEdges": ["r_schwarzman_trump", "r_singer_trump", "r_ackman_trump", "r_mcconnell_schwarzman", "r_biden_dimon", "r_soros_biden"],
+          "view": "force",
+          "centerOn": "p_schwarzman",
+          "zoom": 0.7
+        }
+      ]
+    },
+    {
+      "id": "media_empire",
+      "title": "媒体帝国与舆论操控",
+      "icon": "📺",
+      "difficulty": "中级",
+      "description": "理解媒体权力如何塑造政治现实，从默多克帝国到社交媒体平台",
+      "steps": [
+        {
+          "title": "默多克媒体帝国",
+          "text": "鲁珀特·默多克构建了全球最有影响力的保守派媒体帝国。\n\n核心资产：\n• Fox News —— 美国最有影响力的有线新闻网络\n• Wall Street Journal —— 金融界权威媒体\n• New York Post —— 纽约市影响力最大的小报\n\n2023年，他将权力移交给儿子拉克兰。这条血缘红线代表了媒体权力的代际传承。",
+          "focusNodes": ["p_murdoch_sr"],
+          "highlightNodes": ["p_murdoch"],
+          "highlightEdges": ["r_murdoch_sr_murdoch"],
+          "view": "force",
+          "centerOn": "p_murdoch_sr",
+          "zoom": 0.85
+        },
+        {
+          "title": "Fox News与特朗普",
+          "text": "Fox News与特朗普的关系是当代美国政治媒体复合体的核心。\n\n• Fox News是特朗普最重要的舆论盟友和造势机器\n• 但关系并非总是和谐——默多克曾多次尝试与特朗普保持距离\n• 班农曾通过Breitbart作为另一个媒体通道\n\n黄色实线（媒体关系）展示了舆论权力如何转化为政治资本。",
+          "focusNodes": ["p_murdoch_sr"],
+          "highlightNodes": ["p_trump", "p_murdoch", "p_bannon"],
+          "highlightEdges": ["r_murdoch_sr_trump", "r_murdoch_trump", "r_murdoch_sr_bannon", "r_bannon_trump"],
+          "view": "force",
+          "centerOn": "p_murdoch_sr",
+          "zoom": 0.8
+        },
+        {
+          "title": "科技平台的媒体权力",
+          "text": "社交媒体平台已经成为新的「媒体帝国」：\n\n• 马斯克收购Twitter/X —— 直接控制一个全球舆论平台\n• 扎克伯格的Facebook/Meta —— 影响数十亿用户\n• 多西创建Twitter后与马斯克产生冲突\n• 贝索斯的Washington Post —— 传统媒体的数字转型\n\n注意：这些科技巨头同时拥有媒体属性和科技属性，他们的权力跨越了两个领域。",
+          "focusNodes": ["p_musk"],
+          "highlightNodes": ["p_zuckerberg", "p_dorsey", "p_bezos"],
+          "highlightEdges": ["r_musk_zuckerberg", "r_dorsey_musk", "r_bezos_trump", "r_zuckerberg_murdoch"],
+          "view": "cluster",
+          "centerOn": "p_musk",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "deep_state",
+      "title": "深层政府与建制派",
+      "icon": "🔍",
+      "difficulty": "高级",
+      "description": "探讨跨越党派的「深层权力结构」——那些不受选举影响、持续运转的权力网络",
+      "steps": [
+        {
+          "title": "建制派权力传承",
+          "text": "美国政治存在一条跨越党派的「建制派传承线」：\n\n• 基辛格 → 奥巴马 → 拜登\n• 洛克菲勒 → 戴蒙（金融体系传承）\n• 鲍威尔 → 耶伦（货币-财政政策连续性）\n\n这些传承线（紫色虚线——意识形态关系）展示了权力如何超越选举周期持续运转。无论哪个政党执政，某些核心权力结构保持不变。",
+          "focusNodes": ["p_kissinger"],
+          "highlightNodes": ["p_obama", "p_biden", "p_rockefeller_d", "p_dimon", "p_powell", "p_yellen"],
+          "highlightEdges": ["r_obama_kissinger", "r_rockefeller_kissinger", "r_rockefeller_dimon", "r_powell_yellen", "r_biden_obama", "r_biden_powell", "r_biden_yellen"],
+          "view": "force",
+          "centerOn": "p_kissinger",
+          "zoom": 0.7
+        },
+        {
+          "title": "智库网络：权力的后台",
+          "text": "智库是连接学术界、政策界和资本界的桥梁。\n\n• 赖斯（斯坦福胡佛研究所所长）——连接学术界和外交政策\n• 科赫（Americans for Prosperity）——构建庞大的保守派智库网络\n• 基辛格、达利欧 —— 外交政策思想的核心供给者\n\n紫色虚线（意识形态关系中的智库网络）展示了思想如何被制度化、组织化，最终转化为政策。",
+          "focusNodes": ["p_rice"],
+          "highlightNodes": ["p_koch_d", "p_thiel", "p_schmidt", "p_pompeo", "p_kissinger", "p_dalio"],
+          "highlightEdges": ["r_rice_stanford", "r_rice_schmidt", "r_koch_thinktank", "r_pompeo_koch", "r_dalio_kissinger"],
+          "view": "cluster",
+          "centerOn": "p_rice",
+          "zoom": 0.8
+        },
+        {
+          "title": "全球主义 vs 民粹主义",
+          "text": "当代美国政治的根本对立不是两党之争，而是全球主义与民粹主义之争。\n\n全球主义阵营：\n• 芬克（BlackRock/ESG）\n• 索罗斯（开放社会）\n• 盖茨（全球化慈善）\n\n民粹主义阵营：\n• 特朗普、班农\n• 蒂尔（去中心化理念）\n\n中间地带：\n• 戴蒙、施瓦茨曼——与两党都保持关系\n\n紫色对立线展示了这场冲突的结构。这不是简单的左右之分，而是对全球秩序根本方向的选择。",
+          "focusNodes": [],
+          "highlightNodes": ["p_fink", "p_soros", "p_gates", "p_trump", "p_bannon", "p_thiel", "p_dimon", "p_schwarzman"],
+          "highlightEdges": ["r_fink_soros", "r_bannon_soros", "r_soros_trump", "r_gates_thiel", "r_dimon_trump", "r_schwarzman_trump", "r_biden_fink"],
+          "view": "radial",
+          "centerOn": null,
+          "zoom": 0.7
+        },
+        {
+          "title": "权力版图：地理视角",
+          "text": "切换到地图视角，观察权力在地理上的分布。\n\n• 华盛顿 —— 政治权力中心（红色区域）\n• 纽约 —— 金融+媒体权力中心（黄色区域）\n• 硅谷 —— 科技权力中心（蓝色区域）\n• 德州 —— 能源权力中心（绿色区域）\n\n注意：大多数核心人物同时出现在多个权力中心。真正的权力不在于你在哪里，而在于你能连接多少个权力中心。\n\n地图上显示的流动路径代表了影响力在不同地理中心之间的传递方向。",
+          "focusNodes": [],
+          "highlightNodes": [],
+          "highlightEdges": [],
+          "view": "map",
+          "centerOn": null,
+          "zoom": 0.9
+        }
+      ]
+    }
+  ],
+  "profiles": {
+    "p_trump": {
+      "background": "特朗普是21世纪美国政治最具争议的转型人物。他从纽约房地产开发商起步，通过真人秀《学徒》建立公众形象，2016年以反建制姿态击败希拉里·克林顿当选总统。他的权力网络横跨金融、媒体、科技等多个领域，打破了传统共和党精英的政治垄断。",
+      "events": [
+        { "year": 1971, "text": "接管家族房地产公司，更名为Trump Organization" },
+        { "year": 2004, "text": "真人秀《学徒》开播，建立全国知名度" },
+        { "year": 2015, "text": "宣布参选总统，'Make America Great Again'" },
+        { "year": 2016, "text": "击败希拉里当选第45任总统" },
+        { "year": 2020, "text": "败选拜登，拒绝承认选举结果" },
+        { "year": 2024, "text": "再次当选第47任总统，硅谷大规模转向支持" }
+      ],
+      "analysis": "特朗普在网络中的中心性指数最高。他同时拥有血缘关系（家族）、权力关系（任命/联盟）、资本关系（金主网络）、媒体关系（Fox News）和意识形态关系（民粹主义）。这种多维度连接使他成为美国政治中最具连接性的节点。"
+    },
+    "p_musk": {
+      "background": "马斯克从南非移民到美国后，通过PayPal（后被eBay收购）获得第一桶金。随后创建SpaceX、投资Tesla、收购Twitter/X，成为全球首富。2024年他全力支持特朗普，投入超2亿美元，被任命为DOGE负责人，标志着科技巨头直接进入联邦行政权力的历史性转变。",
+      "events": [
+        { "year": 1999, "text": "创办X.com，后合并为PayPal" },
+        { "year": 2002, "text": "创办SpaceX" },
+        { "year": 2004, "text": "投资Tesla成为董事长" },
+        { "year": 2022, "text": "以440亿美元收购Twitter，更名为X" },
+        { "year": 2024, "text": "全力支持特朗普，被任命为DOGE负责人" }
+      ],
+      "analysis": "马斯克的独特之处在于他同时拥有科技、媒体和政治三条权力通道。X平台赋予他直接的舆论影响力，DOGE赋予他行政权力。他在网络中的连接跨越了硅谷（蒂尔、萨克斯）、华盛顿（特朗普、万斯）和媒体（与扎克伯格、多西的竞争关系）。"
+    },
+    "p_thiel": {
+      "background": "蒂尔是硅谷最具战略思维的人物之一。生于德国，在斯坦福大学接受教育。作为PayPal联合创始人，他建立了横跨科技投资（Facebook天使投资人）、国防科技（Palantir）和风险投资（Founders Fund）的帝国。他是硅谷最公开的保守派，2016年唯一公开支持特朗普的硅谷巨头。",
+      "events": [
+        { "year": 1998, "text": "联合创办PayPal" },
+        { "year": 2002, "text": "联合创办Palantir，为情报机构提供数据分析" },
+        { "year": 2004, "text": "50万美元天使投资Facebook" },
+        { "year": 2016, "text": "在RNC大会上唯一支持Trump的硅谷巨头" },
+        { "year": 2022, "text": "资助Vance参议院竞选1500万美元" },
+        { "year": 2024, "text": "推荐Vance为副总统候选人" }
+      ],
+      "analysis": "蒂尔是这个网络中最重要的'桥梁节点'。他连接了硅谷（PayPal帮、斯坦福网络）、华盛顿（特朗普、共和党）、情报体系（Palantir）和金融界（辛格、对冲基金）。他的导师基辛格将他与20世纪冷战权力网络连接起来。蒂尔的权力不在于他拥有多少资源，而在于他能连接多少不同类型的权力。"
+    },
+    "p_dimon": {
+      "background": "戴蒙是华尔街最具影响力的银行家，被称为'美国银行的银行家'。他领导的JPMorgan Chase是美国最大的银行，继承了大通曼哈顿银行（洛克菲勒家族的金融旗舰）的传统。他在2008年金融危机中表现突出，此后成为华盛顿最依赖的金融顾问之一。",
+      "events": [
+        { "year": 1998, "text": "成为花旗银行总裁，后被解雇" },
+        { "year": 2005, "text": "成为JPMorgan Chase CEO" },
+        { "year": 2008, "text": "金融危机中收购Bear Stearns和Washington Mutual" },
+        { "year": 2020, "text": "与鲍威尔在疫情货币政策上紧密合作" },
+        { "year": 2024, "text": "在特朗普和拜登之间保持平衡" }
+      ],
+      "analysis": "戴蒙的权力来自他控制的金融资源规模。JPMorgan Chase管理着数万亿美元资产，是全球金融体系的系统重要性节点。他的网络跨越了金融界（芬克、施瓦茨曼）和政府（鲍威尔、耶伦、拜登、特朗普），但他刻意保持与所有政治势力的'适当距离'，这正是金融权力最典型的运作方式。"
+    },
+    "p_soros": {
+      "background": "索罗斯是20世纪最成功的对冲基金经理之一，以1992年'击败英格兰银行'闻名。他通过开放社会基金会在全球推动民主和人权，是美国进步派最大的金主。他同时是右翼叙事中最常被攻击的目标——被描绘为'全球主义阴谋'的核心人物。",
+      "events": [
+        { "year": 1992, "text": "做空英镑，获利10亿美元" },
+        { "year": 1993, "text": "创建开放社会基金会" },
+        { "year": 2004, "text": "首次大规模资助美国大选" },
+        { "year": 2016, "text": "成为特朗普和右翼势力的主要意识形态对手" },
+        { "year": 2020, "text": "资助反对特朗普的组织和运动" }
+      ],
+      "analysis": "索罗斯在网络中扮演着独特的'对立面'角色。他与特朗普（政治对手）、班农（意识形态对手）、芬克（金融理念对立）形成多条对立线。但正是这些对立关系定义了当代美国政治的坐标。索罗斯的存在说明了权力网络中的对立关系和合作关系一样重要。"
+    },
+    "p_kissinger": {
+      "background": "基辛格是美国历史上最有影响力的外交官之一。作为尼克松政府的国务卿，他主导了中美建交、越南和平谈判等重大外交事件。他与洛克菲勒家族关系密切，是冷战时期'金融-外交复合体'的核心人物。他跨党派的影响力持续到21世纪。",
+      "events": [
+        { "year": 1969, "text": "出任尼克松政府国家安全顾问" },
+        { "year": 1971, "text": "秘密访华，为中美建交铺路" },
+        { "year": 1973, "text": "获得诺贝尔和平奖" },
+        { "year": 1955, "text": "加入洛克菲勒兄弟基金会，开始与洛克菲勒家族建立密切关系" },
+        { "year": 2009, "text": "奥巴马多次向其请教外交政策" },
+        { "year": 2010, "text": "成为蒂尔的政治导师" }
+      ],
+      "analysis": "基辛格是这个网络中最重要的'传承节点'。他连接了20世纪的冷战权力结构（洛克菲勒）和21世纪的新兴权力（蒂尔、硅谷）。他的导师关系跨越了时间和空间：从洛克菲勒到蒂尔，从达利欧到当代金融精英。这种代际传承展示了美国权力结构的深层连续性。"
+    },
+    "p_murdoch_sr": {
+      "background": "鲁珀特·默多克从澳大利亚的小报起家，构建了全球最大的媒体帝国之一。他的新闻集团拥有Fox News、Wall Street Journal、纽约邮报等具有巨大政治影响力的媒体。默多克-特朗普的关系是当代美国政治媒体复合体的核心。",
+      "events": [
+        { "year": 1968, "text": "收购英国《世界新闻报》，开始媒体帝国扩张" },
+        { "year": 1985, "text": "收购20世纪福克斯，进入美国市场" },
+        { "year": 1996, "text": "创办Fox News" },
+        { "year": 2007, "text": "收购道琼斯（含Wall Street Journal）" },
+        { "year": 2015, "text": "Fox News成为特朗普核心媒体盟友" },
+        { "year": 2023, "text": "将媒体帝国移交儿子拉克兰" }
+      ],
+      "analysis": "默多克的权力来自他对舆论的直接影响。Fox News是美国收视率最高的有线新闻网络，直接影响数千万选民的投票行为。他的媒体权力与特朗普的政治权力形成了共生关系——特朗普需要Fox News传达信息，Fox News需要特朗普提供内容。但这条关系线也有波动，展示了媒体权力和政治权力之间既合作又竞争的复杂关系。"
+    },
+    "p_biden": {
+      "background": "拜登是美国建制派政治的代表人物。从1972年当选参议员开始，他在华盛顿深耕半个世纪。作为奥巴马的副总统，他继承了民主党的政治遗产。2020年击败特朗普当选总统，代表建制派秩序的'恢复'。但他的政府也深受华尔街和科技界的影响。",
+      "events": [
+        { "year": 1972, "text": "当选参议员，时年29岁" },
+        { "year": 2008, "text": "被奥巴马选为副总统候选人" },
+        { "year": 2020, "text": "击败特朗普当选第46任总统" },
+        { "year": 2021, "text": "任命耶伦为财政部长，延续金融政策连续性" }
+      ],
+      "analysis": "拜登在网络中代表建制派权力。他的连接模式与特朗普形成鲜明对比：特朗普主要依靠金主和媒体，而拜登主要依靠制度内的权力传承线（奥巴马→拜登→佩洛西）。但拜登同样与华尔街（戴蒙、芬克）和科技界保持密切关系，说明'建制派'和'反建制派'在依赖资本方面没有本质区别。"
+    },
+    "p_fink": {
+      "background": "拉里·芬克领导的BlackRock是全球最大的资产管理公司，管理着超过10万亿美元的资产。BlackRock持有标普500几乎所有公司的股份，使其成为全球企业治理中最具影响力的单一机构。芬克推动的ESG（环境、社会、治理）投资标准正在重塑全球资本市场的运行规则。",
+      "events": [
+        { "year": 1988, "text": "创办BlackRock" },
+        { "year": 2009, "text": "在金融危机后被政府委托管理不良资产" },
+        { "year": 2020, "text": "ESG投资成为BlackRock核心战略" },
+        { "year": 2021, "text": "管理联邦退休基金，与拜登政府政策方向一致" }
+      ],
+      "analysis": "芬克的权力来自'被动权力'——他不需要直接控制企业，仅通过持股就能影响全球几乎所有大型公司的治理决策。这种权力比传统的直接控制更加隐蔽但同样强大。他与戴蒙（同侪关系）、鲍威尔（政策协调）、索罗斯（理念对立）的关系展示了金融权力的不同维度。"
+    },
+    "p_bannon": {
+      "background": "班农是特朗普2016年胜选的关键人物，曾任白宫首席策略师。前高盛银行家转行为媒体人（Breitbart News），他代表了华尔街-媒体-政治之间的'旋转门'。他的民粹主义意识形态深刻影响了特朗普政府的早期方向，但后来被解雇。",
+      "events": [
+        { "year": 1990, "text": "在高盛投资银行部门工作" },
+        { "year": 2012, "text": "接管Breitbart News" },
+        { "year": 2016, "text": "担任特朗普竞选CEO" },
+        { "year": 2017, "text": "任白宫首席策略师，后被解雇" },
+        { "year": 2017, "text": "公开将索罗斯描绘为'全球主义者'的主要代表" }
+      ],
+      "analysis": "班农是这个网络中最具意识形态色彩的人物。他同时拥有金融背景（高盛）、媒体工具（Breitbart）和政治影响力（特朗普竞选）。他的网络连接了特朗普（前盟友）、默多克（前合作伙伴）、索罗斯（主要对手）。班农的存在展示了意识形态权力如何通过媒体和资本被放大。"
+    }
+  }
+}
